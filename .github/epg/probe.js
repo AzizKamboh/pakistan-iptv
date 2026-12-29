@@ -1,5 +1,6 @@
 // Opens the public live TV page like any visitor and records what the page itself loads.
 const { chromium } = require('playwright');
+let chans, guide;
 // Keys and short example values only; anything that looks like a link or token is hidden.
 function shape(v, k = '') {
   if (Array.isArray(v)) return v.length ? [v.length, shape(v[0], k), v.length > 1 ? shape(v[1], k) : null] : [];
@@ -18,7 +19,9 @@ function shape(v, k = '') {
     try {
       const t = await r.text();
       console.log('SIZE', t.length);
-      console.log('SHAPE', JSON.stringify(shape(JSON.parse(t))));
+      const j = JSON.parse(t);
+      if (Array.isArray(j.data) && j.data.length) chans = j.data;
+      else if (/prevue/.test(u.pathname)) guide = j.data;
     } catch (e) { console.log('no body'); }
   });
   try {
@@ -31,4 +34,9 @@ function shape(v, k = '') {
     console.log('TEXT', (await page.innerText('body')).replace(/\s+/g, ' ').slice(0, 800));
   } catch (e) { console.log('ERROR', e.message.split('\n')[0]); }
   await browser.close();
+  for (const c of chans || []) {
+    const p = (guide || {})[c.channelcode] || [];
+    const real = p.filter((x) => !/^\d\d:\d\d To \d\d:\d\d$/i.test(x.prevuename.trim())).length;
+    console.log('CH', `${c.channelname}|${p.length}|${real}`);
+  }
 })();
