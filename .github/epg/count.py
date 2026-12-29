@@ -35,3 +35,18 @@ for n, ids in chans.items():
 print('TOTAL', len(chans))
 print('YES', len(yes), '; '.join(yes))
 print('NO', len(no), '; '.join(no))
+norm = lambda s: re.sub(r'hd$', '', re.sub(r'[^a-z0-9]', '', s.lower()))
+mine = {norm(n): n for n in chans}
+mine.update({norm(i.split('.')[0]): n for n, ids in chans.items() for i in ids})
+for u, ok in have.items():
+    if u.endswith('epg.xml'): continue
+    root = ET.fromstring(get(u))
+    tag = u.split('/')[-1]
+    names = {c.get('id'): c.findtext('display-name') or '' for c in root.iter('channel')}
+    if tag == 'pk.xml.gz':
+        print('IDS', tag, '; '.join(f'{i}|{names.get(i, "")}' for i in sorted(ok)))
+    hits = []
+    for i in ok:
+        for k in (norm(names.get(i, '')), norm(i.split('.')[0])):
+            if k in mine: hits.append(f'{mine[k]} <= {i}|{names.get(i, "")}'); break
+    print('NAMEHIT', tag, '; '.join(sorted(hits)))
