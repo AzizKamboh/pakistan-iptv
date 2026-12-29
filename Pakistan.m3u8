@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://www.free-epg.de/api/epg/pk.xml.gz,https://www.free-epg.de/api/epg/sa.xml.gz,https://www.free-epg.de/api/epg/tr.xml.gz"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/AzizKamboh/pakistan-iptv/main/epg.xml,https://www.free-epg.de/api/epg/pk.xml.gz,https://www.free-epg.de/api/epg/sa.xml.gz,https://www.free-epg.de/api/epg/tr.xml.gz"
 #PLAYLIST:Pakistan
 #EXTINF:-1 tvg-id="24NewsHD.pk" tvg-logo="https://i.imgur.com/IH6AaWm.jpeg" group-title="News",24 News
 https://live.msnetworks.net/24-news/master.m3u8
