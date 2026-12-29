@@ -2,17 +2,13 @@ name: EPG test
 on:
   push:
     branches: [epg-test]
-permissions:
-  contents: read
+permissions: {}
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
-      - name: Open the page in a browser
+      - name: Count channels with listings
         run: |
-          cd .github/epg
-          npm install --no-save --silent playwright@1
-          npx playwright install --with-deps chromium > /dev/null
-          node probe.js
+          curl -sSf -o count.py "https://raw.githubusercontent.com/AzizKamboh/pakistan-iptv/${GITHUB_SHA}/.github/epg/count.py"
+          python3 -I count.py
