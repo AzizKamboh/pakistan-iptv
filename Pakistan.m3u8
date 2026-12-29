@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST:Pakistan-final
+#PLAYLIST:Pakistan
 #EXTINF:-1 group-title="News",24 News HD
 https://live.msnetworks.net/24-news/master.m3u8
 #EXTINF:-1 group-title="News" tvg-id="24NewsHD.pk@SD",24 News HD
