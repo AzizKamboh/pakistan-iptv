@@ -1,0 +1,21 @@
+name: EPG test
+on:
+  push:
+    branches: [epg-test]
+permissions: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch Shoq TV EPG
+        run: |
+          day=$(TZ=Asia/Karachi date +%Y.%m.%d)
+          now=$(TZ=Asia/Karachi date +%Y%m%d%H%M%S)
+          url="https://epg1007.shoqtv.com.pk:31444/iptvepg/api/rel/query/allchannels-prevue-time?querydate=${day}&requestkey=MTAwNHxlbmd8NjJ8MHw0fDAwMXwwMDB8MDA%253D&timestamp=${now}"
+          code=$(curl -sS -m 90 -o epg.json -w '%{http_code}' "$url") || echo "curl failed with exit $?"
+          echo "HTTP status: $code"
+          if [ -s epg.json ]; then
+            echo "Size: $(wc -c < epg.json) bytes"
+            head -c 4000 epg.json; echo
+          fi
