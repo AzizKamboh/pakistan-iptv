@@ -1,0 +1,32 @@
+name: Update TV guide
+on:
+  schedule:
+    - cron: '10 1,7,13,19 * * *'   # 06:10, 12:10, 18:10 and 00:10 Pakistan time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/epg/**', '.github/workflows/shoq-epg.yml']
+permissions:
+  contents: write
+concurrency: shoq-epg
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build epg.xml
+        run: |
+          cd .github/epg
+          npm install --no-save --silent playwright@1
+          npx playwright install --with-deps chromium > /dev/null
+          node shoq.js
+      - name: Save if changed
+        run: |
+          git add epg.xml
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Update TV guide"
+          git pull -q --rebase origin main
+          git push -q
