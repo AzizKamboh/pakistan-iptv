@@ -24,7 +24,7 @@ https://live.msnetworks.net/saudi-tv/master.m3u8
 https://live.msnetworks.net/ary-digital/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/R4KtTbJ.jpg" tvg-id="ARYNews.pk" group-title="News",ARY News
 https://live.msnetworks.net/ary-news/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GfWLn3O.jpg" group-title="Lifestyle",Aur Life
+#EXTINF:-1 tvg-id="aurLifeHD.pk" tvg-logo="https://i.imgur.com/GfWLn3O.jpg" group-title="Lifestyle",Aur Life
 https://s3.ideationtec.live/Aur_Life/Aur_Life.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FqkABWT.png" tvg-id="AVTKhyber.pk" group-title="Regional",AVT Khyber
 https://live.msnetworks.net/avy-khyber/master.m3u8
@@ -38,13 +38,13 @@ https://vodzong.mjunoon.tv:8087/streamtest/111M/chunks.m3u8
 https://live.msnetworks.net/channal-5/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vcSFetk.png" group-title="News",City 42
 https://live.msnetworks.net/city-42/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BMmlLwS.png" group-title="News",Dawn News
+#EXTINF:-1 tvg-id="DawnNews.pk" tvg-logo="https://i.imgur.com/BMmlLwS.png" group-title="News",Dawn News
 https://s5.ideationtec.live/Dawn/Dawn.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IJH47fJ.png" group-title="Lifestyle",Discover Pakistan
+#EXTINF:-1 tvg-id="DiscoverPakistan.pk" tvg-logo="https://i.imgur.com/IJH47fJ.png" group-title="Lifestyle",Discover Pakistan
 https://s3.ideationtec.live/Discover_Pakistan/Discover_Pakistan.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1PbtW0y.png" group-title="News",Dunya News
+#EXTINF:-1 tvg-id="DunyaNews.pk" tvg-logo="https://i.imgur.com/1PbtW0y.png" group-title="News",Dunya News
 https://live.msnetworks.net/dunya-news/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rgHbb8W.png" tvg-id="ExpressEntertainment.pk@SD" group-title="Entertainment",Express Entertainment
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rgHbb8W.png" tvg-id="ExpressEntertainment.pk" group-title="Entertainment",Express Entertainment
 https://live.msnetworks.net/express-ent/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2ugiEOt.png" group-title="News",Express News
 https://live.msnetworks.net/express-news/master.m3u8
@@ -52,9 +52,9 @@ https://live.msnetworks.net/express-news/master.m3u8
 https://s3.ideationtec.live/Filmax/Filmax.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jK8yzj2.png" group-title="Kids",GEM Junior
 https://live.msnetworks.net/gem-junior/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Op4EsaB.png" tvg-id="GeoNews.pk@SD" group-title="News",Geo News
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Op4EsaB.png" tvg-id="GeoNews.pk" group-title="News",Geo News
 https://live.msnetworks.net/geo-news/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Op4EsaB.png" tvg-id="GeoNews.pk@SD" group-title="News",Geo News
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Op4EsaB.png" tvg-id="GeoNews.pk" group-title="News",Geo News
 https://s4.ideationtec.live/Geo_News/Geo_News.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VXVnXXi.png" group-title="News",GNN
 https://s5.ideationtec.live/GNN_HD/GNN_HD.m3u8
@@ -62,11 +62,11 @@ https://s5.ideationtec.live/GNN_HD/GNN_HD.m3u8
 https://s4.ideationtec.live/GTV_News_HD/GTV_News_HD.m3u8
 #EXTINF:-1 tvg-logo="http://103.86.135.164:25461/images/d870a256a519d0c6cbabe2ad24a2f4c4.png" group-title="Movies",HBO
 http://103.86.135.164:25461/mispltest/m247/222
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9OroocT.png" group-title="News",Hum News
+#EXTINF:-1 tvg-id="HumNews.pk" tvg-logo="https://i.imgur.com/9OroocT.png" group-title="News",Hum News
 https://live.msnetworks.net/hum-news/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/D0A0eUJ.png" tvg-id="HumSitaray.pk@SD" group-title="Entertainment",Hum Sitaray
+#EXTINF:-1 tvg-logo="https://i.imgur.com/D0A0eUJ.png" tvg-id="HumSitaray.pk" group-title="Entertainment",Hum Sitaray
 https://live.msnetworks.net/hum-sitaray/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/z5AOb2n.png" group-title="Entertainment",In Plus
+#EXTINF:-1 tvg-id="InPlusPakistan.pk" tvg-logo="https://i.imgur.com/z5AOb2n.png" group-title="Entertainment",In Plus
 https://live.msnetworks.net/in-plus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HWb5Iat.png" tvg-id="JalwaTV.pk" group-title="Music",Jalwa
 https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
@@ -82,7 +82,7 @@ https://live.msnetworks.net/lahore-news/master.m3u8
 https://live.msnetworks.net/lahore-rang/master.m3u8
 #EXTINF:-1 tvg-id="LTNFamily.pk" tvg-logo="https://i.ibb.co/zhbLf04g/LTN-Family.png" group-title="Entertainment",LTN Family
 https://s3.ideationtec.live/LTN_Family_HD/LTN_Family_HD.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/MitLeCJ.png" group-title="Religious",Madani Channel
+#EXTINF:-1 tvg-id="MadaniChannelUrdu.pk" tvg-logo="https://i.imgur.com/MitLeCJ.png" group-title="Religious",Madani Channel
 https://live.msnetworks.net/madani-tv/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" tvg-id="MasalaTV.pk" group-title="Lifestyle",Masala TV
 https://vodzong.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
@@ -96,25 +96,25 @@ https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8
 https://live.msnetworks.net/ptv-global/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/O1Bavlz.png" tvg-id="PTVHome.pk" group-title="Entertainment",PTV Home
 https://live.msnetworks.net/ptv-home/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Fpn8VU7.png" tvg-id="PTVNews.pk@SD" group-title="News",PTV News
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Fpn8VU7.png" tvg-id="PTVNews.pk" group-title="News",PTV News
 https://live.msnetworks.net/ptv-news/master.m3u8
-#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="http://103.86.135.164:25461/images/a8f51789a464f902147c225864af072b.png" group-title="Sports",PTV Sports
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="http://103.86.135.164:25461/images/a8f51789a464f902147c225864af072b.png" group-title="Sports",PTV Sports
 https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="http://103.86.135.164:25461/images/a8f51789a464f902147c225864af072b.png" group-title="Sports",PTV Sports
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="http://103.86.135.164:25461/images/a8f51789a464f902147c225864af072b.png" group-title="Sports",PTV Sports
 http://103.86.135.164:25461/mispltest/m247/226
-#EXTINF:-1 tvg-logo="https://i.imgur.com/q3ij8wO.png" group-title="News",Public News
+#EXTINF:-1 tvg-id="PublicNews.pk" tvg-logo="https://i.imgur.com/q3ij8wO.png" group-title="News",Public News
 https://s4.ideationtec.live/Public_News_HD/Public_News_HD.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/TedWqfL.png" group-title="News",Roze News
+#EXTINF:-1 tvg-id="RozeNews.pk" tvg-logo="https://i.imgur.com/TedWqfL.png" group-title="News",Roze News
 https://s5.ideationtec.live/Roze_News/Roze_News.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/r3U4A1P.png" tvg-id="SamaaTV.pk@SD" group-title="News",Samaa TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/r3U4A1P.png" tvg-id="SamaaTV.pk" group-title="News",Samaa TV
 https://live.msnetworks.net/samma-news/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/r3U4A1P.png" tvg-id="SamaaTV.pk@SD" group-title="News",Samaa TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/r3U4A1P.png" tvg-id="SamaaTV.pk" group-title="News",Samaa TV
 https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" group-title="Religious",Saudi Sunnah
 https://s1.ideationtec.live/Saudi_Sunnah_HD/Saudi_Sunnah_HD.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yYMh3JJ.png" group-title="News",Such TV
+#EXTINF:-1 tvg-id="SuchTV.pk" tvg-logo="https://i.imgur.com/yYMh3JJ.png" group-title="News",Such TV
 https://s4.ideationtec.live/Such_TV_HD/Such_TV_HD.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FeSntVO.jpg" group-title="News",Suno News
+#EXTINF:-1 tvg-id="SunoNewsHD.pk" tvg-logo="https://i.imgur.com/FeSntVO.jpg" group-title="News",Suno News
 https://live.msnetworks.net/suno-news/master.m3u8
-#EXTINF:-1 tvg-logo="http://103.86.135.164:25461/images/92340c3ffce2786ad99174a6ab8e6227.png" group-title="Sports",Ten Sports
+#EXTINF:-1 tvg-id="TenSportsPakistan.pk" tvg-logo="http://103.86.135.164:25461/images/92340c3ffce2786ad99174a6ab8e6227.png" group-title="Sports",Ten Sports
 http://103.86.135.164:25461/mispltest/m247/34
