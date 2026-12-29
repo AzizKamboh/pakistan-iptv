@@ -2,14 +2,8 @@
 #PLAYLIST:Pakistan
 #EXTINF:-1 group-title="News",24 News HD
 https://live.msnetworks.net/24-news/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="24NewsHD.pk@SD",24 News HD
-https://vodzong.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
 #EXTINF:-1 group-title="News",92 News HD
 https://live.msnetworks.net/92-news/master.m3u8
-#EXTINF:-1 group-title="News",365 News
-https://live.msnetworks.net/365-news/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="365News.pk@SD",365 News
-https://vodzong.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
 #EXTINF:-1 group-title="News",365 News
 https://s4.ideationtec.live/News_365/News_365.m3u8
 #EXTINF:-1 group-title="Sports and Travel",A Sports
