@@ -1,5 +1,5 @@
 import gzip, io, re, urllib.request, datetime as dt, xml.etree.ElementTree as ET
-RAW = 'https://raw.githubusercontent.com/AzizKamboh/pakistan-iptv/main/'
+RAW = 'https://raw.githubusercontent.com/AzizKamboh/pakistan-iptv/8ca9e552a6dfd6454b3e9dd396fb0ddb8ac6caa6/'
 def get(u):
     req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'})
     d = urllib.request.urlopen(req, timeout=90).read()
