@@ -103,8 +103,6 @@ https://live.msnetworks.net/ptv-news/master.m3u8
 #EXTINF:-1 group-title="Sports and Travel" tvg-id="PTVSports.pk@SD",PTV Sports
 https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 group-title="News",Public News
-https://live.msnetworks.net/public-tv/master.m3u8
-#EXTINF:-1 group-title="News",Public News
 https://s4.ideationtec.live/Public_News_HD/Public_News_HD.m3u8
 #EXTINF:-1 group-title="News",Roze News
 https://s5.ideationtec.live/Roze_News/Roze_News.m3u8
