@@ -60,7 +60,7 @@ https://s4.ideationtec.live/Geo_News/Geo_News.m3u8
 https://s5.ideationtec.live/GNN_HD/GNN_HD.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7XeYSR3.png" group-title="News",GTV News
 https://s4.ideationtec.live/GTV_News_HD/GTV_News_HD.m3u8
-#EXTINF:-1 tvg-logo="http://103.86.135.164:25461/images/d870a256a519d0c6cbabe2ad24a2f4c4.png" group-title="Movies",HBO
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/HBO_HD_logo.png?width=300" group-title="Movies",HBO
 http://103.86.135.164:25461/mispltest/m247/222
 #EXTINF:-1 tvg-id="HumNews.pk" tvg-logo="https://i.imgur.com/9OroocT.png" group-title="News",Hum News
 https://live.msnetworks.net/hum-news/master.m3u8
@@ -98,9 +98,9 @@ https://live.msnetworks.net/ptv-global/master.m3u8
 https://live.msnetworks.net/ptv-home/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Fpn8VU7.png" tvg-id="PTVNews.pk" group-title="News",PTV News
 https://live.msnetworks.net/ptv-news/master.m3u8
-#EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="http://103.86.135.164:25461/images/a8f51789a464f902147c225864af072b.png" group-title="Sports",PTV Sports
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports",PTV Sports
 https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="http://103.86.135.164:25461/images/a8f51789a464f902147c225864af072b.png" group-title="Sports",PTV Sports
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports",PTV Sports
 http://103.86.135.164:25461/mispltest/m247/226
 #EXTINF:-1 tvg-id="PublicNews.pk" tvg-logo="https://i.imgur.com/q3ij8wO.png" group-title="News",Public News
 https://s4.ideationtec.live/Public_News_HD/Public_News_HD.m3u8
@@ -116,5 +116,5 @@ https://s1.ideationtec.live/Saudi_Sunnah_HD/Saudi_Sunnah_HD.m3u8
 https://s4.ideationtec.live/Such_TV_HD/Such_TV_HD.m3u8
 #EXTINF:-1 tvg-id="SunoNewsHD.pk" tvg-logo="https://i.imgur.com/FeSntVO.jpg" group-title="News",Suno News
 https://live.msnetworks.net/suno-news/master.m3u8
-#EXTINF:-1 tvg-id="TenSportsPakistan.pk" tvg-logo="http://103.86.135.164:25461/images/92340c3ffce2786ad99174a6ab8e6227.png" group-title="Sports",Ten Sports
+#EXTINF:-1 tvg-id="TenSportsPakistan.pk" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="Sports",Ten Sports
 http://103.86.135.164:25461/mispltest/m247/34
