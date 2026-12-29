@@ -89,10 +89,6 @@ https://vodzong.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qD9cj27.jpg" group-title="News",Metro One
 https://s4.ideationtec.live/Metro_One/Metro_One.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9mrbPRs.png" tvg-id="NeoNews.pk@SD" group-title="News",Neo News
-https://live.msnetworks.net/neo-news/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9mrbPRs.png" tvg-id="NeoNews.pk@SD" group-title="News",Neo News
-https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9mrbPRs.png" tvg-id="NeoNews.pk@SD" group-title="News",Neo News
 https://s5.ideationtec.live/Neo_News/Neo_News.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2N45SPQ.png" tvg-id="NewsOne.pk@SD" group-title="News",News One
 https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8
