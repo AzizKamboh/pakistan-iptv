@@ -43,7 +43,7 @@ function playlistIds() {
 }
 
 async function download() {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ channel: 'chrome' });  // preinstalled on GitHub runners
   try {
     const page = await browser.newPage({ locale: 'en-US', timezoneId: 'Asia/Karachi' });
     let channels, guide;
