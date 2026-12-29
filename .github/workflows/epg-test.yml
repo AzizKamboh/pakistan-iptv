@@ -6,16 +6,23 @@ permissions: {}
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
-      - name: Fetch Shoq TV EPG
+      - name: Try request variations
         run: |
+          base="https://epg1007.shoqtv.com.pk:31444/iptvepg/api/rel/query/allchannels-prevue-time"
+          key="MTAwNHxlbmd8NjJ8MHw0fDAwMXwwMDB8MDA"
           day=$(TZ=Asia/Karachi date +%Y.%m.%d)
           now=$(TZ=Asia/Karachi date +%Y%m%d%H%M%S)
-          url="https://epg1007.shoqtv.com.pk:31444/iptvepg/api/rel/query/allchannels-prevue-time?querydate=${day}&requestkey=MTAwNHxlbmd8NjJ8MHw0fDAwMXwwMDB8MDA%253D&timestamp=${now}"
-          code=$(curl -sS -m 90 -o epg.json -w '%{http_code}' "$url") || echo "curl failed with exit $?"
-          echo "HTTP status: $code"
-          if [ -s epg.json ]; then
-            echo "Size: $(wc -c < epg.json) bytes"
-            head -c 4000 epg.json; echo
-          fi
+          ua="Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+          try() {
+            label="$1"; shift
+            : > out
+            code=$(curl -sS -m 60 -o out -w '%{http_code}' "$@") || true
+            echo "== $label: HTTP $code, $(wc -c < out) bytes"
+            head -c 2500 out; echo
+          }
+          try "original link" "$base?querydate=2026.12.29&requestkey=${key}%253D&timestamp=20261229105641"
+          try "key encoded once" "$base?querydate=${day}&requestkey=${key}%3D&timestamp=${now}"
+          try "browser headers" -A "$ua" -H "Referer: https://shoqtv.com.pk/" -H "Origin: https://shoqtv.com.pk" -H "Accept: application/json" "$base?querydate=${day}&requestkey=${key}%253D&timestamp=${now}"
+          try "POST" -X POST "$base?querydate=${day}&requestkey=${key}%253D&timestamp=${now}"
