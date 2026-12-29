@@ -1,12 +1,14 @@
 #EXTM3U
 #PLAYLIST:Pakistan
-#EXTINF:-1 group-title="News",24 News HD
+#EXTINF:-1 group-title="News",24 News
 https://live.msnetworks.net/24-news/master.m3u8
-#EXTINF:-1 group-title="News",92 News HD
+#EXTINF:-1 group-title="News",24 News
+https://s4.ideationtec.live/Channel_24_HD/Channel_24_HD.m3u8
+#EXTINF:-1 group-title="News",92 News
 https://live.msnetworks.net/92-news/master.m3u8
 #EXTINF:-1 group-title="News",365 News
 https://s4.ideationtec.live/News_365/News_365.m3u8
-#EXTINF:-1 group-title="Sports and Travel",A Sports
+#EXTINF:-1 group-title="Sports",A Sports
 https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 group-title="Entertainment",A-Plus
 https://s3.ideationtec.live/A_Plus/A_Plus.m3u8
@@ -20,61 +22,59 @@ https://s5.ideationtec.live/AAN_HD/AAN_HD.m3u8
 https://live.msnetworks.net/saudi-tv/master.m3u8
 #EXTINF:-1 group-title="Entertainment",ARY Digital
 https://live.msnetworks.net/ary-digital/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="ARYNews.pk@SD",ARY News
+#EXTINF:-1 tvg-id="ARYNews.pk@SD" group-title="News",ARY News
 https://live.msnetworks.net/ary-news/master.m3u8
-#EXTINF:-1 group-title="Entertainment",aurlife
+#EXTINF:-1 group-title="Lifestyle",Aur Life
 https://s3.ideationtec.live/Aur_Life/Aur_Life.m3u8
-#EXTINF:-1 group-title="Regional" tvg-id="AVTKhyber.pk@SD",AVT Khyber
+#EXTINF:-1 tvg-id="AVTKhyber.pk@SD" group-title="Regional",AVT Khyber
 https://live.msnetworks.net/avy-khyber/master.m3u8
 #EXTINF:-1 group-title="Entertainment",BOL Entertainment
 https://s2.ideationtec.live/BOL_Entertainment_HD/BOL_Entertainment_HD.m3u8
 #EXTINF:-1 group-title="News",BOL News
 https://s5.ideationtec.live/BOL_News_HD/BOL_News_HD.m3u8
-#EXTINF:-1 group-title="News" tvg-id="CapitalTV.pk@SD",Capital TV
+#EXTINF:-1 tvg-id="CapitalTV.pk@SD" group-title="News",Capital TV
 https://vodzong.mjunoon.tv:8087/streamtest/111M/chunks.m3u8
 #EXTINF:-1 group-title="News",Channel 5
 https://live.msnetworks.net/channal-5/master.m3u8
-#EXTINF:-1 group-title="News",Channel 24
-https://s4.ideationtec.live/Channel_24_HD/Channel_24_HD.m3u8
 #EXTINF:-1 group-title="News",City 42
 https://live.msnetworks.net/city-42/master.m3u8
 #EXTINF:-1 group-title="News",Dawn News
 https://s5.ideationtec.live/Dawn/Dawn.m3u8
-#EXTINF:-1 group-title="Sports and Travel",Discover Pakistan
+#EXTINF:-1 group-title="Lifestyle",Discover Pakistan
 https://s3.ideationtec.live/Discover_Pakistan/Discover_Pakistan.m3u8
 #EXTINF:-1 group-title="News",Dunya News
 https://live.msnetworks.net/dunya-news/master.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-id="ExpressEntertainment.pk@SD",Express Entertainment
+#EXTINF:-1 tvg-id="ExpressEntertainment.pk@SD" group-title="Entertainment",Express Entertainment
 https://live.msnetworks.net/express-ent/master.m3u8
 #EXTINF:-1 group-title="News",Express News
 https://live.msnetworks.net/express-news/master.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-id="Filmax.pk@SD",Filmax
+#EXTINF:-1 tvg-id="Filmax.pk@SD" group-title="Movies",Filmax
 https://s3.ideationtec.live/Filmax/Filmax.m3u8
 #EXTINF:-1 group-title="Kids",GEM Junior
 https://live.msnetworks.net/gem-junior/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="GeoNews.pk@SD",Geo News
+#EXTINF:-1 tvg-id="GeoNews.pk@SD" group-title="News",Geo News
 https://live.msnetworks.net/geo-news/master.m3u8
-#EXTINF:-1 group-title="News",Geo News
+#EXTINF:-1 tvg-id="GeoNews.pk@SD" group-title="News",Geo News
 https://s4.ideationtec.live/Geo_News/Geo_News.m3u8
 #EXTINF:-1 group-title="News",GNN
 https://s5.ideationtec.live/GNN_HD/GNN_HD.m3u8
 #EXTINF:-1 group-title="News",GTV News
 https://s4.ideationtec.live/GTV_News_HD/GTV_News_HD.m3u8
-#EXTINF:-1 tvg-logo="http://103.86.135.164:25461/images/d870a256a519d0c6cbabe2ad24a2f4c4.png" group-title="Entertainment",HBO
+#EXTINF:-1 tvg-logo="http://103.86.135.164:25461/images/d870a256a519d0c6cbabe2ad24a2f4c4.png" group-title="Movies",HBO
 http://103.86.135.164:25461/mispltest/m247/222
 #EXTINF:-1 group-title="News",Hum News
 https://live.msnetworks.net/hum-news/master.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-id="HumSitaray.pk@SD",Hum Sitaray
+#EXTINF:-1 tvg-id="HumSitaray.pk@SD" group-title="Entertainment",Hum Sitaray
 https://live.msnetworks.net/hum-sitaray/master.m3u8
 #EXTINF:-1 group-title="Entertainment",In Plus
 https://live.msnetworks.net/in-plus/master.m3u8
-#EXTINF:-1 group-title="Music" tvg-id="JalwaTV.pk@SD",Jalwa
+#EXTINF:-1 tvg-id="JalwaTV.pk@SD" group-title="Music",Jalwa
 https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
-#EXTINF:-1 group-title="Regional" tvg-id="Kay2HD.pk@SD",Kay2 TV
+#EXTINF:-1 tvg-id="Kay2HD.pk@SD" group-title="Regional",Kay2 TV
 https://live.msnetworks.net/kay-2/master.m3u8
 #EXTINF:-1 group-title="Kids",KidZone
 https://live.msnetworks.net/kidzone/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="KTNNews.pk@SD",KTN News
+#EXTINF:-1 tvg-id="KTNNews.pk@SD" group-title="News",KTN News
 https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8
 #EXTINF:-1 group-title="News",Lahore News
 https://live.msnetworks.net/lahore-news/master.m3u8
@@ -84,35 +84,35 @@ https://live.msnetworks.net/lahore-rang/master.m3u8
 https://s3.ideationtec.live/LTN_Family_HD/LTN_Family_HD.m3u8
 #EXTINF:-1 group-title="Religious",Madani Channel
 https://live.msnetworks.net/madani-tv/master.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-id="MasalaTV.pk@SD",Masala TV
+#EXTINF:-1 tvg-id="MasalaTV.pk@SD" group-title="Lifestyle",Masala TV
 https://vodzong.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
 #EXTINF:-1 group-title="News",Metro One
 https://s4.ideationtec.live/Metro_One/Metro_One.m3u8
-#EXTINF:-1 group-title="News",Neo News
+#EXTINF:-1 tvg-id="NeoNews.pk@SD" group-title="News",Neo News
 https://live.msnetworks.net/neo-news/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="NeoNews.pk@SD",Neo News
+#EXTINF:-1 tvg-id="NeoNews.pk@SD" group-title="News",Neo News
 https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8
-#EXTINF:-1 group-title="News",Neo News
+#EXTINF:-1 tvg-id="NeoNews.pk@SD" group-title="News",Neo News
 https://s5.ideationtec.live/Neo_News/Neo_News.m3u8
-#EXTINF:-1 group-title="News" tvg-id="NewsOne.pk@SD",News One
+#EXTINF:-1 tvg-id="NewsOne.pk@SD" group-title="News",News One
 https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-id="PTVGlobal.pk@SD",PTV Global
+#EXTINF:-1 tvg-id="PTVGlobal.pk@SD" group-title="Entertainment",PTV Global
 https://live.msnetworks.net/ptv-global/master.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-id="PTVHome.pk@SD",PTV Home
+#EXTINF:-1 tvg-id="PTVHome.pk@SD" group-title="Entertainment",PTV Home
 https://live.msnetworks.net/ptv-home/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="PTVNews.pk@SD",PTV News
+#EXTINF:-1 tvg-id="PTVNews.pk@SD" group-title="News",PTV News
 https://live.msnetworks.net/ptv-news/master.m3u8
-#EXTINF:-1 group-title="Sports and Travel" tvg-id="PTVSports.pk@SD",PTV Sports
+#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="http://103.86.135.164:25461/images/a8f51789a464f902147c225864af072b.png" group-title="Sports",PTV Sports
 https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="http://103.86.135.164:25461/images/a8f51789a464f902147c225864af072b.png" group-title="Sports and Travel",PTV Sports HD
+#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="http://103.86.135.164:25461/images/a8f51789a464f902147c225864af072b.png" group-title="Sports",PTV Sports
 http://103.86.135.164:25461/mispltest/m247/226
 #EXTINF:-1 group-title="News",Public News
 https://s4.ideationtec.live/Public_News_HD/Public_News_HD.m3u8
 #EXTINF:-1 group-title="News",Roze News
 https://s5.ideationtec.live/Roze_News/Roze_News.m3u8
-#EXTINF:-1 group-title="News",Samaa TV
+#EXTINF:-1 tvg-id="SamaaTV.pk@SD" group-title="News",Samaa TV
 https://live.msnetworks.net/samma-news/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="SamaaTV.pk@SD",Samaa TV
+#EXTINF:-1 tvg-id="SamaaTV.pk@SD" group-title="News",Samaa TV
 https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8
 #EXTINF:-1 group-title="Religious",Saudi Sunnah
 https://s1.ideationtec.live/Saudi_Sunnah_HD/Saudi_Sunnah_HD.m3u8
@@ -120,5 +120,5 @@ https://s1.ideationtec.live/Saudi_Sunnah_HD/Saudi_Sunnah_HD.m3u8
 https://s4.ideationtec.live/Such_TV_HD/Such_TV_HD.m3u8
 #EXTINF:-1 group-title="News",Suno News
 https://live.msnetworks.net/suno-news/master.m3u8
-#EXTINF:-1 tvg-logo="http://103.86.135.164:25461/images/92340c3ffce2786ad99174a6ab8e6227.png" group-title="Sports and Travel",Ten Sports
+#EXTINF:-1 tvg-logo="http://103.86.135.164:25461/images/92340c3ffce2786ad99174a6ab8e6227.png" group-title="Sports",Ten Sports
 http://103.86.135.164:25461/mispltest/m247/34
