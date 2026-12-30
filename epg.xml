@@ -13,425 +13,424 @@
   <channel id="ARYNews.pk"><display-name>ARY News</display-name></channel>
   <channel id="ARYDigital.pk"><display-name>ARY Digital</display-name></channel>
   <channel id="GeoNews.pk"><display-name>Geo News</display-name></channel>
-  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="PTVHome.pk"><title>BARBAROSA (DRAMA SERIAL) (Repeat)</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="PTVHome.pk"><title>MORNING @ HOME (Repeat)</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="PTVHome.pk"><title>DAR AND DARLLING (Repeat)</title></programme>
-  <programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="PTVHome.pk"><title>ASLAM KA GAON (Repeat)</title></programme>
-  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="PTVHome.pk"><title>AAWAY KA AAWA (Repeat)</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230003000 +0000" channel="PTVHome.pk"><title>SURA AR REHMAN (QARI ABDUL BASIT) (Repeat)</title></programme>
-  <programme start="20261230003000 +0000" stop="20261230010000 +0000" channel="PTVHome.pk"><title>RAAH-E-HIDAYAAT (Repeat)</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="PTVHome.pk"><title>IQRA</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230023000 +0000" channel="PTVHome.pk"><title>JADEED TALEEM AUR INTEHAPASANDI (FRESH)</title></programme>
-  <programme start="20261230023000 +0000" stop="20261230040000 +0000" channel="PTVHome.pk"><title>RISING PAKISTAN (LIVE)</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="PTVHome.pk"><title>PAKISTAN FOOD AND TRAVEL (Repeat)</title></programme>
-  <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="PTVHome.pk"><title>KHATTA MEETHA (Repeat)</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230070000 +0000" channel="PTVHome.pk"><title>MORNING @ HOME: (LIVE)</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230081000 +0000" channel="PTVHome.pk"><title>MOR MOHARAN (Repeat)</title></programme>
-  <programme start="20261230081000 +0000" stop="20261230091000 +0000" channel="PTVHome.pk"><title>SUKHANWAR (Repeat)</title></programme>
-  <programme start="20261230091000 +0000" stop="20261230100000 +0000" channel="PTVHome.pk"><title>SEHAN (Repeat)</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230103000 +0000" channel="PTVHome.pk"><title>SARAY SUR HAMARAY (Repeat)</title></programme>
-  <programme start="20261230103000 +0000" stop="20261230110000 +0000" channel="PTVHome.pk"><title>AAWAY KA AAWA (Repeat)</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230122000 +0000" channel="PTVHome.pk"><title>RISING PAKISTAN (Repeat)</title></programme>
-  <programme start="20261230122000 +0000" stop="20261230123000 +0000" channel="PTVHome.pk"><title>AL-QURA’AN</title></programme>
-  <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="PTVHome.pk"><title>LITTLE CHEF (Repeat)</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="PTVHome.pk"><title>PAKISTAN FOOD AND TRAVEL (FRESH)</title></programme>
-  <programme start="20261230133000 +0000" stop="20261230141000 +0000" channel="PTVHome.pk"><title>KHATTA MEETHA (Repeat)</title></programme>
-  <programme start="20261230141000 +0000" stop="20261230144500 +0000" channel="PTVHome.pk"><title>SEHAN</title></programme>
-  <programme start="20261230144500 +0000" stop="20261230160000 +0000" channel="PTVHome.pk"><title>MOR MOHARAN</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230161000 +0000" channel="PTVHome.pk"><title>KHABARNAMA (HEADLINES ONLY) (LIVE)</title></programme>
-  <programme start="20261230161000 +0000" stop="20261230170000 +0000" channel="PTVHome.pk"><title>DAR AND DARLLING (FRESH)</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="PTVHome.pk"><title>SEHAN (Repeat)</title></programme>
   <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="PTVHome.pk"><title>MOR MOHARAN (Repeat)</title></programme>
-  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="ExpressEntertainment.pk"><title>Ranjish</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="ExpressEntertainment.pk"><title>Masoom</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="ExpressEntertainment.pk"><title>Khel Kay Jeet</title></programme>
-  <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="ExpressEntertainment.pk"><title>The Talk Talk Show Sonya Hussain</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="ExpressEntertainment.pk"><title>Masoom</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230050000 +0000" channel="ExpressEntertainment.pk"><title>The Talk Talk Show Sonya Hussain</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="ExpressEntertainment.pk"><title>Ranjish</title></programme>
-  <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="ExpressEntertainment.pk"><title>Masoom</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230090000 +0000" channel="ExpressEntertainment.pk"><title>Khel Kay Jeet</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="ExpressEntertainment.pk"><title>Ranjish</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="ExpressEntertainment.pk"><title>Masoom</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="ExpressEntertainment.pk"><title>Ranjish</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="ExpressEntertainment.pk"><title>Arafta</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="ExpressEntertainment.pk"><title>Ranjish</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="ExpressEntertainment.pk"><title>Masoom</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="PTVHome.pk"><title>MORNING @ HOME: (Repeat)</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="PTVHome.pk"><title>DAR AND DARLLING (Repeat)</title></programme>
+  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="PTVHome.pk"><title>SEHAN (Repeat)</title></programme>
+  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="PTVHome.pk"><title>KHATTA MEETHA (Repeat)</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="PTVHome.pk"><title>SURA AR REHMAN (Repeat)</title></programme>
+  <programme start="20261231003000 +0000" stop="20261231010000 +0000" channel="PTVHome.pk"><title>HAWA SAY FATIMA (Repeat)</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="PTVHome.pk"><title>IQRA (TILAWAT-E-QURAN + TARJUMA+ TAFSEER + NATIONAL ANTHEM)</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="PTVHome.pk"><title>ROSHNI (FRESH)</title></programme>
+  <programme start="20261231023000 +0000" stop="20261231040000 +0000" channel="PTVHome.pk"><title>RISING PAKISTAN (LIVE)</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="PTVHome.pk"><title>SIGNATURE TUNE (Repeat)</title></programme>
+  <programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="PTVHome.pk"><title>TASHREEF LAYE (Repeat)</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231070000 +0000" channel="PTVHome.pk"><title>MORNING @ HOME: (LIVE)</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231081000 +0000" channel="PTVHome.pk"><title>MORNING @ HOME: 120’ (L) (LIVE)</title></programme>
+  <programme start="20261231081000 +0000" stop="20261231091000 +0000" channel="PTVHome.pk"><title>DAR AND DARLLING (Repeat)</title></programme>
+  <programme start="20261231091000 +0000" stop="20261231100000 +0000" channel="PTVHome.pk"><title>SEHAN (Repeat)</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231101000 +0000" channel="PTVHome.pk"><title>LITTLE CHEF (Repeat))</title></programme>
+  <programme start="20261231101000 +0000" stop="20261231103000 +0000" channel="PTVHome.pk"><title>KUNDAN KI EID (EID PLAY) (Repeat)</title></programme>
+  <programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="PTVHome.pk"><title>DOLI KE SUPER FAMILY (Repeat)</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231122000 +0000" channel="PTVHome.pk"><title>RISING PAKISTAN (Repeat)</title></programme>
+  <programme start="20261231122000 +0000" stop="20261231123000 +0000" channel="PTVHome.pk"><title>AL-QURA’AN</title></programme>
+  <programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="PTVHome.pk"><title>SARAY SUR HAMARAY (Repeat)</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231133000 +0000" channel="PTVHome.pk"><title>SIGNATURE TUNE (Repeat)</title></programme>
+  <programme start="20261231133000 +0000" stop="20261231141000 +0000" channel="PTVHome.pk"><title>TASHREEF LAYE (Repeat)</title></programme>
+  <programme start="20261231141000 +0000" stop="20261231144500 +0000" channel="PTVHome.pk"><title>SOAP</title></programme>
+  <programme start="20261231144500 +0000" stop="20261231160000 +0000" channel="PTVHome.pk"><title>MOR MOHARAN</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231161000 +0000" channel="PTVHome.pk"><title>KHABARNAMA (HEADLINES ONLY) (PTV NEWS) (LIVE)</title></programme>
+  <programme start="20261231161000 +0000" stop="20261231170000 +0000" channel="PTVHome.pk"><title>SUR GYAN (Repeat)</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="PTVHome.pk"><title>SEHAN (Repeat)</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="PTVHome.pk"><title>MOR MOHARAN (Repeat)</title></programme>
   <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="ExpressEntertainment.pk"><title>Arafta</title></programme>
-  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="APlusTV.pk"><title>Mushrik-(Repeat)</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="APlusTV.pk"><title>Ahl e Wafa</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="APlusTV.pk"><title>Haan Qabool hai</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="APlusTV.pk"><title>Noor</title></programme>
-  <programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="APlusTV.pk"><title>Mere Jeenay ki Wajah</title></programme>
-  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="APlusTV.pk"><title>Kaisi Khushi Le Ke Aya Chand</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="APlusTV.pk"><title>Noor</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="APlusTV.pk"><title>Irfan Al Quran</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="APlusTV.pk"><title>Nikki &amp; Buddy</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="APlusTV.pk"><title>Ishq Mein Kafir</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="APlusTV.pk"><title>Noor</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230070000 +0000" channel="APlusTV.pk"><title>Morning with Juggun - Live</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="APlusTV.pk"><title>Han Qabool hai</title></programme>
-  <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="APlusTV.pk"><title>Sotan</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="APlusTV.pk"><title>Bohtan</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="APlusTV.pk"><title>Anokhi</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="APlusTV.pk"><title>Kambakht Tanno - (Repeat)</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="APlusTV.pk"><title>Zara Sambhal Kay</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="APlusTV.pk"><title>Shikwa Nahi Kisi se - (Repeat)</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="APlusTV.pk"><title>Kambakht Tanno</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="APlusTV.pk"><title>Inteha e Ishq</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="APlusTV.pk"><title>Ghamand</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="APlusTV.pk"><title>Zara Sambhal Kay</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="ExpressEntertainment.pk"><title>Masoom</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230230000 +0000" channel="ExpressEntertainment.pk"><title>Khel Kay Jeet</title></programme>
+  <programme start="20261230230000 +0000" stop="20261231010000 +0000" channel="ExpressEntertainment.pk"><title>The Talk Talk Show Umer Alam</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="ExpressEntertainment.pk"><title>Masoom</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231050000 +0000" channel="ExpressEntertainment.pk"><title>The Talk Talk Show Umer Alam</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
+  <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="ExpressEntertainment.pk"><title>Masoom</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="ExpressEntertainment.pk"><title>Khel Kay Jeet</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="ExpressEntertainment.pk"><title>Ranjish</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="ExpressEntertainment.pk"><title>Masoom</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="ExpressEntertainment.pk"><title>Ranjish</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="ExpressEntertainment.pk"><title>Arafta</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="ExpressEntertainment.pk"><title>Hum Bhi Ji Lain</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="ExpressEntertainment.pk"><title>Masoom</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="ExpressEntertainment.pk"><title>Dayen</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="ExpressEntertainment.pk"><title>Arafta</title></programme>
   <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="APlusTV.pk"><title>Morning with Juggun - (Repeat)</title></programme>
-  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="AajEntertainment.pk"><title>Roha Repeat</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="AajEntertainment.pk"><title>Biwi Se Biwi Tak Repeat</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229213000 +0000" channel="AajEntertainment.pk"><title>Aaj Ka Tarka Repeat</title></programme>
-  <programme start="20261229213000 +0000" stop="20261229223000 +0000" channel="AajEntertainment.pk"><title>Courtroom Repeat</title></programme>
-  <programme start="20261229223000 +0000" stop="20261229233000 +0000" channel="AajEntertainment.pk"><title>Live With Ghamdi</title></programme>
-  <programme start="20261229233000 +0000" stop="20261230003000 +0000" channel="AajEntertainment.pk"><title>Quran E Pak Talawat-O-Tarjuma</title></programme>
-  <programme start="20261230003000 +0000" stop="20261230010000 +0000" channel="AajEntertainment.pk"><title>Naat E Rasool E Maqbool (Saww)</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="AajEntertainment.pk"><title>Biwi Se Biwi Tak Repeat</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="AajEntertainment.pk"><title>Khawa Repeat</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="AajEntertainment.pk"><title>Choki # 420  Repeat</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="AajEntertainment.pk"><title>Voa (View- ) Repeat</title></programme>
-  <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="AajEntertainment.pk"><title>Meri Kahani Repeat</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230063000 +0000" channel="AajEntertainment.pk"><title>Aaj Ka Tarka Repeat</title></programme>
-  <programme start="20261230063000 +0000" stop="20261230070000 +0000" channel="AajEntertainment.pk"><title>Choki # 420  Repeat</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="AajEntertainment.pk"><title>Saif Aur Haya Ki Kahani Repeat</title></programme>
-  <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="AajEntertainment.pk"><title>Main Baanjh Nahi Hon Repeat</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="AajEntertainment.pk"><title>Sajda-E-Ishq Repeat</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="AajEntertainment.pk"><title>Lal Mai Repeat</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="AajEntertainment.pk"><title>Aaj Pakistan Fresh</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230133000 +0000" channel="AajEntertainment.pk"><title>Aaj Ka Tarka Fresh</title></programme>
-  <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="AajEntertainment.pk"><title>Voa (View- ) Fresh</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="AajEntertainment.pk"><title>Sajda-E-Ishq Repeat</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="AajEntertainment.pk"><title>Roha Fresh</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="AajEntertainment.pk"><title>Saif Aur Haya Ki Kahani Fresh</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="AajEntertainment.pk"><title>Lal Mai Repeat</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="APlusTV.pk"><title>Kaisi Khushi Le Ke Aya Chand</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="APlusTV.pk"><title>Haan Qabool Hai</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="APlusTV.pk"><title>Mere Jeenay ki Wajah</title></programme>
+  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="APlusTV.pk"><title>Nikki &amp; Buddy</title></programme>
+  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="APlusTV.pk"><title>Thays</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="APlusTV.pk"><title>Ahl e Wafa</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="APlusTV.pk"><title>Irfan Al Quran</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="APlusTV.pk"><title>Nikki &amp; Buddy</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="APlusTV.pk"><title>Aurat Kahani Asma Nabeel Ke Sath</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="APlusTV.pk"><title>Morning with Juggun - Live</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231070000 +0000" channel="APlusTV.pk"><title>Morning with Juggun - Live</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="APlusTV.pk"><title>Haan Qabool hai</title></programme>
+  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="APlusTV.pk"><title>Inteha e Ishq- (Repeat)</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="APlusTV.pk"><title>Bohtan</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="APlusTV.pk"><title>Anokhi</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="APlusTV.pk"><title>Kambakht Tanno - (Repeat)</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="APlusTV.pk"><title>Zara Sambhal Kay - (Repeat)</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="APlusTV.pk"><title>Haqeeqat - (Repeat)</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="APlusTV.pk"><title>Kambakht Tanno</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="APlusTV.pk"><title>Bari Phuppo</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="APlusTV.pk"><title>Ghamand</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="APlusTV.pk"><title>Zara Sambhal Kay</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="APlusTV.pk"><title>Morning with Juggun - (Repeat)</title></programme>
   <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="AajEntertainment.pk"><title>Roha Repeat</title></programme>
-  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="HumSitaray.pk"><title>Aik Thi Misaal</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="HumSitaray.pk"><title>Kankar</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="HumSitaray.pk"><title>Tonite With Hsy - (S - 04)</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="HumSitaray.pk"><title>Joru Ka Ghulam</title></programme>
-  <programme start="20261229213000 +0000" stop="20261229220000 +0000" channel="HumSitaray.pk"><title>Extras</title></programme>
-  <programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="HumSitaray.pk"><title>Kitne Girhain Baqi Hain</title></programme>
-  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="HumSitaray.pk"><title>Kitne Girhain Baqi Hain</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="HumSitaray.pk"><title>Pantene Hum Bridal Couture Week 2019 Lhr</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials Nazr E Bad</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials Nazr E Bad</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="HumSitaray.pk"><title>Kankar</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="HumSitaray.pk"><title>Tonite With Hsy - (S - 04)</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials Yeh Raha Dil</title></programme>
-  <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials Yeh Raha Dil</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="HumSitaray.pk"><title>Aik Thi Misaal</title></programme>
-  <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="HumSitaray.pk"><title>Kankar</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="HumSitaray.pk"><title>Joru Ka Ghulam</title></programme>
-  <programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="HumSitaray.pk"><title>Extras</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="HumSitaray.pk"><title>Cover Page</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="HumSitaray.pk"><title>Kitne Girhain Baqi Hain</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials - Tabeer</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials - Tabeer</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="HumSitaray.pk"><title>Aik Thi Misaal</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="HumSitaray.pk"><title>Kankar</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="HumSitaray.pk"><title>Tonite With Hsy - (S - 04)</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="HumSitaray.pk"><title>Joru Ka Ghulam</title></programme>
-  <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="HumSitaray.pk"><title>Extras</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="AajEntertainment.pk"><title>Saif Aur Haya Ki Kahani Repeat</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230213000 +0000" channel="AajEntertainment.pk"><title>Aaj Ka Tarka Repeat</title></programme>
+  <programme start="20261230213000 +0000" stop="20261230223000 +0000" channel="AajEntertainment.pk"><title>Hum Sab Ajeeb Se Hain Repeat</title></programme>
+  <programme start="20261230223000 +0000" stop="20261230233000 +0000" channel="AajEntertainment.pk"><title>Live With Ghamdi</title></programme>
+  <programme start="20261230233000 +0000" stop="20261231003000 +0000" channel="AajEntertainment.pk"><title>Quran E Pak Talawat-O-Tarjuma</title></programme>
+  <programme start="20261231003000 +0000" stop="20261231010000 +0000" channel="AajEntertainment.pk"><title>Naat E Rasool E Maqbool (Saww)</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="AajEntertainment.pk"><title>Courtroom Repeat</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="AajEntertainment.pk"><title>Main Kamli Repeat</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="AajEntertainment.pk"><title>Lal Mai Repeat</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="AajEntertainment.pk"><title>Voa (View- ) Repeat</title></programme>
+  <programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="AajEntertainment.pk"><title>Aaj Zara Hutt Ke Repeat</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231063000 +0000" channel="AajEntertainment.pk"><title>Aaj Ka Tarka Repeat</title></programme>
+  <programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="AajEntertainment.pk"><title>Hollywood Haftawar Repeat</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="AajEntertainment.pk"><title>Saif Aur Haya Ki Kahani Repeat</title></programme>
+  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="AajEntertainment.pk"><title>Lal Mai Repeat</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="AajEntertainment.pk"><title>Roha Repeat</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="AajEntertainment.pk"><title>Sajda-E-Ishq Repeat</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="AajEntertainment.pk"><title>Aaj Pakistan Fresh</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231133000 +0000" channel="AajEntertainment.pk"><title>Aaj Ka Tarka Fresh</title></programme>
+  <programme start="20261231133000 +0000" stop="20261231140000 +0000" channel="AajEntertainment.pk"><title>Voa (View- ) Fresh</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="AajEntertainment.pk"><title>Lal Mai Repeat</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="AajEntertainment.pk"><title>Main Baanjh Nahi Hon Fresh</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="AajEntertainment.pk"><title>Meray Humdum Repeat</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="AajEntertainment.pk"><title>Sajda-E-Ishq Repeat</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="AajEntertainment.pk"><title>Main Baanjh Nahi Hon Repeat</title></programme>
   <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="HumSitaray.pk"><title>Aik Thi Misaal</title></programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="MasalaTV.pk"><title>Kolson Kitchen Diaries</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="MasalaTV.pk"><title>Food Diaries (Zarnak Sidhwa)</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="MasalaTV.pk"><title>Dawat (Abida Baloch)- Repeat</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="MasalaTV.pk"><title>Masala Morning (Shireen Anwer) -Repeat 60 Mins</title></programme>
-  <programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="MasalaTV.pk"><title>Nestle Ramzan Ki Lazzat</title></programme>
-  <programme start="20261229223000 +0000" stop="20261229233000 +0000" channel="MasalaTV.pk"><title>Tarka (Rida Aftab) - Repeat</title></programme>
-  <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="MasalaTV.pk"><title>Sehri Time</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="MasalaTV.pk"><title>Lazzat (Samina Jalil) - Repeat</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="MasalaTV.pk"><title>Food Panda</title></programme>
-  <programme start="20261230013000 +0000" stop="20261230023000 +0000" channel="MasalaTV.pk"><title>Dawat (Abida Baloch)- Repeat</title></programme>
-  <programme start="20261230023000 +0000" stop="20261230030000 +0000" channel="MasalaTV.pk"><title>Kolson Kitchen Diaries</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="MasalaTV.pk"><title>Masala Morning (Shireen Anwer) - Repeat</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="MasalaTV.pk"><title>Nestle Ramzan Ki Lazzat</title></programme>
-  <programme start="20261230043000 +0000" stop="20261230053000 +0000" channel="MasalaTV.pk"><title>Food Diaries (Zarnak Sidhwa) - Repeat</title></programme>
-  <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="MasalaTV.pk"><title>Food Panda</title></programme>
-  <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="MasalaTV.pk"><title>Masala Morning (Shireen Anwer) - Live 60 Mins</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230073000 +0000" channel="MasalaTV.pk"><title>Chatpatay Chatkharay 2018</title></programme>
-  <programme start="20261230073000 +0000" stop="20261230083000 +0000" channel="MasalaTV.pk"><title>Dawat (Abida Baloch) - Live 60 Mins</title></programme>
-  <programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="MasalaTV.pk"><title>Food Craft</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="MasalaTV.pk"><title>Tarka (Rida Aftab) - Live 60 Mins</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230103000 +0000" channel="MasalaTV.pk"><title>Kolson Kitchen Diaries</title></programme>
-  <programme start="20261230103000 +0000" stop="20261230113000 +0000" channel="MasalaTV.pk"><title>Food Diaries (Zarnak Sidhwa) - Live 60 Mins</title></programme>
-  <programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="MasalaTV.pk"><title>Food Panda</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="MasalaTV.pk"><title>Lazzat (Samina Jalil) -Live 60 Min</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="MasalaTV.pk"><title>Nestle Ramzan Ki Lazzat</title></programme>
-  <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="MasalaTV.pk"><title>Fauji Foods NurPur</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230141000 +0000" channel="MasalaTV.pk"><title>Iftar Time</title></programme>
-  <programme start="20261230141000 +0000" stop="20261230150000 +0000" channel="MasalaTV.pk"><title>Masala Morning (Shireen Anwer) -Repeat 60 Mins</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="MasalaTV.pk"><title>CHEF HUNT (SEASON 3)</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="MasalaTV.pk"><title>Food Panda</title></programme>
-  <programme start="20261230163000 +0000" stop="20261230173000 +0000" channel="MasalaTV.pk"><title>Dawat (Abida Baloch)- Repeat</title></programme>
-  <programme start="20261230173000 +0000" stop="20261230183000 +0000" channel="MasalaTV.pk"><title>Lazzat (Samina Jalil) - Repeat</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="HumSitaray.pk"><title>Kankar</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="HumSitaray.pk"><title>Tonite With Hsy - (S - 04)</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="HumSitaray.pk"><title>Joru Ka Ghulam</title></programme>
+  <programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="HumSitaray.pk"><title>Extras</title></programme>
+  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials Nazr E Bad</title></programme>
+  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials Nazr E Bad</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="HumSitaray.pk"><title>Tonite With Hsy - (S - 04)</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials - Tabeer</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials - Tabeer</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="HumSitaray.pk"><title>Kankar</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="HumSitaray.pk"><title>Cover Page</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231070000 +0000" channel="HumSitaray.pk"><title>Friday Classic Telefilm</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="HumSitaray.pk"><title>Aik Thi Misaal</title></programme>
+  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="HumSitaray.pk"><title>Kankar</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="HumSitaray.pk"><title>Joru Ka Ghulam</title></programme>
+  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="HumSitaray.pk"><title>Extras</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="HumSitaray.pk"><title>The Aftermoon Show - (S - 2)</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="HumSitaray.pk"><title>Pantene Hum Bridal Couture Week 2019 Lhr</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials Yeh Raha Dil</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="HumSitaray.pk"><title>Blockbuster Serials Yeh Raha Dil</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="HumSitaray.pk"><title>Aik Thi Misaal</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="HumSitaray.pk"><title>Kankar</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="HumSitaray.pk"><title>Cover Page</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231173000 +0000" channel="HumSitaray.pk"><title>Joru Ka Ghulam</title></programme>
+  <programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="HumSitaray.pk"><title>Extras</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="HumSitaray.pk"><title>Aik Thi Misaal</title></programme>
   <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="MasalaTV.pk"><title>Kolson Kitchen Diaries</title></programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="KidsZone.pk"><title>Miraculous Ladybug</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="KidsZone.pk"><title>Jungle Book</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="KidsZone.pk"><title>PeterPan</title></programme>
-  <programme start="20261229213000 +0000" stop="20261229220000 +0000" channel="KidsZone.pk"><title>Max Steel</title></programme>
-  <programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="KidsZone.pk"><title>Robin Hood</title></programme>
-  <programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="KidsZone.pk"><title>Seven &amp; Me</title></programme>
-  <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="KidsZone.pk"><title>Blinky Bill</title></programme>
-  <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="KidsZone.pk"><title>Miraculous Ladybug</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="KidsZone.pk"><title>PeterPan</title></programme>
-  <programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="KidsZone.pk"><title>Max Steel</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230023000 +0000" channel="KidsZone.pk"><title>Robin Hood</title></programme>
-  <programme start="20261230023000 +0000" stop="20261230030000 +0000" channel="KidsZone.pk"><title>Seven &amp; Me</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230033000 +0000" channel="KidsZone.pk"><title>Blinky Bill</title></programme>
-  <programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="KidsZone.pk"><title>Miraculous Ladybug</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="KidsZone.pk"><title>Jungle Book</title></programme>
-  <programme start="20261230060000 +0000" stop="20261230063000 +0000" channel="KidsZone.pk"><title>PeterPan</title></programme>
-  <programme start="20261230063000 +0000" stop="20261230070000 +0000" channel="KidsZone.pk"><title>Max Steel</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230073000 +0000" channel="KidsZone.pk"><title>Robin Hood</title></programme>
-  <programme start="20261230073000 +0000" stop="20261230080000 +0000" channel="KidsZone.pk"><title>Seven &amp; Me</title></programme>
-  <programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="KidsZone.pk"><title>Blinky Bill</title></programme>
-  <programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="KidsZone.pk"><title>Miraculous Ladybug</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="KidsZone.pk"><title>Jungle Book</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230113000 +0000" channel="KidsZone.pk"><title>PeterPan</title></programme>
-  <programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="KidsZone.pk"><title>Max Steel</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="KidsZone.pk"><title>Robin Hood</title></programme>
-  <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="KidsZone.pk"><title>Seven &amp; Me</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="KidsZone.pk"><title>Blinky Bill</title></programme>
-  <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="KidsZone.pk"><title>Miraculous Ladybug</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="KidsZone.pk"><title>Jungle Book</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="KidsZone.pk"><title>PeterPan</title></programme>
-  <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="KidsZone.pk"><title>Max Steel</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="KidsZone.pk"><title>Robin Hood</title></programme>
-  <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="KidsZone.pk"><title>Seven &amp; Me</title></programme>
-  <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="KidsZone.pk"><title>Blinky Bill</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="MasalaTV.pk"><title>Food Diaries (Zarnak Sidhwa)</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="MasalaTV.pk"><title>Dawat (Abida Baloch)- Repeat</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="MasalaTV.pk"><title>Masala Morning (Shireen Anwer) -Repeat 60 Mins</title></programme>
+  <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="MasalaTV.pk"><title>Nestle Ramzan Ki Lazzat</title></programme>
+  <programme start="20261230223000 +0000" stop="20261230233000 +0000" channel="MasalaTV.pk"><title>Tarka (Rida Aftab) - Repeat</title></programme>
+  <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="MasalaTV.pk"><title>Sehri Time</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="MasalaTV.pk"><title>Lazzat (Samina Jalil) - Repeat</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="MasalaTV.pk"><title>Food Panda</title></programme>
+  <programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="MasalaTV.pk"><title>Dawat (Abida Baloch)- Repeat</title></programme>
+  <programme start="20261231023000 +0000" stop="20261231030000 +0000" channel="MasalaTV.pk"><title>Kolson Kitchen Diaries</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="MasalaTV.pk"><title>Masala Morning (Shireen Anwer) - Repeat</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="MasalaTV.pk"><title>Nestle Ramzan Ki Lazzat</title></programme>
+  <programme start="20261231043000 +0000" stop="20261231053000 +0000" channel="MasalaTV.pk"><title>Food Diaries (Zarnak Sidhwa) - Repeat</title></programme>
+  <programme start="20261231053000 +0000" stop="20261231060000 +0000" channel="MasalaTV.pk"><title>Food Panda</title></programme>
+  <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="MasalaTV.pk"><title>Masala Morning (Shireen Anwer) - Live 60 Mins</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231073000 +0000" channel="MasalaTV.pk"><title>Chatpatay Chatkharay 2018</title></programme>
+  <programme start="20261231073000 +0000" stop="20261231083000 +0000" channel="MasalaTV.pk"><title>Dawat (Abida Baloch) - Live 60 Mins</title></programme>
+  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="MasalaTV.pk"><title>Food Craft</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="MasalaTV.pk"><title>Tarka (Rida Aftab) - Live 60 Mins</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="MasalaTV.pk"><title>Kolson Kitchen Diaries</title></programme>
+  <programme start="20261231103000 +0000" stop="20261231113000 +0000" channel="MasalaTV.pk"><title>Food Diaries (Zarnak Sidhwa) - Live 60 Mins</title></programme>
+  <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="MasalaTV.pk"><title>Food Panda Episode 08</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="MasalaTV.pk"><title>Lazzat (Samina Jalil) -Live 60 Min</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231133000 +0000" channel="MasalaTV.pk"><title>Nestle Ramzan Ki Lazzat</title></programme>
+  <programme start="20261231133000 +0000" stop="20261231140000 +0000" channel="MasalaTV.pk"><title>Fauji Foods NurPur</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231141000 +0000" channel="MasalaTV.pk"><title>Iftar Time</title></programme>
+  <programme start="20261231141000 +0000" stop="20261231150000 +0000" channel="MasalaTV.pk"><title>Masala Morning (Shireen Anwer) -Repeat 60 Mins</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="MasalaTV.pk"><title>Tarka (Rida Aftab) - Repeat</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="MasalaTV.pk"><title>Food Panda</title></programme>
+  <programme start="20261231163000 +0000" stop="20261231173000 +0000" channel="MasalaTV.pk"><title>Dawat (Abida Baloch)- Repeat</title></programme>
+  <programme start="20261231173000 +0000" stop="20261231183000 +0000" channel="MasalaTV.pk"><title>Lazzat (Samina Jalil) - Repeat</title></programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="MasalaTV.pk"><title>Ramzan Mazaidar</title></programme>
   <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
-  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="92NewsHD.pk"><title>Cross Talk (Fresh)</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="92NewsHD.pk"><title>Breaking Views With Malik (Repeat)</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="92NewsHD.pk"><title>Muqabil (Repeat)</title></programme>
-  <programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
-  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="92NewsHD.pk"><title>Subh-E-Noor (Repeat)</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="92NewsHD.pk"><title>Morning Religious Package</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="92NewsHD.pk"><title>Subh-E-Noor (Live)</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="92NewsHD.pk"><title>Muqabil (Repeat)</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="92NewsHD.pk"><title>Ho Kia Raha Hai (Repeat)</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="92NewsHD.pk"><title>Breaking Views With Malik (Repeat)</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="92NewsHD.pk"><title>Muqabil (Repeat)</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="92NewsHD.pk"><title>Cross Talk (Repeat)</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="92NewsHD.pk"><title>92 @ 5 (Live)</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="92NewsHD.pk"><title>Ho Kia Raha Hai (Live)</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="92NewsHD.pk"><title>Breaking Views With Malik (Live)</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="92NewsHD.pk"><title>Muqabil (Live)</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="KidsZone.pk"><title>Miraculous Ladybug</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="KidsZone.pk"><title>Jungle Book</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="KidsZone.pk"><title>PeterPan</title></programme>
+  <programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="KidsZone.pk"><title>Max Steel</title></programme>
+  <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="KidsZone.pk"><title>Robin Hood</title></programme>
+  <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="KidsZone.pk"><title>Seven &amp; Me</title></programme>
+  <programme start="20261230230000 +0000" stop="20261230233000 +0000" channel="KidsZone.pk"><title>Blinky Bill</title></programme>
+  <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="KidsZone.pk"><title>Miraculous Ladybug</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="KidsZone.pk"><title>PeterPan</title></programme>
+  <programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="KidsZone.pk"><title>Max Steel</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="KidsZone.pk"><title>Robin Hood</title></programme>
+  <programme start="20261231023000 +0000" stop="20261231030000 +0000" channel="KidsZone.pk"><title>Seven &amp; Me</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231033000 +0000" channel="KidsZone.pk"><title>Blinky Bill</title></programme>
+  <programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="KidsZone.pk"><title>Miraculous Ladybug</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="KidsZone.pk"><title>Jungle Book</title></programme>
+  <programme start="20261231060000 +0000" stop="20261231063000 +0000" channel="KidsZone.pk"><title>PeterPan</title></programme>
+  <programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="KidsZone.pk"><title>Max Steel</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231073000 +0000" channel="KidsZone.pk"><title>Robin Hood</title></programme>
+  <programme start="20261231073000 +0000" stop="20261231080000 +0000" channel="KidsZone.pk"><title>Seven &amp; Me</title></programme>
+  <programme start="20261231080000 +0000" stop="20261231083000 +0000" channel="KidsZone.pk"><title>Blinky Bill</title></programme>
+  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="KidsZone.pk"><title>Miraculous Ladybug</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="KidsZone.pk"><title>Jungle Book</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="KidsZone.pk"><title>PeterPan</title></programme>
+  <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="KidsZone.pk"><title>Max Steel</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231123000 +0000" channel="KidsZone.pk"><title>Robin Hood</title></programme>
+  <programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="KidsZone.pk"><title>Seven &amp; Me</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231133000 +0000" channel="KidsZone.pk"><title>Blinky Bill</title></programme>
+  <programme start="20261231133000 +0000" stop="20261231140000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="KidsZone.pk"><title>Miraculous Ladybug</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="KidsZone.pk"><title>Jungle Book</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="KidsZone.pk"><title>PeterPan</title></programme>
+  <programme start="20261231163000 +0000" stop="20261231170000 +0000" channel="KidsZone.pk"><title>Max Steel</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231173000 +0000" channel="KidsZone.pk"><title>Robin Hood</title></programme>
+  <programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="KidsZone.pk"><title>Seven &amp; Me</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="KidsZone.pk"><title>Blinky Bill</title></programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="KidsZone.pk"><title>Power Players</title></programme>
   <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="92NewsHD.pk"><title>Cross Talk (Fresh)</title></programme>
-  <programme start="20261229180300 +0000" stop="20261229190000 +0000" channel="DunyaNews.pk"><title>Mazaq Raat</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="DunyaNews.pk"><title>News @ 12 AM</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="DunyaNews.pk"><title>News @ 01 AM</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="DunyaNews.pk"><title>News @ 02 AM</title></programme>
-  <programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="DunyaNews.pk"><title>News @ 03 AM</title></programme>
-  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="DunyaNews.pk"><title>News @ 04 AM</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="DunyaNews.pk"><title>News @ 05 AM</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="DunyaNews.pk"><title>News @ 06 AM</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="DunyaNews.pk"><title>News @ 07 AM</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="DunyaNews.pk"><title>News @ 08 AM</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="DunyaNews.pk"><title>News @ 09 AM</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="DunyaNews.pk"><title>News @ 10 AM</title></programme>
-  <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="DunyaNews.pk"><title>News @ 11 AM</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="DunyaNews.pk"><title>News @ 12 PM</title></programme>
-  <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="DunyaNews.pk"><title>News @ 01 PM</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="DunyaNews.pk"><title>News @ 02 PM</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="DunyaNews.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="DunyaNews.pk"><title>News @ 04 PM</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="DunyaNews.pk"><title>News @ 05 PM</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="DunyaNews.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230140300 +0000" channel="DunyaNews.pk"><title>News Headlines</title></programme>
-  <programme start="20261230140300 +0000" stop="20261230150000 +0000" channel="DunyaNews.pk"><title>Nuqta e Nazar</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230150300 +0000" channel="DunyaNews.pk"><title>News Headlines</title></programme>
-  <programme start="20261230150300 +0000" stop="20261230160000 +0000" channel="DunyaNews.pk"><title>On The Front</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="DunyaNews.pk"><title>News Hour</title></programme>
-  <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="DunyaNews.pk"><title>Dunya Kamran Khan Kay Saath</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230170300 +0000" channel="DunyaNews.pk"><title>News Headlines</title></programme>
-  <programme start="20261230170300 +0000" stop="20261230180000 +0000" channel="DunyaNews.pk"><title>Dunya Kamran Khan Kay Saath</title></programme>
-  <programme start="20261230180000 +0000" stop="20261230180300 +0000" channel="DunyaNews.pk"><title>News Headlines</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="92NewsHD.pk"><title>Breaking Views With Malik (Repeat)</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="92NewsHD.pk"><title>Muqabil (Repeat)</title></programme>
+  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
+  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="92NewsHD.pk"><title>Subh-E-Noor (Repeat)</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="92NewsHD.pk"><title>Morning Religious Package</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="92NewsHD.pk"><title>Subh-E-Noor (Live)</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="92NewsHD.pk"><title>Muqabil (Repeat)</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="92NewsHD.pk"><title>Ho Kia Raha Hai (Repeat)</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="92NewsHD.pk"><title>Breaking Views With Malik (Repeat)</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="92NewsHD.pk"><title>Muqabil (Repeat)</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="92NewsHD.pk"><title>Cross Talk (Repeat)</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="92NewsHD.pk"><title>92 @ 5 (Live)</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="92NewsHD.pk"><title>Ho Kia Raha Hai (Live)</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="92NewsHD.pk"><title>Breaking Views With Malik (Live)</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="92NewsHD.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="92NewsHD.pk"><title>Muqabil (Live)</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="92NewsHD.pk"><title>Cross Talk (Fresh)</title></programme>
   <programme start="20261230180300 +0000" stop="20261230190000 +0000" channel="DunyaNews.pk"><title>Mazaq Raat</title></programme>
-  <programme start="20261229180500 +0000" stop="20261229190000 +0000" channel="SamaaTV.pk"><title>Had Kar Di</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229200500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261229200500 +0000" stop="20261229210000 +0000" channel="SamaaTV.pk"><title>Nadeem Malik Live (Repeat)</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229210500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261229210500 +0000" stop="20261229220000 +0000" channel="SamaaTV.pk"><title>Had Kar Di (Repeat)</title></programme>
-  <programme start="20261229220000 +0000" stop="20261229220500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261229220500 +0000" stop="20261229230000 +0000" channel="SamaaTV.pk"><title>Red Line with Talat Hussain ®</title></programme>
-  <programme start="20261229230000 +0000" stop="20261229230500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261229230500 +0000" stop="20261230000000 +0000" channel="SamaaTV.pk"><title>Naya Din (Repeat)</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230000500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230000500 +0000" stop="20261230010000 +0000" channel="SamaaTV.pk"><title>Naya Din (Repeat)</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230010500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230010500 +0000" stop="20261230020000 +0000" channel="SamaaTV.pk"><title>Had Kar Di (Repeat)</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230020500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230020500 +0000" stop="20261230030000 +0000" channel="SamaaTV.pk"><title>Straight Talk with Ayesha Bakhsh (Repeat)</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230040500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230040500 +0000" stop="20261230050000 +0000" channel="SamaaTV.pk"><title>Naya Din</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230050500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230050500 +0000" stop="20261230060000 +0000" channel="SamaaTV.pk"><title>Naya Din</title></programme>
-  <programme start="20261230060000 +0000" stop="20261230060500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230060500 +0000" stop="20261230070000 +0000" channel="SamaaTV.pk"><title>Qutb Online</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230080000 +0000" stop="20261230080500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230080500 +0000" stop="20261230090000 +0000" channel="SamaaTV.pk"><title>Nadeem Malik Live (Repeat)</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230090500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230090500 +0000" stop="20261230100000 +0000" channel="SamaaTV.pk"><title>Red Line with Talat Hussain (Repeat)</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230110500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230110500 +0000" stop="20261230120000 +0000" channel="SamaaTV.pk"><title>Had Kar Di (Repeat)</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230120500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230120500 +0000" stop="20261230130000 +0000" channel="SamaaTV.pk"><title>Game Set Match</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230140300 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230140300 +0000" stop="20261230150000 +0000" channel="SamaaTV.pk"><title>Straight Talk with Ayesha Bakhsh</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230150300 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230150300 +0000" stop="20261230160000 +0000" channel="SamaaTV.pk"><title>Nadeem Malik Live</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230170300 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
-  <programme start="20261230170300 +0000" stop="20261230180000 +0000" channel="SamaaTV.pk"><title>Red Line with Talat Hussain</title></programme>
-  <programme start="20261230180000 +0000" stop="20261230180500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="DunyaNews.pk"><title>News @ 12 AM</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="DunyaNews.pk"><title>News @ 01 AM</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="DunyaNews.pk"><title>News @ 02 AM</title></programme>
+  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="DunyaNews.pk"><title>News @ 03 AM</title></programme>
+  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="DunyaNews.pk"><title>News @ 04 AM</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="DunyaNews.pk"><title>News @ 05 AM</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="DunyaNews.pk"><title>News @ 06 AM</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="DunyaNews.pk"><title>News @ 07 AM</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="DunyaNews.pk"><title>News @ 08 AM</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="DunyaNews.pk"><title>News @ 09 AM</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="DunyaNews.pk"><title>News @ 10 AM</title></programme>
+  <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="DunyaNews.pk"><title>News @ 11 AM</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="DunyaNews.pk"><title>News @ 12 PM</title></programme>
+  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="DunyaNews.pk"><title>News @ 01 PM</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="DunyaNews.pk"><title>News @ 02 PM</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="DunyaNews.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="DunyaNews.pk"><title>News @ 04 PM</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="DunyaNews.pk"><title>News @ 05 PM</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="DunyaNews.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231140300 +0000" channel="DunyaNews.pk"><title>News Headlines</title></programme>
+  <programme start="20261231140300 +0000" stop="20261231150000 +0000" channel="DunyaNews.pk"><title>Nuqta-E-Nazer</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231150300 +0000" channel="DunyaNews.pk"><title>News Headlines</title></programme>
+  <programme start="20261231150300 +0000" stop="20261231160000 +0000" channel="DunyaNews.pk"><title>On The Front</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="DunyaNews.pk"><title>News Hour</title></programme>
+  <programme start="20261231163000 +0000" stop="20261231170000 +0000" channel="DunyaNews.pk"><title>Dunya Kamran Khan Kay Saath</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231170300 +0000" channel="DunyaNews.pk"><title>News Headlines</title></programme>
+  <programme start="20261231170300 +0000" stop="20261231180000 +0000" channel="DunyaNews.pk"><title>Dunya Kamran Khan Kay Saath</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231180300 +0000" channel="DunyaNews.pk"><title>News Headlines</title></programme>
+  <programme start="20261231180300 +0000" stop="20261231190000 +0000" channel="DunyaNews.pk"><title>Hasb-E-Hall</title></programme>
   <programme start="20261230180500 +0000" stop="20261230190000 +0000" channel="SamaaTV.pk"><title>Had Kar Di</title></programme>
-  <programme start="20261229180300 +0000" stop="20261229190000 +0000" channel="ARYNews.pk"><title>11th HOUR</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229190500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261229190500 +0000" stop="20261229200000 +0000" channel="ARYNews.pk"><title>News @ 0000</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229200500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261229200500 +0000" stop="20261229210000 +0000" channel="ARYNews.pk"><title>Off The Record (Repeat)</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229210500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261229210500 +0000" stop="20261229220000 +0000" channel="ARYNews.pk"><title>Khabar Mohammad Malick Kay Sath (Repeat)</title></programme>
-  <programme start="20261229220000 +0000" stop="20261229220500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261229220500 +0000" stop="20261229230000 +0000" channel="ARYNews.pk"><title>News @ 0300</title></programme>
-  <programme start="20261229230000 +0000" stop="20261229230500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261229230500 +0000" stop="20261230000000 +0000" channel="ARYNews.pk"><title>11th HOUR (Repeat)</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230000500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230000500 +0000" stop="20261230010000 +0000" channel="ARYNews.pk"><title>The Reporters (Repeat)</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230010500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230010500 +0000" stop="20261230020000 +0000" channel="ARYNews.pk"><title>News @ 0600</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230020500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230020500 +0000" stop="20261230030000 +0000" channel="ARYNews.pk"><title>Khabar Mohammad Malick Kay Sath (Repeat)</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230030500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230030500 +0000" stop="20261230040000 +0000" channel="ARYNews.pk"><title>News @ 0800</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230040300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230040300 +0000" stop="20261230050000 +0000" channel="ARYNews.pk"><title>Bakhabar Savera</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230050300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230050300 +0000" stop="20261230060000 +0000" channel="ARYNews.pk"><title>Bakhabar Savera</title></programme>
-  <programme start="20261230060000 +0000" stop="20261230060500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230060500 +0000" stop="20261230070000 +0000" channel="ARYNews.pk"><title>The Reporters (Repeat)</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230070500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230070500 +0000" stop="20261230080000 +0000" channel="ARYNews.pk"><title>News @ 1200 Hrs</title></programme>
-  <programme start="20261230080000 +0000" stop="20261230080500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230080500 +0000" stop="20261230090000 +0000" channel="ARYNews.pk"><title>Off The Record (Repeat)</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230090500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230090500 +0000" stop="20261230100000 +0000" channel="ARYNews.pk"><title>Khabar Mohammad Malick Kay Sath (Repeat)</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230100500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230100500 +0000" stop="20261230110000 +0000" channel="ARYNews.pk"><title>News @ 3</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230110500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230110500 +0000" stop="20261230120000 +0000" channel="ARYNews.pk"><title>Bks (Repeat)</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230120500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230120500 +0000" stop="20261230123000 +0000" channel="ARYNews.pk"><title>Half Hourly News</title></programme>
-  <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="ARYNews.pk"><title>Sports Room</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230130500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230130500 +0000" stop="20261230140000 +0000" channel="ARYNews.pk"><title>News @ 6</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230140300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230140300 +0000" stop="20261230150000 +0000" channel="ARYNews.pk"><title>The Reporters</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230150300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230150300 +0000" stop="20261230160000 +0000" channel="ARYNews.pk"><title>Off The Record</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230160500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230160500 +0000" stop="20261230170000 +0000" channel="ARYNews.pk"><title>News @ 9</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230170300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
-  <programme start="20261230170300 +0000" stop="20261230180000 +0000" channel="ARYNews.pk"><title>Khabar Mohammad Malick Kay Sath</title></programme>
-  <programme start="20261230180000 +0000" stop="20261230180300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230200500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261230200500 +0000" stop="20261230210000 +0000" channel="SamaaTV.pk"><title>Nadeem Malik Live (Repeat)</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230210500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261230210500 +0000" stop="20261230220000 +0000" channel="SamaaTV.pk"><title>Had Kar Di (Repeat)</title></programme>
+  <programme start="20261230220000 +0000" stop="20261230220500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261230220500 +0000" stop="20261230230000 +0000" channel="SamaaTV.pk"><title>Red Line with Talat Hussain ®</title></programme>
+  <programme start="20261230230000 +0000" stop="20261230230500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261230230500 +0000" stop="20261231000000 +0000" channel="SamaaTV.pk"><title>Naya Din (Repeat)</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231000500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231000500 +0000" stop="20261231010000 +0000" channel="SamaaTV.pk"><title>Naya Din (Repeat)</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231010500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231010500 +0000" stop="20261231020000 +0000" channel="SamaaTV.pk"><title>Had Kar Di (Repeat)</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231020500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231020500 +0000" stop="20261231030000 +0000" channel="SamaaTV.pk"><title>Straight Talk with Ayesha Bakhsh (Repeat)</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231040500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231040500 +0000" stop="20261231050000 +0000" channel="SamaaTV.pk"><title>Naya Din</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231050500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231050500 +0000" stop="20261231060000 +0000" channel="SamaaTV.pk"><title>Naya Din</title></programme>
+  <programme start="20261231060000 +0000" stop="20261231060500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231060500 +0000" stop="20261231070000 +0000" channel="SamaaTV.pk"><title>Qutb Online</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231080000 +0000" stop="20261231080500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231080500 +0000" stop="20261231090000 +0000" channel="SamaaTV.pk"><title>Nadeem Malik Live (Repeat)</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231090500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231090500 +0000" stop="20261231100000 +0000" channel="SamaaTV.pk"><title>Red Line with Talat Hussain (Repeat)</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231110500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231110500 +0000" stop="20261231120000 +0000" channel="SamaaTV.pk"><title>Had Kar Di (Repeat)</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231120500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231120500 +0000" stop="20261231130000 +0000" channel="SamaaTV.pk"><title>Game Set Match</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231140300 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231140300 +0000" stop="20261231150000 +0000" channel="SamaaTV.pk"><title>Straight Talk with Ayesha Bakhsh</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231150300 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231150300 +0000" stop="20261231160000 +0000" channel="SamaaTV.pk"><title>Nadeem Malik Live</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="SamaaTV.pk"><title>News Bulletin</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231170300 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231170300 +0000" stop="20261231180000 +0000" channel="SamaaTV.pk"><title>Red Line with Talat Hussain</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231180500 +0000" channel="SamaaTV.pk"><title>News Headlines</title></programme>
+  <programme start="20261231180500 +0000" stop="20261231190000 +0000" channel="SamaaTV.pk"><title>Had Kar Di</title></programme>
   <programme start="20261230180300 +0000" stop="20261230190000 +0000" channel="ARYNews.pk"><title>11th HOUR</title></programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="ARYDigital.pk"><title>Bulbulay</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="ARYDigital.pk"><title>Rutba - 25</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="ARYDigital.pk"><title>Mera Ghar - 43</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="ARYDigital.pk"><title>Lagan Lagi - 49</title></programme>
-  <programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="ARYDigital.pk"><title>Good Morning Pakistan</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230003000 +0000" channel="ARYDigital.pk"><title>Naatain</title></programme>
-  <programme start="20261230003000 +0000" stop="20261230010000 +0000" channel="ARYDigital.pk"><title>Iqra</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="ARYDigital.pk"><title>Sharpasand</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="ARYDigital.pk"><title>Lagan Lagi - 47</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="ARYDigital.pk"><title>Mera Ghar - 41</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230063000 +0000" channel="ARYDigital.pk"><title>Good Morning Pakistan</title></programme>
-  <programme start="20261230063000 +0000" stop="20261230070000 +0000" channel="ARYDigital.pk"><title>Bulbulay</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230090000 +0000" channel="ARYDigital.pk"><title>Mera Ghar 42 - 43</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="ARYDigital.pk"><title>Rutba - 25</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230120000 +0000" channel="ARYDigital.pk"><title>Lagan Lagi 48 - 49</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="ARYDigital.pk"><title>Dar-e-Nijaat - 41</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="ARYDigital.pk"><title>Mera Ghar - 43</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="ARYDigital.pk"><title>Mera Ghar - 44</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="ARYDigital.pk"><title>Hey Fam - 31</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="ARYDigital.pk"><title>Lagan Lagi - 50</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230183000 +0000" channel="ARYDigital.pk"><title>Sharpasand</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230190500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261230190500 +0000" stop="20261230200000 +0000" channel="ARYNews.pk"><title>News @ 0000</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230200500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261230200500 +0000" stop="20261230210000 +0000" channel="ARYNews.pk"><title>Off The Record (Repeat)</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230210500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261230210500 +0000" stop="20261230220000 +0000" channel="ARYNews.pk"><title>Khabar Mohammad Malick Kay Sath (Repeat)</title></programme>
+  <programme start="20261230220000 +0000" stop="20261230220500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261230220500 +0000" stop="20261230230000 +0000" channel="ARYNews.pk"><title>News @ 0300</title></programme>
+  <programme start="20261230230000 +0000" stop="20261230230500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261230230500 +0000" stop="20261231000000 +0000" channel="ARYNews.pk"><title>11th HOUR (Repeat)</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231000500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231000500 +0000" stop="20261231010000 +0000" channel="ARYNews.pk"><title>The Reporters (Repeat)</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231010500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231010500 +0000" stop="20261231020000 +0000" channel="ARYNews.pk"><title>News @ 0600</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231020500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231020500 +0000" stop="20261231030000 +0000" channel="ARYNews.pk"><title>Khabar Mohammad Malick Kay Sath (Repeat)</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231030500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231030500 +0000" stop="20261231040000 +0000" channel="ARYNews.pk"><title>News @ 0800</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231040300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231040300 +0000" stop="20261231050000 +0000" channel="ARYNews.pk"><title>Bakhabar Savera</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231050300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231050300 +0000" stop="20261231060000 +0000" channel="ARYNews.pk"><title>Bakhabar Savera</title></programme>
+  <programme start="20261231060000 +0000" stop="20261231060500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231060500 +0000" stop="20261231070000 +0000" channel="ARYNews.pk"><title>The Reporters (Repeat)</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231070500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231070500 +0000" stop="20261231080000 +0000" channel="ARYNews.pk"><title>News @ 1200 Hrs</title></programme>
+  <programme start="20261231080000 +0000" stop="20261231080500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231080500 +0000" stop="20261231090000 +0000" channel="ARYNews.pk"><title>Off The Record (Repeat)</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231090500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231090500 +0000" stop="20261231100000 +0000" channel="ARYNews.pk"><title>Khabar Mohammad Malick Kay Sath (Repeat)</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231100500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231100500 +0000" stop="20261231110000 +0000" channel="ARYNews.pk"><title>News @ 3</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231110500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231110500 +0000" stop="20261231120000 +0000" channel="ARYNews.pk"><title>Bks (Repeat)</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231120500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231120500 +0000" stop="20261231123000 +0000" channel="ARYNews.pk"><title>Half Hourly News</title></programme>
+  <programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="ARYNews.pk"><title>Sports Room</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231130500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231130500 +0000" stop="20261231140000 +0000" channel="ARYNews.pk"><title>News @ 6</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231140300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231140300 +0000" stop="20261231150000 +0000" channel="ARYNews.pk"><title>The Reporters</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231150300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231150300 +0000" stop="20261231160000 +0000" channel="ARYNews.pk"><title>Off The Record</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231160500 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231160500 +0000" stop="20261231170000 +0000" channel="ARYNews.pk"><title>News @ 9</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231170300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231170300 +0000" stop="20261231180000 +0000" channel="ARYNews.pk"><title>Khabar Mohammad Malick Kay Sath</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231180300 +0000" channel="ARYNews.pk"><title>Headlines</title></programme>
+  <programme start="20261231180300 +0000" stop="20261231190000 +0000" channel="ARYNews.pk"><title>11th HOUR</title></programme>
   <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="ARYDigital.pk"><title>Bulbulay</title></programme>
-  <programme start="20261229180500 +0000" stop="20261229190000 +0000" channel="GeoNews.pk"><title>Apas Ki Baat (Fresh)</title></programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="GeoNews.pk"><title>News @ 12</title></programme>
-  <programme start="20261229200000 +0000" stop="20261229200500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261229200500 +0000" stop="20261229210000 +0000" channel="GeoNews.pk"><title>Capital Talk(Repeat)</title></programme>
-  <programme start="20261229210000 +0000" stop="20261229210500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261229210500 +0000" stop="20261229220000 +0000" channel="GeoNews.pk"><title>Aaj Shahzaib Khanzada Kay Saath (Repeat)</title></programme>
-  <programme start="20261229220000 +0000" stop="20261229220500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261229220500 +0000" stop="20261229230000 +0000" channel="GeoNews.pk"><title>Report card (Repeat)</title></programme>
-  <programme start="20261229230000 +0000" stop="20261229230500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261229230500 +0000" stop="20261230000000 +0000" channel="GeoNews.pk"><title>Apas Ki Baat (Repeat)</title></programme>
-  <programme start="20261230000000 +0000" stop="20261230000500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230000500 +0000" stop="20261230010000 +0000" channel="GeoNews.pk"><title>Capital Talk (Repeat)</title></programme>
-  <programme start="20261230010000 +0000" stop="20261230010500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230010500 +0000" stop="20261230013000 +0000" channel="GeoNews.pk"><title>News @ 6</title></programme>
-  <programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="GeoNews.pk"><title>Score (Repeat)</title></programme>
-  <programme start="20261230020000 +0000" stop="20261230020500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230020500 +0000" stop="20261230030000 +0000" channel="GeoNews.pk"><title>Aaj Shahzaib Khanzada Kay Saath (Repeat)</title></programme>
-  <programme start="20261230030000 +0000" stop="20261230030500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230030500 +0000" stop="20261230040000 +0000" channel="GeoNews.pk"><title>News @ 8:00</title></programme>
-  <programme start="20261230040000 +0000" stop="20261230040500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230040500 +0000" stop="20261230050000 +0000" channel="GeoNews.pk"><title>Geo Pakistan (Fresh)</title></programme>
-  <programme start="20261230050000 +0000" stop="20261230050500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230050500 +0000" stop="20261230060000 +0000" channel="GeoNews.pk"><title>Geo Pakistan (Fresh)</title></programme>
-  <programme start="20261230060000 +0000" stop="20261230060500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230060500 +0000" stop="20261230070000 +0000" channel="GeoNews.pk"><title>Capital Talk (Repeat)</title></programme>
-  <programme start="20261230070000 +0000" stop="20261230070500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230070500 +0000" stop="20261230080000 +0000" channel="GeoNews.pk"><title>News @ 12</title></programme>
-  <programme start="20261230080000 +0000" stop="20261230080500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230080500 +0000" stop="20261230090000 +0000" channel="GeoNews.pk"><title>Apas Ki Baat (Repeat)</title></programme>
-  <programme start="20261230090000 +0000" stop="20261230090500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230090500 +0000" stop="20261230100000 +0000" channel="GeoNews.pk"><title>Aaj Shahzaib Khanzada Kay Saath (Repeat)</title></programme>
-  <programme start="20261230100000 +0000" stop="20261230100500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230100500 +0000" stop="20261230110000 +0000" channel="GeoNews.pk"><title>News @ 15</title></programme>
-  <programme start="20261230110000 +0000" stop="20261230110500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230110500 +0000" stop="20261230120000 +0000" channel="GeoNews.pk"><title>Geo Pakistan (Repeat)</title></programme>
-  <programme start="20261230120000 +0000" stop="20261230120500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230120500 +0000" stop="20261230123000 +0000" channel="GeoNews.pk"><title>News @ 17</title></programme>
-  <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="GeoNews.pk"><title>Score (Fresh)</title></programme>
-  <programme start="20261230130000 +0000" stop="20261230130500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230130500 +0000" stop="20261230140000 +0000" channel="GeoNews.pk"><title>News @ 18</title></programme>
-  <programme start="20261230140000 +0000" stop="20261230140500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230140500 +0000" stop="20261230150000 +0000" channel="GeoNews.pk"><title>Report Card (Fresh)</title></programme>
-  <programme start="20261230150000 +0000" stop="20261230150500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230150500 +0000" stop="20261230160000 +0000" channel="GeoNews.pk"><title>Capital Talk (Fresh)</title></programme>
-  <programme start="20261230160000 +0000" stop="20261230160500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230160500 +0000" stop="20261230170000 +0000" channel="GeoNews.pk"><title>News @ 21</title></programme>
-  <programme start="20261230170000 +0000" stop="20261230170500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
-  <programme start="20261230170500 +0000" stop="20261230180000 +0000" channel="GeoNews.pk"><title>Aaj Shahzaib Khanzada Kay Saath (Fresh)</title></programme>
-  <programme start="20261230180000 +0000" stop="20261230180500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="ARYDigital.pk"><title>Hey Fam - 31</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="ARYDigital.pk"><title>Mera Ghar - 44</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="ARYDigital.pk"><title>Lagan Lagi - 50</title></programme>
+  <programme start="20261230220000 +0000" stop="20261231000000 +0000" channel="ARYDigital.pk"><title>Good Morning Pakistan</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="ARYDigital.pk"><title>Naatain</title></programme>
+  <programme start="20261231003000 +0000" stop="20261231010000 +0000" channel="ARYDigital.pk"><title>Iqra</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="ARYDigital.pk"><title>Sharpasand</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="ARYDigital.pk"><title>Lagan Lagi - 48</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="ARYDigital.pk"><title>Mera Ghar - 42</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231063000 +0000" channel="ARYDigital.pk"><title>Good Morning Pakistan</title></programme>
+  <programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="ARYDigital.pk"><title>Bulbulay</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="ARYDigital.pk"><title>Mera Ghar 43 - 44</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="ARYDigital.pk"><title>Hey Fam - 31</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231120000 +0000" channel="ARYDigital.pk"><title>Lagan Lagi 49 - 50</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="ARYDigital.pk"><title>Dar-e-Nijaat - 42</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="ARYDigital.pk"><title>Mera Ghar - 44</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="ARYDigital.pk"><title>Mera Ghar - 45</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="ARYDigital.pk"><title>Hey Fam - 32</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="ARYDigital.pk"><title>Lagan Lagi - 51</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231203000 +0000" channel="ARYDigital.pk"><title>EBM Pakistan Influencer Awards 2026</title></programme>
   <programme start="20261230180500 +0000" stop="20261230190000 +0000" channel="GeoNews.pk"><title>Apas Ki Baat (Fresh)</title></programme>
+  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="GeoNews.pk"><title>News @ 12</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230200500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261230200500 +0000" stop="20261230210000 +0000" channel="GeoNews.pk"><title>Capital Talk(Repeat)</title></programme>
+  <programme start="20261230210000 +0000" stop="20261230210500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261230210500 +0000" stop="20261230220000 +0000" channel="GeoNews.pk"><title>Aaj Shahzaib Khanzada Kay Saath (Repeat)</title></programme>
+  <programme start="20261230220000 +0000" stop="20261230220500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261230220500 +0000" stop="20261230230000 +0000" channel="GeoNews.pk"><title>Report card (Repeat)</title></programme>
+  <programme start="20261230230000 +0000" stop="20261230230500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261230230500 +0000" stop="20261231000000 +0000" channel="GeoNews.pk"><title>Apas Ki Baat (Repeat)</title></programme>
+  <programme start="20261231000000 +0000" stop="20261231000500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231000500 +0000" stop="20261231010000 +0000" channel="GeoNews.pk"><title>Capital Talk (Repeat)</title></programme>
+  <programme start="20261231010000 +0000" stop="20261231010500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231010500 +0000" stop="20261231013000 +0000" channel="GeoNews.pk"><title>News @ 6</title></programme>
+  <programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="GeoNews.pk"><title>Score (Repeat)</title></programme>
+  <programme start="20261231020000 +0000" stop="20261231020500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231020500 +0000" stop="20261231030000 +0000" channel="GeoNews.pk"><title>Aaj Shahzaib Khanzada Kay Saath (Repeat)</title></programme>
+  <programme start="20261231030000 +0000" stop="20261231030500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231030500 +0000" stop="20261231040000 +0000" channel="GeoNews.pk"><title>News @ 8:00</title></programme>
+  <programme start="20261231040000 +0000" stop="20261231040500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231040500 +0000" stop="20261231050000 +0000" channel="GeoNews.pk"><title>Geo Pakistan (Fresh)</title></programme>
+  <programme start="20261231050000 +0000" stop="20261231050500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231050500 +0000" stop="20261231060000 +0000" channel="GeoNews.pk"><title>Geo Pakistan (Fresh)</title></programme>
+  <programme start="20261231060000 +0000" stop="20261231060500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231060500 +0000" stop="20261231070000 +0000" channel="GeoNews.pk"><title>Capital Talk (Repeat)</title></programme>
+  <programme start="20261231070000 +0000" stop="20261231070500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231070500 +0000" stop="20261231080000 +0000" channel="GeoNews.pk"><title>News @ 12</title></programme>
+  <programme start="20261231080000 +0000" stop="20261231080500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231080500 +0000" stop="20261231090000 +0000" channel="GeoNews.pk"><title>Apas Ki Baat (Repeat)</title></programme>
+  <programme start="20261231090000 +0000" stop="20261231090500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231090500 +0000" stop="20261231100000 +0000" channel="GeoNews.pk"><title>Aaj Shahzaib Khanzada Kay Saath (Repeat)</title></programme>
+  <programme start="20261231100000 +0000" stop="20261231100500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231100500 +0000" stop="20261231110000 +0000" channel="GeoNews.pk"><title>News @ 15</title></programme>
+  <programme start="20261231110000 +0000" stop="20261231110500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231110500 +0000" stop="20261231120000 +0000" channel="GeoNews.pk"><title>Geo Pakistan (Repeat)</title></programme>
+  <programme start="20261231120000 +0000" stop="20261231120500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231120500 +0000" stop="20261231123000 +0000" channel="GeoNews.pk"><title>News @ 17</title></programme>
+  <programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="GeoNews.pk"><title>Score (Fresh)</title></programme>
+  <programme start="20261231130000 +0000" stop="20261231130500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231130500 +0000" stop="20261231140000 +0000" channel="GeoNews.pk"><title>News @ 18</title></programme>
+  <programme start="20261231140000 +0000" stop="20261231140500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231140500 +0000" stop="20261231150000 +0000" channel="GeoNews.pk"><title>Report Card (Fresh)</title></programme>
+  <programme start="20261231150000 +0000" stop="20261231150500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231150500 +0000" stop="20261231160000 +0000" channel="GeoNews.pk"><title>Capital Talk (Fresh)</title></programme>
+  <programme start="20261231160000 +0000" stop="20261231160500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231160500 +0000" stop="20261231170000 +0000" channel="GeoNews.pk"><title>News @ 21</title></programme>
+  <programme start="20261231170000 +0000" stop="20261231170500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231170500 +0000" stop="20261231180000 +0000" channel="GeoNews.pk"><title>Aaj Shahzaib Khanzada Kay Saath (Fresh)</title></programme>
+  <programme start="20261231180000 +0000" stop="20261231180500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
+  <programme start="20261231180500 +0000" stop="20261231190000 +0000" channel="GeoNews.pk"><title>Hasna Mana Hai (Fresh)</title></programme>
 </tv>
