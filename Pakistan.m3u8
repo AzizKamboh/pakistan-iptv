@@ -12,6 +12,8 @@ https://s4.ideationtec.live/News_365/News_365.m3u8
 https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-id="asports.pk" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Sports",A Sports
 http://iptv.ldnpk.com:8081/A-Sports/index.m3u8
+#EXTINF:-1 tvg-id="asports.pk" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Sports",A Sports
+https://cev.logi-tech.net/play/VK5mPbaK8nXb3Z-3HTzqXPAtd24ChIz2DP1aqTQEDV4/m3u8
 #EXTINF:-1 tvg-id="APlusTV.pk" tvg-logo="https://i.imgur.com/uu0UJme.png" group-title="Entertainment",A-Plus
 https://s3.ideationtec.live/A_Plus/A_Plus.m3u8
 #EXTINF:-1 tvg-id="AajEntertainment.pk" tvg-logo="https://i.ibb.co/xt5RBDds/Aaj-Entertainment-HD.png" group-title="Entertainment",Aaj Entertainment
@@ -110,6 +112,8 @@ http://103.86.135.164:25461/mispltest/m247/226
 https://tv.elb.com.pk/play/_zbaLaYXYJUwyOybVbjNpMTxKug6uFcZAlKLoHbd-Z4/m3u8
 #EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports",PTV Sports
 http://iptv.ldnpk.com:8081/ptvsports/index.m3u8
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports",PTV Sports
+https://cev.logi-tech.net/play/VK5mPbaK8nXb3Z-3HTzqXOwShFUzkMLOVj3MAGdB3P0/m3u8
 #EXTINF:-1 tvg-id="publicnews.pk" tvg-logo="https://i.imgur.com/q3ij8wO.png" group-title="News",Public News
 https://s4.ideationtec.live/Public_News_HD/Public_News_HD.m3u8
 #EXTINF:-1 tvg-id="RozeNews.pk" tvg-logo="https://i.imgur.com/TedWqfL.png" group-title="News",Roze News
@@ -130,6 +134,8 @@ https://tv.elb.com.pk/play/_zbaLaYXYJUwyOybVbjNpEUX-FAU64Yh9xT-7Be192s/m3u8
 https://tv.elb.com.pk/play/_zbaLaYXYJUwyOybVbjNpJA6zvwdMnAv0wm2S79_b30/m3u8
 #EXTINF:-1 tvg-id="StarSports1.in" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg" group-title="Sports",Star Sports 1
 https://tv.elb.com.pk/play/_zbaLaYXYJUwyOybVbjNpBmu_-h1W5N_clSNj8v23Vc/m3u8
+#EXTINF:-1 tvg-id="StarSports1.in" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg" group-title="Sports",Star Sports 1
+https://cev.logi-tech.net/play/VK5mPbaK8nXb3Z-3HTzqXOoQ7-Iq0k5ac8NgHcKnY5Y/m3u8
 #EXTINF:-1 tvg-id="StarSports1Hindi.in" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8867/1782284658867-h.jpg" group-title="Sports",Star Sports 1 Hindi
 https://tv.elb.com.pk/play/_zbaLaYXYJUwyOybVbjNpD45GTev16ttJiVylPuzP2s/m3u8
 #EXTINF:-1 tvg-id="StarSports2.in" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg" group-title="Sports",Star Sports 2
