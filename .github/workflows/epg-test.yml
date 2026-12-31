@@ -2,13 +2,18 @@ name: EPG test
 on:
   push:
     branches: [epg-test]
-permissions: {}
+permissions:
+  contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - name: Search public guides
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Visit channel websites
         run: |
-          curl -sSf -o find.py "https://raw.githubusercontent.com/AzizKamboh/pakistan-iptv/${GITHUB_SHA}/.github/epg/find.py"
-          python3 -I find.py
+          cd .github/epg
+          npm install --no-save --silent playwright@1
+          node sites.js
