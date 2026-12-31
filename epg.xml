@@ -433,22 +433,7 @@
   <programme start="20261231170500 +0000" stop="20261231180000 +0000" channel="GeoNews.pk"><title>Aaj Shahzaib Khanzada Kay Saath (Fresh)</title></programme>
   <programme start="20261231180000 +0000" stop="20261231180500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
   <programme start="20261231180500 +0000" stop="20261231190000 +0000" channel="GeoNews.pk"><title>Hasna Mana Hai (Fresh)</title></programme>
-<programme start="20261231061500 +0530" stop="20261231063000 +0530" channel="StarSports1.in">
-    <title>Know Your Team - WPL 2027</title>
-    <desc>Experts analyse the strengths and weaknesses of the Women's Premier League teams in 2027.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20261231063000 +0530" stop="20261231070000 +0530" channel="StarSports1.in">
-    <title>South Africa v India: 1st ODI; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20261231070000 +0530" stop="20261231071500 +0530" channel="StarSports1.in">
-    <title>3rd T20: India vs. Sri Lanka; Twenty20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20261231071500 +0530" stop="20261231073000 +0530" channel="StarSports1.in">
+<programme start="20261231071500 +0530" stop="20261231073000 +0530" channel="StarSports1.in">
     <title>3rd ODI: India vs Sri Lanka; One-Day International Cricket</title>
     <desc>Highlights from the 3RD ODI between India and Sri Lanka, showcasing big partnerships, crucial wickets and exciting international cricket with non-stop sporting action.</desc>
     <category>Cricket</category>
@@ -1108,18 +1093,14 @@
     <desc>Highlights from the 3RD ODI between India and Sri Lanka, showcasing big partnerships, crucial wickets and exciting international cricket with non-stop sporting action.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20261231060000 +0530" stop="20261231063000 +0530" channel="StarSports2.in">
-    <title>ICC T20 World Cup 2024 India vs South Africa Final; Twenty20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+  <programme start="20270102123000 +0530" stop="20270102130000 +0530" channel="StarSports1.in">
+    <title>KFC BBL; Cricket Countdown</title>
+    <desc>A countdown of some of the best moments from various professional cricket matches played around the world by various teams.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20261231063000 +0530" stop="20261231070000 +0530" channel="StarSports2.in">
-    <title>2nd T20: India v New Zealand; Twenty20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20261231070000 +0530" stop="20261231071500 +0530" channel="StarSports2.in">
-    <title>3rd T20: South Africa vs India; Women's T20 Cricket</title>
+  <programme start="20270102130000 +0530" stop="20270102140000 +0530" channel="StarSports1.in">
+    <title>Jai Ho 2023 - IND In Aus</title>
+    <desc>Sports experts analyse and review some of the most epic matches played by the national cricket team of India in Australia in the year 2023.</desc>
     <category>Cricket</category>
   </programme>
   <programme start="20261231071500 +0530" stop="20261231073000 +0530" channel="StarSports2.in">
@@ -1678,21 +1659,6 @@
     <title>Sports Programme</title>
     <desc>Bringing the best in television.</desc>
     <category>Sportss related</category>
-  </programme>
-  <programme start="20261231061500 +0530" stop="20261231063000 +0530" channel="StarSports1Hindi.in">
-    <title>Know Your Team - WPL 2027</title>
-    <desc>Experts analyse the strengths and weaknesses of the Women's Premier League teams in 2027.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20261231063000 +0530" stop="20261231070000 +0530" channel="StarSports1Hindi.in">
-    <title>South Africa v India: 3rd ODI; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20261231070000 +0530" stop="20261231071500 +0530" channel="StarSports1Hindi.in">
-    <title>3rd T20: India vs. Sri Lanka; Twenty20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
-    <category>Cricket</category>
   </programme>
   <programme start="20261231071500 +0530" stop="20261231073000 +0530" channel="StarSports1Hindi.in">
     <title>3rd ODI: India vs Sri Lanka; One-Day International Cricket</title>
@@ -2353,10 +2319,15 @@
     <desc>Highlights from the 3RD ODI between India and Sri Lanka, showcasing big partnerships, crucial wickets and exciting international cricket with non-stop sporting action.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20261231060000 +0530" stop="20261231070000 +0530" channel="SonySportsTen1.in">
-    <title>2018: Pakistan vs. India; Asia Cup Highlights</title>
-    <desc>Highlights from the 2018 match between Pakistan and India in the Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
-    <category>Sportss related</category>
+  <programme start="20270102123000 +0530" stop="20270102130000 +0530" channel="StarSports1Hindi.in">
+    <title>KFC BBL; Cricket Countdown</title>
+    <desc>A countdown of some of the best moments from various professional cricket matches played around the world by various teams.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270102130000 +0530" stop="20270102140000 +0530" channel="StarSports1Hindi.in">
+    <title>Jai Ho 2023 - IND In Aus</title>
+    <desc>Sports experts analyse and review some of the most epic matches played by the national cricket team of India in Australia in the year 2023.</desc>
+    <category>Cricket</category>
   </programme>
   <programme start="20261231070000 +0530" stop="20261231080000 +0530" channel="SonySportsTen1.in">
     <title>The Adelaide Aberration; Down Underdogs</title>
@@ -2626,10 +2597,15 @@
     <title>Super Smash T20 Cricket</title>
     <category>Cricket</category>
   </programme>
-  <programme start="20261231060000 +0530" stop="20261231070000 +0530" channel="SonySportsTen2.in">
-    <title>One Leg vs One Eye; UFC Fight Night</title>
-    <desc>Mixed martial artists hungry for success compete to win a UFC contract under the mentorship of the best fighters in the sport.</desc>
-    <category>Sportss related</category>
+  <programme start="20270102123000 +0530" stop="20270102130000 +0530" channel="SonySportsTen1.in">
+    <title>New Zealand v India: 5th ODI; One-Day International Cricket</title>
+    <desc>New Zealand host India at Westpac Stadium in Wellington in the fifth and final ODI of their series. India lead the series 3-1 ahead of this final contest.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270102130000 +0530" stop="20270102140000 +0530" channel="SonySportsTen1.in">
+    <title>The Sydney Siege; Down Underdogs</title>
+    <desc>Various Indian and Australian cricketing legends reflect on India's performance in the third Test match against Australia on their 2020-21 tour at Sydney.</desc>
+    <category>Documentary</category>
   </programme>
   <programme start="20261231070000 +0530" stop="20261231073000 +0530" channel="SonySportsTen2.in">
     <title>FC Barcelona - Aston Villa; UEFA Champions League Highlights</title>
@@ -2908,9 +2884,9 @@
     <desc>UFC fighters go up against each other to emerge victorious and win the coveted title.</desc>
     <category>Mixed martial arts</category>
   </programme>
-  <programme start="20261231060000 +0530" stop="20261231070000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>2018: Pakistan vs. India; Asia Cup Highlights</title>
-    <desc>Highlights from the 2018 match between Pakistan and India in the Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
+  <programme start="20270102130000 +0530" stop="20270102140000 +0530" channel="SonySportsTen2.in">
+    <title>Men's Singles: Final - Carlos Alcaraz - Novak Djokovic; Australian Open 2026</title>
+    <desc>Action from Melbourne Park and the 2026 Australian Open, the first Grand Slam of the year.</desc>
     <category>Sportss related</category>
   </programme>
   <programme start="20261231070000 +0530" stop="20261231090000 +0530" channel="SonySportsTen3Hindi.in">
@@ -3216,10 +3192,9 @@
     <desc>Highlights from the 2010 match between India and Pakistan in the Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20261231060000 +0530" stop="20261231070000 +0530" channel="SonySportsTen5.in">
-    <title>2025: Super Four: India vs. Pakistan; Asia Cup Highlights</title>
-    <desc>Highlights from the Super Four match between India and Pakistan in the 2025 Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
-    <category>Sportss related</category>
+  <programme start="20270102130000 +0530" stop="20270102140000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>UFC 330: Makhachev vs Machado Garry</title>
+    <category>Art</category>
   </programme>
   <programme start="20261231070000 +0530" stop="20261231080000 +0530" channel="SonySportsTen5.in">
     <title>2023: Sri Lanka vs India; Asia Cup Highlights</title>
@@ -3407,10 +3382,6 @@
     <title>United Cup 2026</title>
     <category>Tennis</category>
   </programme>
-  <programme start="20261231040000 +0530" stop="20261231070000 +0530" channel="Eurosport.in">
-    <title>Big Cricket League</title>
-    <category>Cricket</category>
-  </programme>
   <programme start="20261231070000 +0530" stop="20261231080000 +0530" channel="Eurosport.in">
     <title>British Bootcamp; TNA Wrestling</title>
     <category>Pro wrestling</category>
@@ -3548,11 +3519,6 @@
   <programme start="20270102113000 +0530" stop="20270102133000 +0530" channel="Eurosport.in">
     <title>Hexagone MMA 48</title>
     <category>Mixed martial arts</category>
-  </programme>
-  <programme start="20261230225500 +0000" stop="20261231013000 +0000" channel="HBO.sg">
-    <title lang="en">SUPERMAN RETURNS</title>
-    <desc lang="en">Superman returns after five years in space to find Lois engaged and Lex Luthor with a sinister plan that will endanger America.</desc>
-    <category lang="en">Action</category>
   </programme>
   <programme start="20261231013000 +0000" stop="20261231032000 +0000" channel="HBO.sg">
     <title lang="en">HAPPY FEET</title>
