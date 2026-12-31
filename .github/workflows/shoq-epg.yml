@@ -20,7 +20,11 @@ jobs:
           cd .github/epg
           npm install --no-save --silent playwright@1
           node shoq.js
+      - name: Add other guides
+        if: ${{ !cancelled() }}
+        run: python3 -I .github/epg/extra.py
       - name: Save if changed
+        if: ${{ !cancelled() }}
         run: |
           git add epg.xml
           git diff --cached --quiet && exit 0
