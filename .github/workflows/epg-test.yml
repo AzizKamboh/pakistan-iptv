@@ -6,9 +6,9 @@ permissions: {}
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
-      - name: Count channels with listings
+      - name: Search public guides
         run: |
-          curl -sSf -o count.py "https://raw.githubusercontent.com/AzizKamboh/pakistan-iptv/${GITHUB_SHA}/.github/epg/count.py"
-          python3 -I count.py
+          curl -sSf -o find.py "https://raw.githubusercontent.com/AzizKamboh/pakistan-iptv/${GITHUB_SHA}/.github/epg/find.py"
+          python3 -I find.py
