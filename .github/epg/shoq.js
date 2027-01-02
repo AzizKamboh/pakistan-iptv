@@ -24,6 +24,8 @@ const NAMES = {
   'ARY Digital HD': 'ARY Digital', 'A Sports HD': 'A Sports', 'Geo News HD': 'Geo News',
   'InPlus TV': 'In Plus', 'Discover Pakistan': 'Discover Pakistan', 'Lahore Rang': 'Lahore Rang',
   'Lahore News': 'Lahore News',
+  'A1 TV': 'A1 Entertainment', 'Minimax': 'MiniMax', 'BBC First HD': 'BBC First', 'BBC Brit': 'BBC Brit',
+  'Al Quran Al Kareem': 'Saudi Quran',
 };
 
 const esc = (s) => String(s)
