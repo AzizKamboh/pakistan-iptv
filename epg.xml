@@ -430,118 +430,7 @@
   <programme start="20270102170500 +0000" stop="20270102180000 +0000" channel="GeoNews.pk"><title>Jirga (Fresh)</title></programme>
   <programme start="20270102180000 +0000" stop="20270102180500 +0000" channel="GeoNews.pk"><title>HeadLine News</title></programme>
   <programme start="20270102180500 +0000" stop="20270102190000 +0000" channel="GeoNews.pk"><title>Hasna Mana Hai (Fresh)</title></programme>
-<programme start="20270101193000 +0530" stop="20270101203000 +0530" channel="StarSports1.in">
-    <title>Jai Ho 2023 - IND In Aus</title>
-    <desc>Sports experts analyse and review some of the most epic matches played by the national cricket team of India in Australia in the year 2023.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101203000 +0530" stop="20270101204500 +0530" channel="StarSports1.in">
-    <title>Know Your Team - WPL 2027</title>
-    <desc>Experts analyse the strengths and weaknesses of the Women's Premier League teams in 2027.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101204500 +0530" stop="20270101210000 +0530" channel="StarSports1.in">
-    <title>3rd T20: India vs West Indies; Twenty20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101210000 +0530" stop="20270101213000 +0530" channel="StarSports1.in">
-    <title>The World Cup Years</title>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270101213000 +0530" stop="20270101214500 +0530" channel="StarSports1.in">
-    <title>Mumbai Indians v Royal Challengers Bengaluru; TATA WPL Highlights</title>
-    <desc>Highlights of the best moments from professional matches played at the Women's Premier League, a professional 20-over cricket league.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270101214500 +0530" stop="20270101220000 +0530" channel="StarSports1.in">
-    <title>The Toughest Rivalry</title>
-    <desc>Sports professionals and experts provide in-depth analysis and discuss the backstory of some of the greatest rivalries in cricket history.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101220000 +0530" stop="20270101221500 +0530" channel="StarSports1.in">
-    <title>BGT Best Picks</title>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101221500 +0530" stop="20270101224500 +0530" channel="StarSports1.in">
-    <title>Best Of BGT - Countdown 2026</title>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101224500 +0530" stop="20270101234500 +0530" channel="StarSports1.in">
-    <title>2023: India vs Australia; Test Cricket</title>
-    <desc>The cricket teams of India and Australia compete in the 2023 Test series.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101234500 +0530" stop="20270102000000 +0530" channel="StarSports1.in">
-    <title>Top Knocks</title>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102000000 +0530" stop="20270102003000 +0530" channel="StarSports1.in">
-    <title>2nd ODI: India v Afghanistan; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102003000 +0530" stop="20270102013000 +0530" channel="StarSports1.in">
-    <title>Australia vs India: 1st Test, Day 4; Cricket Highlights</title>
-    <desc>Highlights of the fourth day of the first Test match between Australia and India, where professional cricket players compete to win.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102013000 +0530" stop="20270102020000 +0530" channel="StarSports1.in">
-    <title>2026: 1st T20: India vs. West Indies; Twenty20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102020000 +0530" stop="20270102021500 +0530" channel="StarSports1.in">
-    <title>TATA WPL Highlights</title>
-    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102021500 +0530" stop="20270102023000 +0530" channel="StarSports1.in">
-    <title>Know Your Team - WPL 2027</title>
-    <desc>Experts analyse the strengths and weaknesses of the Women's Premier League teams in 2027.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102023000 +0530" stop="20270102030000 +0530" channel="StarSports1.in">
-    <title>3rd ODI: Australia v India; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102030000 +0530" stop="20270102033000 +0530" channel="StarSports1.in">
-    <title>1st T20: India vs. Sri Lanka; Twenty20 Cricket</title>
-    <desc>A compilation of key moments, standout performances and defining highlights from the match between India and Sri Lanka.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102033000 +0530" stop="20270102043000 +0530" channel="StarSports1.in">
-    <title>3rd Test: India vs. Afghanistan; Test Cricket</title>
-    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102043000 +0530" stop="20270102050000 +0530" channel="StarSports1.in">
-    <title>3rd ODI: India vs Sri Lanka; One-Day International Cricket</title>
-    <desc>Highlights from the 3RD ODI between India and Sri Lanka, showcasing big partnerships, crucial wickets and exciting international cricket with non-stop sporting action.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102050000 +0530" stop="20270102053000 +0530" channel="StarSports1.in">
-    <title>5th T20 India vs England; Twenty20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102053000 +0530" stop="20270102054500 +0530" channel="StarSports1.in">
-    <title>WPL 2024: MI vs RCB - Eliminator; Cricket Highlights</title>
-    <desc>Highlights of a cricket match wherein teams compete against each other in order to emerge victorious and win the coveted title.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102054500 +0530" stop="20270102060000 +0530" channel="StarSports1.in">
-    <title>TATA WPL Highlights</title>
-    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102060000 +0530" stop="20270102070000 +0530" channel="StarSports1.in">
-    <title>2025: India vs West Indies; Test Cricket</title>
-    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102070000 +0530" stop="20270102071500 +0530" channel="StarSports1.in">
+<programme start="20270102070000 +0530" stop="20270102071500 +0530" channel="StarSports1.in">
     <title>3rd T20: India vs Afghanistan; Twenty20 Cricket</title>
     <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
     <category>Cricket</category>
@@ -1065,129 +954,143 @@
     <desc>Experts preview the top players to watch out for in the Women's Premier League, featuring exciting talents, established stars and emerging cricketers poised to make a major impact.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101201500 +0530" stop="20270101203000 +0530" channel="StarSports2.in">
-    <title>Top Knocks</title>
+  <programme start="20270104023000 +0530" stop="20270104030000 +0530" channel="StarSports1.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101203000 +0530" stop="20270101210000 +0530" channel="StarSports2.in">
-    <title>Final: England v India; ICC Under-19 World Cup Cricket</title>
+  <programme start="20270104030000 +0530" stop="20270104033000 +0530" channel="StarSports1.in">
+    <title>2nd T20: India vs. Sri Lanka; Twenty20 Cricket</title>
+    <desc>Professional cricket teams of India and Sri Lanka compete against each other in the second T20 match to win the title.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101210000 +0530" stop="20270101211500 +0530" channel="StarSports2.in">
-    <title>TATA WPL Highlights</title>
-    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270101211500 +0530" stop="20270101214500 +0530" channel="StarSports2.in">
-    <title>2026: Finals- Royal Challengers Bengaluru vs. Gujarat Titans; TATA IPL 2025 Highlights</title>
-    <desc>A detailed revisit of match highlights, teams, fixtures and exciting behind-the-scene action around the Indian Premier League cricket tournament.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270101214500 +0530" stop="20270101220000 +0530" channel="StarSports2.in">
-    <title>TATA IPL 2026 Gen-Next - Top Performances</title>
-    <desc>The host sheds light on the brilliant performances of seasoned and emerging cricketers in the 2026 edition of the Indian Premier League.</desc>
+  <programme start="20270104033000 +0530" stop="20270104043000 +0530" channel="StarSports1.in">
+    <title>3rd Test: India vs. Afghanistan; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101220000 +0530" stop="20270101221500 +0530" channel="StarSports2.in">
-    <title>Top Knocks</title>
+  <programme start="20270104043000 +0530" stop="20270104050000 +0530" channel="StarSports1.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101221500 +0530" stop="20270101224500 +0530" channel="StarSports2.in">
-    <title>The World Cup Years</title>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270101224500 +0530" stop="20270101230000 +0530" channel="StarSports2.in">
-    <title>Top Knocks</title>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101230000 +0530" stop="20270101233000 +0530" channel="StarSports2.in">
-    <title>ICC CWC Highlights</title>
-    <desc>Highlights of the matches played during the ICC Cricket World Cup, a quadrennial ODI tournament, wherein international teams compete to win.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270101233000 +0530" stop="20270101234500 +0530" channel="StarSports2.in">
-    <title>2nd ODI: India vs West Indies; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101234500 +0530" stop="20270102000000 +0530" channel="StarSports2.in">
-    <title>2nd ODI: India v Afghanistan; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102000000 +0530" stop="20270102003000 +0530" channel="StarSports2.in">
-    <title>1st T20: India vs. Sri Lanka; Twenty20 Cricket</title>
-    <desc>A compilation of key moments, standout performances and defining highlights from the match between India and Sri Lanka.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102003000 +0530" stop="20270102004500 +0530" channel="StarSports2.in">
-    <title>WPL 2025: RCB vs MI - 7th Match; Cricket Highlights</title>
-    <desc>Highlights of the professional cricket match played between the teams of Royal Challengers Bengaluru and Mumbai Indians in the 2025 edition of the Women's Premier League.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102004500 +0530" stop="20270102010000 +0530" channel="StarSports2.in">
-    <title>Royal Challengers Bengaluru vs UP Warriorz, 9th Match; TATA WPL Highlights</title>
-    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102010000 +0530" stop="20270102013000 +0530" channel="StarSports2.in">
-    <title>IDFC FIRST Bank India vs England ODI 2025 Highlights</title>
-    <desc>Highlights of the official teams of India and England competing against each other in a One Day International cricket match in 2025.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102013000 +0530" stop="20270102023000 +0530" channel="StarSports2.in">
-    <title>IDFC First Bank India vs England Test 2024 Highlights</title>
-    <desc>Highlights of the national cricket teams of India and England competing against each other in a Test match in 2024 to win the coveted title.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102023000 +0530" stop="20270102030000 +0530" channel="StarSports2.in">
-    <title>IDFC FIRST Bank IND vs ENG T20I 2025 Highlights</title>
-    <desc>Highlights of the match between India and England in the 2025 T20 International, wherein professional cricket teams compete to win.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102030000 +0530" stop="20270102031500 +0530" channel="StarSports2.in">
-    <title>Delhi Capitals v Mumbai Indians; TATA WPL Highlights</title>
-    <desc>Highlights of the best moments from professional matches played at the Women's Premier League, a professional 20-over cricket league.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102031500 +0530" stop="20270102033000 +0530" channel="StarSports2.in">
-    <title>WPL 2025: MI vs GG - 19th Match; Cricket Highlights</title>
-    <desc>Highlights of the 19th Women's Premier League cricket match between Mumbai Indians and Gujarat Giants where both the teams compete to win.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102033000 +0530" stop="20270102040000 +0530" channel="StarSports2.in">
-    <title>1st ODI: India vs. Afghanistan; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102040000 +0530" stop="20270102043000 +0530" channel="StarSports2.in">
-    <title>1st T20: India v South Africa; Twenty20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102043000 +0530" stop="20270102044500 +0530" channel="StarSports2.in">
-    <title>Mumbai Indians v Royal Challengers Bengaluru; TATA WPL Highlights</title>
-    <desc>The TATA Women's Premier League makes its comeback for the 2026 season with the Mumbai Indians playing Royal Challengers Bengaluru. Mumbai enters this campaign as reigning champions.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102044500 +0530" stop="20270102050000 +0530" channel="StarSports2.in">
-    <title>TATA WPL Highlights</title>
-    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102050000 +0530" stop="20270102060000 +0530" channel="StarSports2.in">
-    <title>Jai Ho 2023 - IND In Aus</title>
-    <desc>Sports experts analyse and review some of the most epic matches played by the national cricket team of India in Australia in the year 2023.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102060000 +0530" stop="20270102063000 +0530" channel="StarSports2.in">
+  <programme start="20270104050000 +0530" stop="20270104053000 +0530" channel="StarSports1.in">
     <title>3rd T20: India vs West Indies; Twenty20 Cricket</title>
     <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270102063000 +0530" stop="20270102070000 +0530" channel="StarSports2.in">
-    <title>Australia v India; Twenty20 Cricket</title>
+  <programme start="20270104053000 +0530" stop="20270104054500 +0530" channel="StarSports1.in">
+    <title>WPL 2025: MI vs RCB - 20th Match; Cricket Highlights</title>
+    <desc>Highlights of the 20th Women's Premier League cricket match between Mumbai Indians and Royal Challengers Bengaluru where both the teams compete to win.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104054500 +0530" stop="20270104060000 +0530" channel="StarSports1.in">
+    <title>TATA WPL Highlights</title>
+    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104060000 +0530" stop="20270104070000 +0530" channel="StarSports1.in">
+    <title>Jai Ho 2023 - IND In Aus</title>
+    <desc>Sports experts analyse and review some of the most epic matches played by the national cricket team of India in Australia in the year 2023.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104070000 +0530" stop="20270104073000 +0530" channel="StarSports1.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104073000 +0530" stop="20270104074500 +0530" channel="StarSports1.in">
+    <title>WPL 2025: MI vs GG - 19th Match; Cricket Highlights</title>
+    <desc>Highlights of the 19th Women's Premier League cricket match between Mumbai Indians and Gujarat Giants where both the teams compete to win.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104074500 +0530" stop="20270104080000 +0530" channel="StarSports1.in">
+    <title>1st ODI: India v New Zealand; One-Day International Cricket</title>
+    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104080000 +0530" stop="20270104083000 +0530" channel="StarSports1.in">
+    <title>Best Of BGT - Countdown 2026</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104083000 +0530" stop="20270104084500 +0530" channel="StarSports1.in">
+    <title>TATA WPL Highlights</title>
+    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104084500 +0530" stop="20270104090000 +0530" channel="StarSports1.in">
+    <title>4th T20I, South Africa vs India; Twenty20 Cricket</title>
     <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104090000 +0530" stop="20270104090500 +0530" channel="StarSports1.in">
+    <title>Follow the Blues Filler</title>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104090500 +0530" stop="20270104093000 +0530" channel="StarSports1.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104093000 +0530" stop="20270104094500 +0530" channel="StarSports1.in">
+    <title>TATA WPL Highlights</title>
+    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104094500 +0530" stop="20270104100000 +0530" channel="StarSports1.in">
+    <title>Top Knocks</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104100000 +0530" stop="20270104110000 +0530" channel="StarSports1.in">
+    <title>Jai Ho 2023 - IND In Aus</title>
+    <desc>Sports experts analyse and review some of the most epic matches played by the national cricket team of India in Australia in the year 2023.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104110000 +0530" stop="20270104111000 +0530" channel="StarSports1.in">
+    <title>BGT Best Picks</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104111000 +0530" stop="20270104112000 +0530" channel="StarSports1.in">
+    <title>Greatest Tests 2026</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104112000 +0530" stop="20270104113000 +0530" channel="StarSports1.in">
+    <title>BGT Best Picks</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104113000 +0530" stop="20270104114500 +0530" channel="StarSports1.in">
+    <title>WPL 2024: MI vs RCB - Eliminator; Cricket Highlights</title>
+    <desc>Highlights of a cricket match wherein teams compete against each other in order to emerge victorious and win the coveted title.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104114500 +0530" stop="20270104120000 +0530" channel="StarSports1.in">
+    <title>UP Warriorz v Delhi Capitals; TATA WPL Highlights</title>
+    <desc>Highlights of the best moments from professional matches played at the Women's Premier League, a professional 20-over cricket league.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104120000 +0530" stop="20270104120500 +0530" channel="StarSports1.in">
+    <title>Follow the Blues Filler</title>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104120500 +0530" stop="20270104123000 +0530" channel="StarSports1.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104123000 +0530" stop="20270104124000 +0530" channel="StarSports1.in">
+    <title>Greatest Tests 2026</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104124000 +0530" stop="20270104125000 +0530" channel="StarSports1.in">
+    <title>Greatest Tests 2026</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104125000 +0530" stop="20270104130000 +0530" channel="StarSports1.in">
+    <title>Greatest Tests 2026</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104130000 +0530" stop="20270104140000 +0530" channel="StarSports1.in">
+    <title>Cheteshwar Pujara Experience; BGT Special</title>
     <category>Cricket</category>
   </programme>
   <programme start="20270102070000 +0530" stop="20270102071500 +0530" channel="StarSports2.in">
@@ -1644,115 +1547,134 @@
     <desc>The cricket teams of India and Australia compete in the 2023 Test series.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101193000 +0530" stop="20270101203000 +0530" channel="StarSports1Hindi.in">
-    <title>Jai Ho 2023 - IND In Aus</title>
-    <desc>Sports experts analyse and review some of the most epic matches played by the national cricket team of India in Australia in the year 2023.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101203000 +0530" stop="20270101204500 +0530" channel="StarSports1Hindi.in">
-    <title>Know Your Team - WPL 2027</title>
-    <desc>Experts analyse the strengths and weaknesses of the Women's Premier League teams in 2027.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101204500 +0530" stop="20270101210000 +0530" channel="StarSports1Hindi.in">
-    <title>3rd T20: India vs West Indies; Twenty20 Cricket</title>
+  <programme start="20270104023000 +0530" stop="20270104030000 +0530" channel="StarSports2.in">
+    <title>2nd T20: India vs England; Twenty20 Cricket</title>
     <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101210000 +0530" stop="20270101213000 +0530" channel="StarSports1Hindi.in">
-    <title>The World Cup Years</title>
+  <programme start="20270104030000 +0530" stop="20270104031500 +0530" channel="StarSports2.in">
+    <title>Gujarat Giants vs Delhi Capitals, 17th Match; TATA WPL Highlights</title>
+    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270101213000 +0530" stop="20270101214500 +0530" channel="StarSports1Hindi.in">
-    <title>Mumbai Indians v Royal Challengers Bengaluru; TATA WPL Highlights</title>
+  <programme start="20270104031500 +0530" stop="20270104033000 +0530" channel="StarSports2.in">
+    <title>UP Warriorz v Gujarat Giants; TATA WPL Highlights</title>
     <desc>Highlights of the best moments from professional matches played at the Women's Premier League, a professional 20-over cricket league.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270101214500 +0530" stop="20270101220000 +0530" channel="StarSports1Hindi.in">
-    <title>The Toughest Rivalry</title>
-    <desc>Sports professionals and experts provide in-depth analysis and discuss the backstory of some of the greatest rivalries in cricket history.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101220000 +0530" stop="20270101221500 +0530" channel="StarSports1Hindi.in">
-    <title>BGT Best Picks</title>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101221500 +0530" stop="20270101224500 +0530" channel="StarSports1Hindi.in">
-    <title>Best Of BGT - Countdown 2026</title>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101224500 +0530" stop="20270101234500 +0530" channel="StarSports1Hindi.in">
-    <title>2023: India vs Australia; Test Cricket</title>
-    <desc>The cricket teams of India and Australia compete in the 2023 Test series.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270101234500 +0530" stop="20270102000000 +0530" channel="StarSports1Hindi.in">
-    <title>Top Knocks</title>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102000000 +0530" stop="20270102003000 +0530" channel="StarSports1Hindi.in">
-    <title>2nd ODI: India v Afghanistan; One-Day International Cricket</title>
+  <programme start="20270104033000 +0530" stop="20270104040000 +0530" channel="StarSports2.in">
+    <title>South Africa v India: 3rd ODI; One-Day International Cricket</title>
     <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270102003000 +0530" stop="20270102013000 +0530" channel="StarSports1Hindi.in">
-    <title>Australia vs India: 1st Test, Day 4; Cricket Highlights</title>
-    <desc>Highlights of the fourth day of the first Test match between Australia and India, where professional cricket players compete to win.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102013000 +0530" stop="20270102020000 +0530" channel="StarSports1Hindi.in">
-    <title>2026: 1st T20: India vs. West Indies; Twenty20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+  <programme start="20270104040000 +0530" stop="20270104043000 +0530" channel="StarSports2.in">
+    <title>2nd T20: India vs. Sri Lanka; Twenty20 Cricket</title>
+    <desc>Professional cricket teams of India and Sri Lanka compete against each other in the second T20 match to win the title.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270102020000 +0530" stop="20270102021500 +0530" channel="StarSports1Hindi.in">
+  <programme start="20270104043000 +0530" stop="20270104044500 +0530" channel="StarSports2.in">
     <title>TATA WPL Highlights</title>
     <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270102021500 +0530" stop="20270102023000 +0530" channel="StarSports1Hindi.in">
+  <programme start="20270104044500 +0530" stop="20270104050000 +0530" channel="StarSports2.in">
     <title>Know Your Team - WPL 2027</title>
     <desc>Experts analyse the strengths and weaknesses of the Women's Premier League teams in 2027.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270102023000 +0530" stop="20270102030000 +0530" channel="StarSports1Hindi.in">
-    <title>3rd ODI: Australia v India; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
+  <programme start="20270104050000 +0530" stop="20270104060000 +0530" channel="StarSports2.in">
+    <title>IDFC First Bank India vs England Test 2024 Highlights</title>
+    <desc>Highlights of the national cricket teams of India and England competing against each other in a Test match in 2024 to win the coveted title.</desc>
+    <category>Sportss related</category>
   </programme>
-  <programme start="20270102030000 +0530" stop="20270102033000 +0530" channel="StarSports1Hindi.in">
-    <title>1st T20: India vs. Sri Lanka; Twenty20 Cricket</title>
-    <desc>A compilation of key moments, standout performances and defining highlights from the match between India and Sri Lanka.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102033000 +0530" stop="20270102043000 +0530" channel="StarSports1Hindi.in">
-    <title>3rd Test: India vs. Afghanistan; Test Cricket</title>
-    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102043000 +0530" stop="20270102050000 +0530" channel="StarSports1Hindi.in">
-    <title>3rd ODI: India vs Sri Lanka; One-Day International Cricket</title>
-    <desc>Highlights from the 3RD ODI between India and Sri Lanka, showcasing big partnerships, crucial wickets and exciting international cricket with non-stop sporting action.</desc>
-    <category>Cricket</category>
-  </programme>
-  <programme start="20270102050000 +0530" stop="20270102053000 +0530" channel="StarSports1Hindi.in">
+  <programme start="20270104060000 +0530" stop="20270104063000 +0530" channel="StarSports2.in">
     <title>5th T20 India vs England; Twenty20 Cricket</title>
     <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270102053000 +0530" stop="20270102054500 +0530" channel="StarSports1Hindi.in">
-    <title>TATA WPL Highlights</title>
-    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
+  <programme start="20270104063000 +0530" stop="20270104070000 +0530" channel="StarSports2.in">
+    <title>Australia v India: 1st ODI; One-Day International Cricket</title>
+    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104070000 +0530" stop="20270104073000 +0530" channel="StarSports2.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104073000 +0530" stop="20270104074500 +0530" channel="StarSports2.in">
+    <title>2026: 1st T20: India vs. West Indies; Twenty20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104074500 +0530" stop="20270104080000 +0530" channel="StarSports2.in">
+    <title>Top Knocks</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104080000 +0530" stop="20270104083000 +0530" channel="StarSports2.in">
+    <title>IDFC FIRST Bank IND vs BAN Test 2024 Highlights</title>
+    <desc>Highlights of the match played between India and Bangladesh in the 2024 edition of the IDFC FIRST Bank Test series to win the coveted title.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270102054500 +0530" stop="20270102060000 +0530" channel="StarSports1Hindi.in">
-    <title>TATA WPL Highlights</title>
-    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
+  <programme start="20270104083000 +0530" stop="20270104093000 +0530" channel="StarSports2.in">
+    <title>1st T20: India vs Bangladesh; Twenty20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104093000 +0530" stop="20270104093500 +0530" channel="StarSports2.in">
+    <title>Follow the Blues Filler</title>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270102060000 +0530" stop="20270102070000 +0530" channel="StarSports1Hindi.in">
-    <title>2025: India vs West Indies; Test Cricket</title>
-    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+  <programme start="20270104093500 +0530" stop="20270104100000 +0530" channel="StarSports2.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104100000 +0530" stop="20270104103000 +0530" channel="StarSports2.in">
+    <title>Best Of BGT - Countdown 2026</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104103000 +0530" stop="20270104104500 +0530" channel="StarSports2.in">
+    <title>WPL 2025: RCB vs MI - 7th Match; Cricket Highlights</title>
+    <desc>Highlights of the professional cricket match played between the teams of Royal Challengers Bengaluru and Mumbai Indians in the 2025 edition of the Women's Premier League.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104104500 +0530" stop="20270104110000 +0530" channel="StarSports2.in">
+    <title>3rd T20: India vs. Sri Lanka; Twenty20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104110000 +0530" stop="20270104111500 +0530" channel="StarSports2.in">
+    <title>FTB Exclusive</title>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104111500 +0530" stop="20270104113000 +0530" channel="StarSports2.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104113000 +0530" stop="20270104113500 +0530" channel="StarSports2.in">
+    <title>Follow the Blues Filler</title>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104113500 +0530" stop="20270104123000 +0530" channel="StarSports2.in">
+    <title>Jai Ho 2023 - IND In Aus</title>
+    <desc>Sports experts analyse and review some of the most epic matches played by the national cricket team of India in Australia in the year 2023.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104123000 +0530" stop="20270104124500 +0530" channel="StarSports2.in">
+    <title>Gujarat Giants v Mumbai Indians; TATA WPL Highlights</title>
+    <desc>Highlights of the best moments from professional matches played at the Women's Premier League, a professional 20-over cricket league.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104124500 +0530" stop="20270104130000 +0530" channel="StarSports2.in">
+    <title>WPL: UPW vs GG - 3rd Match; Cricket Highlights</title>
+    <desc>Highlights of a cricket match wherein teams compete against each other in order to emerge victorious and win the coveted title.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104130000 +0530" stop="20270104131500 +0530" channel="StarSports2.in">
+    <title>3rd T20: India vs West Indies; Twenty20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
     <category>Cricket</category>
   </programme>
   <programme start="20270102070000 +0530" stop="20270102071500 +0530" channel="StarSports1Hindi.in">
@@ -2354,54 +2276,143 @@
     <desc>Experts preview the top players to watch out for in the Women's Premier League, featuring exciting talents, established stars and emerging cricketers poised to make a major impact.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101190000 +0530" stop="20270101220000 +0530" channel="SonySportsTen1.in">
-    <title>2025 Asia Cup</title>
-    <desc>Professional cricket teams compete in the 2025 Asia Cup to emerge victorious.</desc>
+  <programme start="20270104023000 +0530" stop="20270104030000 +0530" channel="StarSports1Hindi.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101220000 +0530" stop="20270101223000 +0530" channel="SonySportsTen1.in">
-    <title>Hitman's England; Lords Of England</title>
-    <desc>A compilation of some of the most iconic innings played by players from all around the world at the Lord's Cricket Ground, England.</desc>
-    <category>Sportss talk</category>
-  </programme>
-  <programme start="20270101223000 +0530" stop="20270101230000 +0530" channel="SonySportsTen1.in">
-    <title>3rd ODI: England v India; Women's One-Day International Cricket</title>
-    <desc>Teams from England and India compete against each other to emerge victorious in their third Women's One Day International match.</desc>
+  <programme start="20270104030000 +0530" stop="20270104033000 +0530" channel="StarSports1Hindi.in">
+    <title>2nd T20: India vs. Sri Lanka; Twenty20 Cricket</title>
+    <desc>Professional cricket teams of India and Sri Lanka compete against each other in the second T20 match to win the title.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101230000 +0530" stop="20270101233000 +0530" channel="SonySportsTen1.in">
-    <title>2nd T20: England v India; Twenty20 Cricket</title>
-    <desc>England competes against India in their second T20 International match, where the two professional cricket teams vie for victory.</desc>
+  <programme start="20270104033000 +0530" stop="20270104043000 +0530" channel="StarSports1Hindi.in">
+    <title>3rd Test: India vs. Afghanistan; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101233000 +0530" stop="20270102003000 +0530" channel="SonySportsTen1.in">
-    <title>2nd ODI: New Zealand vs. India; One-Day International Cricket</title>
+  <programme start="20270104043000 +0530" stop="20270104050000 +0530" channel="StarSports1Hindi.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104050000 +0530" stop="20270104053000 +0530" channel="StarSports1Hindi.in">
+    <title>3rd T20: India vs West Indies; Twenty20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104053000 +0530" stop="20270104054500 +0530" channel="StarSports1Hindi.in">
+    <title>WPL 2025: MI vs RCB - 20th Match; Cricket Highlights</title>
+    <desc>Highlights of the 20th Women's Premier League cricket match between Mumbai Indians and Royal Challengers Bengaluru where both the teams compete to win.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104054500 +0530" stop="20270104060000 +0530" channel="StarSports1Hindi.in">
+    <title>TATA WPL Highlights</title>
+    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104060000 +0530" stop="20270104070000 +0530" channel="StarSports1Hindi.in">
+    <title>Jai Ho 2023 - IND In Aus</title>
+    <desc>Sports experts analyse and review some of the most epic matches played by the national cricket team of India in Australia in the year 2023.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104070000 +0530" stop="20270104073000 +0530" channel="StarSports1Hindi.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104073000 +0530" stop="20270104074500 +0530" channel="StarSports1Hindi.in">
+    <title>WPL 2025: MI vs GG - 19th Match; Cricket Highlights</title>
+    <desc>Highlights of the 19th Women's Premier League cricket match between Mumbai Indians and Gujarat Giants where both the teams compete to win.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104074500 +0530" stop="20270104080000 +0530" channel="StarSports1Hindi.in">
+    <title>1st ODI: India v New Zealand; One-Day International Cricket</title>
     <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270102003000 +0530" stop="20270102013000 +0530" channel="SonySportsTen1.in">
-    <title>2026: India vs UAE; Asia Cup Rising Stars Cricket Highlights</title>
-    <desc>India and the UAE compete in an intense cricket match in Doha, Qatar. The two teams face off in a 50-over encounter during the tournament.</desc>
+  <programme start="20270104080000 +0530" stop="20270104083000 +0530" channel="StarSports1Hindi.in">
+    <title>Best Of BGT - Countdown 2026</title>
     <category>Cricket</category>
   </programme>
-  <programme start="20270102013000 +0530" stop="20270102023000 +0530" channel="SonySportsTen1.in">
-    <title>2nd ODI: New Zealand vs. India; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+  <programme start="20270104083000 +0530" stop="20270104084500 +0530" channel="StarSports1Hindi.in">
+    <title>TATA WPL Highlights</title>
+    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104084500 +0530" stop="20270104090000 +0530" channel="StarSports1Hindi.in">
+    <title>4th T20I, South Africa vs India; Twenty20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270102023000 +0530" stop="20270102030000 +0530" channel="SonySportsTen1.in">
-    <title>Hitman's England; Lords Of England</title>
-    <desc>A compilation of some of the most iconic innings played by players from all around the world at the Lord's Cricket Ground, England.</desc>
-    <category>Sportss talk</category>
+  <programme start="20270104090000 +0530" stop="20270104090500 +0530" channel="StarSports1Hindi.in">
+    <title>Follow the Blues Filler</title>
+    <category>Sportss related</category>
   </programme>
-  <programme start="20270102030000 +0530" stop="20270102040000 +0530" channel="SonySportsTen1.in">
-    <title>5th Test: England vs. India; Test Cricket</title>
-    <desc>Highlights from the fifth test match between England and India, where the two professional cricket teams compete against each other for victory.</desc>
+  <programme start="20270104090500 +0530" stop="20270104093000 +0530" channel="StarSports1Hindi.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270102040000 +0530" stop="20270102050000 +0530" channel="SonySportsTen1.in">
-    <title>New Zealand v India: 5th ODI; One-Day International Cricket</title>
-    <desc>New Zealand host India at Westpac Stadium in Wellington in the fifth and final ODI of their series. India lead the series 3-1 ahead of this final contest.</desc>
+  <programme start="20270104093000 +0530" stop="20270104094500 +0530" channel="StarSports1Hindi.in">
+    <title>TATA WPL Highlights</title>
+    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104094500 +0530" stop="20270104100000 +0530" channel="StarSports1Hindi.in">
+    <title>Top Knocks</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104100000 +0530" stop="20270104110000 +0530" channel="StarSports1Hindi.in">
+    <title>Jai Ho 2023 - IND In Aus</title>
+    <desc>Sports experts analyse and review some of the most epic matches played by the national cricket team of India in Australia in the year 2023.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104110000 +0530" stop="20270104111000 +0530" channel="StarSports1Hindi.in">
+    <title>BGT Best Picks</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104111000 +0530" stop="20270104112000 +0530" channel="StarSports1Hindi.in">
+    <title>Greatest Tests 2026</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104112000 +0530" stop="20270104113000 +0530" channel="StarSports1Hindi.in">
+    <title>BGT Best Picks</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104113000 +0530" stop="20270104114500 +0530" channel="StarSports1Hindi.in">
+    <title>TATA WPL Highlights</title>
+    <desc>Highlights of professional women players competing against each other to emerge victorious and win the coveted trophy of the Tata Women's Premier League.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104114500 +0530" stop="20270104120000 +0530" channel="StarSports1Hindi.in">
+    <title>UP Warriorz v Delhi Capitals; TATA WPL Highlights</title>
+    <desc>Highlights of the best moments from professional matches played at the Women's Premier League, a professional 20-over cricket league.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104120000 +0530" stop="20270104120500 +0530" channel="StarSports1Hindi.in">
+    <title>Follow the Blues Filler</title>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104120500 +0530" stop="20270104123000 +0530" channel="StarSports1Hindi.in">
+    <title>1st ODI: India v Zimbabwe; One-Day International Cricket</title>
+    <desc>Zimbabwe begin their first bilateral tour of India since 2002 as the three-match ODI series gets under way at Eden Gardens in Kolkata.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104123000 +0530" stop="20270104124000 +0530" channel="StarSports1Hindi.in">
+    <title>Greatest Tests 2026</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104124000 +0530" stop="20270104125000 +0530" channel="StarSports1Hindi.in">
+    <title>Greatest Tests 2026</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104125000 +0530" stop="20270104130000 +0530" channel="StarSports1Hindi.in">
+    <title>Greatest Tests 2026</title>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104130000 +0530" stop="20270104140000 +0530" channel="StarSports1Hindi.in">
+    <title>Cheteshwar Pujara Experience; BGT Special</title>
     <category>Cricket</category>
   </programme>
   <programme start="20270102050000 +0530" stop="20270102084500 +0530" channel="SonySportsTen1.in">
@@ -2597,54 +2608,64 @@
     <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270101200000 +0530" stop="20270101203000 +0530" channel="SonySportsTen2.in">
-    <title>Men's Semifinal 1: Carlos Alcaraz vs. Alexander Zverev; Australian Open 2026</title>
-    <desc>Highlights of the match between Carlos Alcaraz and Alexander Zverev from the men's semifinals of the 2026 Australian Open.</desc>
+  <programme start="20270104023000 +0530" stop="20270104030000 +0530" channel="SonySportsTen1.in">
+    <title>Strike Force; Lords Of England</title>
+    <desc>A compilation of some of the most iconic innings played by players from all around the world at the Lord's Cricket Ground, England.</desc>
+    <category>Sportss talk</category>
+  </programme>
+  <programme start="20270104030000 +0530" stop="20270104040000 +0530" channel="SonySportsTen1.in">
+    <title>2022, 3rd ODI: England vs India; One-Day International Cricket</title>
+    <desc>England competes against India during their third One Day International match in 2022, where the two professional cricket teams vie for victory.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104040000 +0530" stop="20270104050000 +0530" channel="SonySportsTen1.in">
+    <title>1st T20: New Zealand vs. India; Twenty20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104050000 +0530" stop="20270104060000 +0530" channel="SonySportsTen1.in">
+    <title>1st T20: England vs. India; Twenty20 Cricket</title>
+    <desc>England competes against India in their first T20 International match, where the two professional cricket teams vie for victory.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104060000 +0530" stop="20270104070000 +0530" channel="SonySportsTen1.in">
+    <title>2023: Pakistan vs. India; Asia Cup Highlights</title>
+    <desc>Highlights from the 2023 match between Pakistan and India in the Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270101203000 +0530" stop="20270101210000 +0530" channel="SonySportsTen2.in">
-    <title>Men's Semifinal 2: Novak Djokovic vs. Jannik Sinner; Australian Open 2026</title>
+  <programme start="20270104070000 +0530" stop="20270104080000 +0530" channel="SonySportsTen1.in">
+    <title>Bharat Tum Chale Chalo - Kahani 2021-22 Ki</title>
+    <desc>Relive the thrilling 2021-22 Test series in England as India's grit, strategy and iconic moments unfold through voices from inside and around the dressing room.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270101210000 +0530" stop="20270101213000 +0530" channel="SonySportsTen2.in">
-    <title>Greece vs Germany; UEFA Nations League Soccer</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20270101213000 +0530" stop="20270101220000 +0530" channel="SonySportsTen2.in">
-    <title>France vs Belgium; UEFA Nations League Soccer</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20270101220000 +0530" stop="20270101223000 +0530" channel="SonySportsTen2.in">
-    <title>Croatia vs Spain; UEFA Nations League Soccer</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20270101223000 +0530" stop="20270101230000 +0530" channel="SonySportsTen2.in">
-    <title>England vs Czechia; UEFA Nations League Soccer</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20270101230000 +0530" stop="20270102000000 +0530" channel="SonySportsTen2.in">
-    <title>How Bad Do You Want It; UFC Fight Night</title>
-    <desc>Mixed martial artists hungry for success compete to win a UFC contract under the mentorship of the best fighters in the sport.</desc>
+  <programme start="20270104080000 +0530" stop="20270104090000 +0530" channel="SonySportsTen1.in">
+    <title>Bharat Tum Chale Chalo - Kahani 2021-22 Ki</title>
+    <desc>Relive the thrilling 2021-22 Test series in England as India's grit, strategy and iconic moments unfold through voices from inside and around the dressing room.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270102000000 +0530" stop="20270102030000 +0530" channel="SonySportsTen2.in">
-    <title>UFC 322: Jack Della Maddalena v Islam Makhachev</title>
-    <desc>Stay updated on the UFC schedule and combat sports action, including the fierce clash between Della Maddalena and Islam Makhachev and more.</desc>
-    <category>Mixed martial arts</category>
+  <programme start="20270104090000 +0530" stop="20270104100000 +0530" channel="SonySportsTen1.in">
+    <title>2026: India vs UAE; Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>India and the UAE compete in an intense cricket match in Doha, Qatar. The two teams face off in a 50-over encounter during the tournament.</desc>
+    <category>Cricket</category>
   </programme>
-  <programme start="20270102030000 +0530" stop="20270102040000 +0530" channel="SonySportsTen2.in">
-    <title>Goodwood Revival Highlights</title>
-    <desc>Highlights from the prestigious Goodwood Revival as the West Sussex venue hosts classic races such as the Shelby Cup, RAC Tourist Trophy and TT Celebration.</desc>
-    <category>Motorcycle</category>
+  <programme start="20270104100000 +0530" stop="20270104110000 +0530" channel="SonySportsTen1.in">
+    <title>1st T20: New Zealand vs. India; Twenty20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <category>Cricket</category>
   </programme>
-  <programme start="20270102040000 +0530" stop="20270102060000 +0530" channel="SonySportsTen2.in">
-    <title>Indian Super League Soccer</title>
-    <desc>Various professional football teams compete against each other in the Indian Super League to win the prestigious trophy.</desc>
-    <category>Soccer</category>
+  <programme start="20270104110000 +0530" stop="20270104120000 +0530" channel="SonySportsTen1.in">
+    <title>2024: 1st T20I, Sri Lanka vs India; Twenty20 Cricket</title>
+    <desc>Sri Lanka competes against India in their first T20 International match in 2024, where the two professional cricket teams vie for victory.</desc>
+    <category>Cricket</category>
   </programme>
-  <programme start="20270102060000 +0530" stop="20270102070000 +0530" channel="SonySportsTen2.in">
-    <title>Two Amazing Women; UFC Fight Night</title>
-    <desc>Mixed martial artists hungry for success compete to win a UFC contract under the mentorship of the best fighters in the sport.</desc>
+  <programme start="20270104120000 +0530" stop="20270104130000 +0530" channel="SonySportsTen1.in">
+    <title>2023: Pakistan vs. India; Asia Cup Highlights</title>
+    <desc>Highlights from the 2023 match between Pakistan and India in the Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104130000 +0530" stop="20270104140000 +0530" channel="SonySportsTen1.in">
+    <title>Bharat Tum Chale Chalo - Kahani 2021-22 Ki</title>
+    <desc>Relive the thrilling 2021-22 Test series in England as India's grit, strategy and iconic moments unfold through voices from inside and around the dressing room.</desc>
     <category>Sportss related</category>
   </programme>
   <programme start="20270102070000 +0530" stop="20270102073000 +0530" channel="SonySportsTen2.in">
@@ -2865,64 +2886,71 @@
     <title>UFC 324: Gaethje vs Pimblett</title>
     <category>Mixed martial arts</category>
   </programme>
-  <programme start="20270101190000 +0530" stop="20270101220000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>2025 Asia Cup</title>
-    <desc>Professional cricket teams compete in the 2025 Asia Cup to emerge victorious.</desc>
-    <category>Cricket</category>
+  <programme start="20270104033000 +0530" stop="20270104040000 +0530" channel="SonySportsTen2.in">
+    <title>FC Goa vs Mohun Bagan Super Giant; Indian Super League Highlights</title>
+    <desc>Highlights of professional football players competing against each other to emerge victorious and win the coveted title of Indian Super League.</desc>
+    <category>Soccer</category>
   </programme>
-  <programme start="20270101220000 +0530" stop="20270101230000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>Final: India vs Pakistan; ACC Men's U19 Asia Cup</title>
-    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+  <programme start="20270104040000 +0530" stop="20270104060000 +0530" channel="SonySportsTen2.in">
+    <title>Indian Super League Soccer</title>
+    <desc>Various professional football teams compete against each other in the Indian Super League to win the prestigious trophy.</desc>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20270104060000 +0530" stop="20270104070000 +0530" channel="SonySportsTen2.in">
+    <title>Settle The Score; UFC Fight Night</title>
+    <desc>Sean Mora and Ilimbek Akylbek Uulu battle for a spot in the bantamweight semifinals.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270101230000 +0530" stop="20270101233000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>2nd T20: England v India; Twenty20 Cricket</title>
-    <desc>England competes against India in their second T20 International match, where the two professional cricket teams vie for victory.</desc>
-    <category>Cricket</category>
+  <programme start="20270104070000 +0530" stop="20270104073000 +0530" channel="SonySportsTen2.in">
+    <title>Barcelona vs Feyenoord; UEFA Champions League Highlights</title>
+    <desc>Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.</desc>
+    <category>Sportss related</category>
   </programme>
-  <programme start="20270101233000 +0530" stop="20270102003000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>2nd ODI: New Zealand vs. India; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
+  <programme start="20270104073000 +0530" stop="20270104080000 +0530" channel="SonySportsTen2.in">
+    <title>Phase MD 1: Juventus vs N.E.C; UEFA Europa League Highlights</title>
+    <desc>Comprehensive coverage of UEFA Europa League matches, featuring key highlights, expert analysis and all the action from Europe's top football competition.</desc>
+    <category>Sportss related</category>
   </programme>
-  <programme start="20270102003000 +0530" stop="20270102013000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>2026: India vs UAE; Asia Cup Rising Stars Cricket Highlights</title>
-    <desc>India and the UAE compete in an intense cricket match in Doha, Qatar. The two teams face off in a 50-over encounter during the tournament.</desc>
-    <category>Cricket</category>
+  <programme start="20270104080000 +0530" stop="20270104090000 +0530" channel="SonySportsTen2.in">
+    <title>UFC Main Event</title>
+    <desc>UFC fighters go up against each other to emerge victorious and win the coveted title.</desc>
+    <category>Mixed martial arts</category>
   </programme>
-  <programme start="20270102013000 +0530" stop="20270102023000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>2nd ODI: New Zealand vs. India; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
+  <programme start="20270104090000 +0530" stop="20270104093000 +0530" channel="SonySportsTen2.in">
+    <title>Men's QF 1 - Zverev vs L Tien; Australian Open 2026</title>
+    <category>Sportss related</category>
   </programme>
-  <programme start="20270102023000 +0530" stop="20270102030000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>Hitman's England; Lords Of England</title>
-    <desc>A compilation of some of the most iconic innings played by players from all around the world at the Lord's Cricket Ground, England.</desc>
-    <category>Sportss talk</category>
+  <programme start="20270104093000 +0530" stop="20270104100000 +0530" channel="SonySportsTen2.in">
+    <title>Men's QF 2 - Alcaraz vs De Minaur; Australian Open 2026</title>
+    <category>Sportss related</category>
   </programme>
-  <programme start="20270102030000 +0530" stop="20270102040000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>5th Test: England vs. India; Test Cricket</title>
-    <desc>Highlights from the fifth test match between England and India, where the two professional cricket teams compete against each other for victory.</desc>
-    <category>Cricket</category>
+  <programme start="20270104100000 +0530" stop="20270104103000 +0530" channel="SonySportsTen2.in">
+    <title>The Outdoor Sports Show</title>
+    <desc>Enthusiasts from around the world participate in a series of exciting events including hunting, equestrian and other outdoor traditions to display their prowess.</desc>
+    <category>Action sports</category>
   </programme>
-  <programme start="20270102040000 +0530" stop="20270102050000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>5th ODI: New Zealand v India; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
+  <programme start="20270104103000 +0530" stop="20270104110000 +0530" channel="SonySportsTen2.in">
+    <title>Monster Jam</title>
+    <desc>The host presents Monster Jam, showing big trucks doing amazing stunts and races, while sharing fun facts and exciting moments from these loud, action-packed events.</desc>
+    <category>Action sports</category>
   </programme>
-  <programme start="20270102050000 +0530" stop="20270102053000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>Pandya Power; Lords Of England</title>
-    <desc>Gargi Raut, the host, highlights the rise of renowned cricketer Hardik Pandya and his match-winning performances that help India thrive under pressure.</desc>
-    <category>Sportss talk</category>
+  <programme start="20270104110000 +0530" stop="20270104113000 +0530" channel="SonySportsTen2.in">
+    <title>League Phase MD 1; UEFA Champions League Highlights</title>
+    <desc>Highlights and analysis of memorable moments and key plays executed by Europe's top football clubs at the UEFA Champions League.</desc>
+    <category>Sportss related</category>
   </programme>
-  <programme start="20270102053000 +0530" stop="20270102060000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>England v India: 1st ODI; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
-    <category>Cricket</category>
+  <programme start="20270104113000 +0530" stop="20270104120000 +0530" channel="SonySportsTen2.in">
+    <title>Phase MD 1: Juventus vs N.E.C; UEFA Europa League Highlights</title>
+    <desc>Comprehensive coverage of UEFA Europa League matches, featuring key highlights, expert analysis and all the action from Europe's top football competition.</desc>
+    <category>Sportss related</category>
   </programme>
-  <programme start="20270102060000 +0530" stop="20270102070000 +0530" channel="SonySportsTen3Hindi.in">
-    <title>2010: India vs. Pakistan; Asia Cup Highlights</title>
-    <desc>Highlights from the 2010 match between India and Pakistan in the Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
+  <programme start="20270104120000 +0530" stop="20270104130000 +0530" channel="SonySportsTen2.in">
+    <title>UFC Main Event</title>
+    <desc>UFC fighters go up against each other to emerge victorious and win the coveted title.</desc>
+    <category>Mixed martial arts</category>
+  </programme>
+  <programme start="20270104130000 +0530" stop="20270104140000 +0530" channel="SonySportsTen2.in">
+    <title>Asian Games 2026: Medal of Glory</title>
     <category>Sportss related</category>
   </programme>
   <programme start="20270102070000 +0530" stop="20270102080000 +0530" channel="SonySportsTen3Hindi.in">
@@ -3143,51 +3171,64 @@
     <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270101150000 +0530" stop="20270101203000 +0530" channel="SonySportsTen5.in">
-    <title>United Cup 2026</title>
-    <category>Tennis</category>
+  <programme start="20270104023000 +0530" stop="20270104030000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>Strike Force; Lords Of England</title>
+    <desc>A compilation of some of the most iconic innings played by players from all around the world at the Lord's Cricket Ground, England.</desc>
+    <category>Sportss talk</category>
   </programme>
-  <programme start="20270101203000 +0530" stop="20270101210000 +0530" channel="SonySportsTen5.in">
-    <title>Women's Doubles Final; Australian Open 2026</title>
-    <category>Sportss related</category>
+  <programme start="20270104030000 +0530" stop="20270104040000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>2022: 3rd ODI, England vs India; One-Day International Cricket</title>
+    <desc>England competes against India in their third One-Day International match in 2022, where the two professional cricket teams vie for victory.</desc>
+    <category>Cricket</category>
   </programme>
-  <programme start="20270101210000 +0530" stop="20270101220000 +0530" channel="SonySportsTen5.in">
-    <title>2025: Super Four: India vs. Bangladesh; Asia Cup Highlights</title>
-    <desc>Highlights from the Super Four match between India and Bangladesh in the 2025 Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270101220000 +0530" stop="20270101230000 +0530" channel="SonySportsTen5.in">
+  <programme start="20270104040000 +0530" stop="20270104050000 +0530" channel="SonySportsTen3Hindi.in">
     <title>1st T20: New Zealand vs. India; Twenty20 Cricket</title>
     <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101230000 +0530" stop="20270101233000 +0530" channel="SonySportsTen5.in">
-    <title>Mixed Doubles Final; Australian Open 2026</title>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270101233000 +0530" stop="20270102000000 +0530" channel="SonySportsTen5.in">
-    <title>Men's Semifinal 1: Carlos Alcaraz vs. Alexander Zverev; Australian Open 2026</title>
-    <desc>Highlights of the match between Carlos Alcaraz and Alexander Zverev from the men's semifinals of the 2026 Australian Open.</desc>
-    <category>Sportss related</category>
-  </programme>
-  <programme start="20270102000000 +0530" stop="20270102020000 +0530" channel="SonySportsTen5.in">
-    <title>Sri Lanka vs India 2008- 2nd ODI; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+  <programme start="20270104050000 +0530" stop="20270104060000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>1st T20: England vs. India; Twenty20 Cricket</title>
+    <desc>England competes against India in their first T20 International match, where the two professional cricket teams vie for victory.</desc>
     <category>Cricket</category>
   </programme>
-  <programme start="20270102020000 +0530" stop="20270102030000 +0530" channel="SonySportsTen5.in">
-    <title>2025: Super Four: India vs. Bangladesh; Asia Cup Highlights</title>
-    <desc>Highlights from the Super Four match between India and Bangladesh in the 2025 Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
+  <programme start="20270104060000 +0530" stop="20270104070000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>2023: Pakistan vs. India; Asia Cup Highlights</title>
+    <desc>Highlights from the 2023 match between Pakistan and India in the Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270102030000 +0530" stop="20270102040000 +0530" channel="SonySportsTen5.in">
-    <title>India v Zimbabwe - November '98; Cricket Classics</title>
-    <desc>Sports experts take a look at some of the classic cricket matches ever played in order to analyse and understand the sport better.</desc>
+  <programme start="20270104070000 +0530" stop="20270104080000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>Bharat Tum Chale Chalo - Kahani 2021-22 Ki</title>
+    <desc>Relive the thrilling 2021-22 Test series in England as India's grit, strategy and iconic moments unfold through voices from inside and around the dressing room.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270102040000 +0530" stop="20270102043000 +0530" channel="SonySportsTen5.in">
-    <title>Men's Semifinal 2: Novak Djokovic vs. Jannik Sinner; Australian Open 2026</title>
+  <programme start="20270104080000 +0530" stop="20270104090000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>Bharat Tum Chale Chalo - Kahani 2021-22 Ki</title>
+    <desc>Relive the thrilling 2021-22 Test series in England as India's grit, strategy and iconic moments unfold through voices from inside and around the dressing room.</desc>
     <category>Sportss related</category>
+  </programme>
+  <programme start="20270104090000 +0530" stop="20270104100000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>2026: India vs UAE; Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>India and the UAE compete in an intense cricket match in Doha, Qatar. The two teams face off in a 50-over encounter during the tournament.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104100000 +0530" stop="20270104110000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>1st T20: New Zealand vs. India; Twenty20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104110000 +0530" stop="20270104120000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>2024: 1st T20I, Sri Lanka vs India; Twenty20 Cricket</title>
+    <desc>Sri Lanka competes against India in their first T20 International match in 2024, where the two professional cricket teams vie for victory.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104120000 +0530" stop="20270104130000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>2023: Pakistan vs. India; Asia Cup Highlights</title>
+    <desc>Highlights from the 2023 match between Pakistan and India in the Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104130000 +0530" stop="20270104140000 +0530" channel="SonySportsTen3Hindi.in">
+    <title>UFC 335 - Oliveira vs Lopes; UFC Fight Night</title>
+    <category>Mixed martial arts</category>
   </programme>
   <programme start="20270102043000 +0530" stop="20270102093000 +0530" channel="SonySportsTen5.in">
     <title>United Cup 2026</title>
@@ -3286,29 +3327,65 @@
     <desc>Highlights from the finals match between India and Pakistan in the 2025 Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270101200000 +0530" stop="20270101220000 +0530" channel="Eurosport.in">
-    <title>Dutch Football League</title>
-    <desc>Professional football teams compete against each other in order to emerge victorious in the Eredivisie, a premier football tournament in the Netherlands.</desc>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20270101220000 +0530" stop="20270102000000 +0530" channel="Eurosport.in">
-    <title>AEW Dynamite</title>
-    <desc>Professional wrestlers compete against each other in the AEW Dynamite event in order to emerge victorious and win the title.</desc>
+  <programme start="20270104030000 +0530" stop="20270104040000 +0530" channel="SonySportsTen5.in">
+    <title>India vs. Pakistan; Cricket Classics</title>
+    <desc>Sports experts take a look at some of the classic cricket matches ever played in order to analyse and understand the sport better.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270102000000 +0530" stop="20270102021500 +0530" channel="Eurosport.in">
-    <title>Dutch Football League</title>
-    <desc>Professional football teams compete against each other in order to emerge victorious in the Eredivisie, a premier football tournament in the Netherlands.</desc>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20270102021500 +0530" stop="20270102041500 +0530" channel="Eurosport.in">
-    <title>AEW Dynamite</title>
-    <desc>Professional wrestlers compete against each other in the AEW Dynamite event in order to emerge victorious and win the title.</desc>
+  <programme start="20270104040000 +0530" stop="20270104050000 +0530" channel="SonySportsTen5.in">
+    <title>The Ashes 2005 : England vs Australia - 1st Test; Cricket Highlights</title>
+    <desc>Highlights from the first test match of the 2005 Ashes Series between England and Australia, where the two professional cricket teams compete against each other for victory.</desc>
     <category>Sportss related</category>
   </programme>
-  <programme start="20270102041500 +0530" stop="20270102050000 +0530" channel="Eurosport.in">
-    <title>Ishant Sharma; Playing With Purpose</title>
-    <category>Interview</category>
+  <programme start="20270104050000 +0530" stop="20270104060000 +0530" channel="SonySportsTen5.in">
+    <title>2017: 1st ODI- Sri Lanka vs India; One-Day International Cricket</title>
+    <desc>Sri Lanka competes against India in their first One Day International match in 2017, where the two professional cricket teams vie for victory.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104060000 +0530" stop="20270104070000 +0530" channel="SonySportsTen5.in">
+    <title>2025: Group A: India vs United Arab Emirates; Asia Cup Highlights</title>
+    <desc>Highlights from the 2025 match between India and United Arab Emirates in the Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104070000 +0530" stop="20270104080000 +0530" channel="SonySportsTen5.in">
+    <title>2016: Bangladesh vs India; Asia Cup Highlights</title>
+    <desc>Highlights from the match between Bangladesh and India in the 2016 Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104080000 +0530" stop="20270104090000 +0530" channel="SonySportsTen5.in">
+    <title>England v India: 2nd ODI; One-Day International Cricket</title>
+    <desc>Highlights from the second One Day International match between England and India in 2014, where the two professional cricket teams compete against each other for victory.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104090000 +0530" stop="20270104100000 +0530" channel="SonySportsTen5.in">
+    <title>1st T20: New Zealand vs. India; Twenty20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104100000 +0530" stop="20270104110000 +0530" channel="SonySportsTen5.in">
+    <title>2022, 1st ODI: England vs India; One-Day International Cricket</title>
+    <desc>England competes against India in their first One Day International match in 2022, where the two professional cricket teams vie for victory.</desc>
+    <category>Cricket</category>
+  </programme>
+  <programme start="20270104110000 +0530" stop="20270104113000 +0530" channel="SonySportsTen5.in">
+    <title>Women's Semifinal 1: Aryna Sabalenka vs. Elina Svitolina; Australian Open 2026</title>
+    <desc>Highlights of the match between Lorenzo Musetti and Novak Djokovic from Day 2 of the 2026 Australian Open quarterfinals have been released.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104113000 +0530" stop="20270104120000 +0530" channel="SonySportsTen5.in">
+    <title>Men's Semifinal 1: Carlos Alcaraz vs. Alexander Zverev; Australian Open 2026</title>
+    <desc>Highlights of the match between Carlos Alcaraz and Alexander Zverev from the men's semifinals of the 2026 Australian Open.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104120000 +0530" stop="20270104130000 +0530" channel="SonySportsTen5.in">
+    <title>2016: Pakistan vs India; Asia Cup Highlights</title>
+    <desc>Highlights from the 2016 match between Pakistan and India in the Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
+    <category>Sportss related</category>
+  </programme>
+  <programme start="20270104130000 +0530" stop="20270104140000 +0530" channel="SonySportsTen5.in">
+    <title>1997: England v West Indies; Cricket Classics</title>
+    <desc>Sports experts take a look at some of the classic cricket matches ever played in order to analyse and understand the sport better.</desc>
+    <category>Sportss related</category>
   </programme>
   <programme start="20270102050000 +0530" stop="20270102080000 +0530" channel="Eurosport.in">
     <title>Big Cricket League</title>
@@ -3431,40 +3508,29 @@
     <title>Big Cricket League</title>
     <category>Cricket</category>
   </programme>
-  <programme start="20270101130000 +0000" stop="20270101151500 +0000" channel="HBO.sg">
-    <title lang="en">PACIFIC RIM</title>
-    <desc lang="en">A sci-fi action epic about a ragtag band of humans coming together in the year 2020 to fight legions of monstrous creatures rising from the sea.</desc>
-    <category lang="en">Sci-Fi</category>
+  <programme start="20270104030000 +0530" stop="20270104033000 +0530" channel="Eurosport.in">
+    <title>1st ODI: South Africa v Australia; One-Day International Cricket</title>
+    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+    <category>Cricket</category>
   </programme>
-  <programme start="20270101151500 +0000" stop="20270101151500 +0000" channel="HBO.sg">
-    <title lang="en">SUPERGIRL</title>
-    <desc lang="en">Preteen Kara arrives on Earth many years after being lost in the Phantom Zone.</desc>
-    <category lang="en">Action</category>
+  <programme start="20270104033000 +0530" stop="20270104043000 +0530" channel="Eurosport.in">
+    <title>6 Hours of Spa; FIA World Endurance Championship Motor Racing</title>
+    <desc>Professional race car drivers compete against each other in the FIA World Endurance Championship in order to emerge victorious and win the coveted prize.</desc>
+    <category>Sportss related</category>
   </programme>
-  <programme start="20270101151500 +0000" stop="20270101170500 +0000" channel="HBO.sg">
-    <title lang="en">SUPERGIRL</title>
-    <desc lang="en">Preteen Kara arrives on Earth many years after being lost in the Phantom Zone.</desc>
-    <category lang="en">Action</category>
+  <programme start="20270104043000 +0530" stop="20270104100000 +0530" channel="Eurosport.in">
+    <title>Test Cricket</title>
+    <desc>Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.</desc>
+    <category>Cricket</category>
   </programme>
-  <programme start="20270101170500 +0000" stop="20270101194500 +0000" channel="HBO.sg">
-    <title lang="en">ONE BATTLE AFTER ANOTHER</title>
-    <desc lang="en">Washed-up revolutionary Bob exists in a state of stoned paranoia. When his nemesis resurfaces and his daughter goes missing, Bob must find her.</desc>
-    <category lang="en">Drama</category>
+  <programme start="20270104100000 +0530" stop="20270104123000 +0530" channel="Eurosport.in">
+    <title>To Be Announced</title>
+    <category>Entertainment</category>
   </programme>
-  <programme start="20270101194500 +0000" stop="20270101213500 +0000" channel="HBO.sg">
-    <title lang="en">SCREAM 7</title>
-    <desc lang="en">Sidney Prescott has built a new life in a quiet town with her family, but her worst fears become reality when her daughter becomes his next target.</desc>
-    <category lang="en">English Movies</category>
-  </programme>
-  <programme start="20270101213500 +0000" stop="20270101230000 +0000" channel="HBO.sg">
-    <title lang="en">GRAY MATTER</title>
-    <desc lang="en">16-year-old Aurora longs for a normal life – but must first learn to control her psychic powers.</desc>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102003000 +0000" channel="HBO.sg">
-    <title lang="en">PARANORMAL ACTIVITY 3</title>
-    <desc lang="en">In 1988, young sisters Katie and Kristi befriend an invisible entity who resides in their home.</desc>
-    <category lang="en">English Movies</category>
+  <programme start="20270104123000 +0530" stop="20270104133000 +0530" channel="Eurosport.in">
+    <title>The Naturals; IMPACT in 60</title>
+    <desc>The filmmaker highlights some of the most memorable matches, wrestlers, championships, factions and more from the 18-year history of Impact Wrestling.</desc>
+    <category>Sportss related</category>
   </programme>
   <programme start="20270102003000 +0000" stop="20270102024000 +0000" channel="HBO.sg">
     <title lang="en">PACIFIC RIM</title>
@@ -3595,5 +3661,45 @@
     <title lang="en">PARANORMAL ACTIVITY 4</title>
     <desc lang="en">Strange events begin to occur when a woman and her child move into the neighbourhood.</desc>
     <category lang="en">English Movies</category>
+  </programme>
+  <programme start="20270103213500 +0000" stop="20270103230000 +0000" channel="HBO.sg">
+    <title lang="en">BODYGUARD OF LIES</title>
+    <desc lang="en">A hard-hitting look at how the Afghanistan War was sold to the public — and the deception that fueled it for two decades.</desc>
+    <category lang="en">Factual-Documentary</category>
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270104000000 +0000" channel="HBO.sg">
+    <title lang="en">HARRY POTTER AND THE PHILOSOPHER'S STONE S1</title>
+    <desc lang="en">HARRY POTTER AND THE PHILOSOPHER'S STONE S1.</desc>
+    <category lang="en">English Movies</category>
+  </programme>
+  <programme start="20270104000000 +0000" stop="20270104010000 +0000" channel="HBO.sg">
+    <title lang="en">HARRY POTTER AND THE PHILOSOPHER'S STONE S1</title>
+    <desc lang="en">HARRY POTTER AND THE PHILOSOPHER'S STONE S1.</desc>
+    <category lang="en">English Movies</category>
+  </programme>
+  <programme start="20270104010000 +0000" stop="20270104020000 +0000" channel="HBO.sg">
+    <title lang="en">HARRY POTTER AND THE PHILOSOPHER'S STONE S1</title>
+    <desc lang="en">HARRY POTTER AND THE PHILOSOPHER'S STONE S1.</desc>
+    <category lang="en">English Movies</category>
+  </programme>
+  <programme start="20270104020000 +0000" stop="20270104033500 +0000" channel="HBO.sg">
+    <title lang="en">A QUIET PLACE</title>
+    <desc lang="en">Navigating their lives in silence to avoid mysterious creatures that hunt by sound, Evelyn and Lee are determined to find a way to protect their children at all costs.</desc>
+    <category lang="en">English Movies</category>
+  </programme>
+  <programme start="20270104033500 +0000" stop="20270104050500 +0000" channel="HBO.sg">
+    <title lang="en">AZTEC BATMAN: CLASH OF EMPIRES</title>
+    <desc lang="en">Yohualli Coatl trains to face the Spaniard invasion and avenge his father.</desc>
+    <category lang="en">Kids-Family</category>
+  </programme>
+  <programme start="20270104050500 +0000" stop="20270104073000 +0000" channel="HBO.sg">
+    <title lang="en">JURASSIC WORLD: DOMINION</title>
+    <desc lang="en">Set four years after the destruction of Isla Nublar, dinosaurs now live alongside humans across the world and threaten to overtake humanity as the planet's apex predators.</desc>
+    <category lang="en">Action</category>
+  </programme>
+  <programme start="20270104073000 +0000" stop="20270104091000 +0000" channel="HBO.sg">
+    <title lang="en">HOW TO TRAIN YOUR DRAGON 2</title>
+    <desc lang="en">It's been five years since Hiccup and Toothless successfully united dragons and vikings on the island of Berk.</desc>
+    <category lang="en">Action</category>
   </programme>
   </tv>
