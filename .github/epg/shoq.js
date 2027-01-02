@@ -93,6 +93,7 @@ async function download() {
     }
     console.log(`${name}: ${list.length} programmes`);
   }
+  console.log('Not mapped from Shoq TV: ' + channels.map((c) => c.channelname.trim()).filter((n) => !NAMES[n]).join(' | '));
   // Keep the last good file if the site changes or returns very little.
   if (used.size < 5) throw new Error(`Only ${used.size} channels matched, epg.xml left unchanged`);
   const xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<tv>', ...heads, ...shows, '</tv>', ''].join('\n');

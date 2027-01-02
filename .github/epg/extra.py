@@ -23,6 +23,29 @@ SOURCES = {
     ASTRO: {'AXN': 'AXN', 'CNN': 'CNN', 'BBC News': 'BBCNews'},
 }
 
+# channel name in Pakistan.m3u8 -> names it may have in any source (matched without spaces, case or "HD")
+BY_NAME = {
+    'A1 Entertainment': ['A1 Entertainment', 'A1 TV'], 'Animal Planet': ['Animal Planet'],
+    'BBC Brit': ['BBC Brit'], 'BBC Earth': ['BBC Earth'], 'BBC First': ['BBC First'],
+    'Cartoon Network': ['Cartoon Network'], 'CBeebies': ['CBeebies'],
+    'Discovery Science': ['Discovery Science'], 'Discovery Turbo': ['Discovery Turbo'],
+    'DW': ['DW English'], 'Investigation Discovery': ['Investigation Discovery'],
+    'MiniMax': ['MiniMax'], 'PNN': ['PNN'], 'SAB': ['Sony SAB', 'SAB'],
+    'Saudi Quran': ['Al Quran Al Kareem', 'Al Quran Al Kareem TV', 'Saudi Quran'],
+    'SET': ['SET', 'Sony Entertainment Television'], 'Travel Channel': ['Travel Channel'],
+}
+
+def key(text):
+    return re.sub(r'[^a-z0-9]', '', re.sub(r'\bhd\b', '', text.lower()))
+
+def find(source, names):
+    wanted = [key(n) for n in names]
+    for channel in source.findall('channel'):
+        labels = [e.text or '' for e in channel.findall('display-name')]
+        labels.append(re.sub(r'\.[a-z]{2}$', '', channel.get('id', '')))
+        if any(key(label) in wanted for label in labels):
+            return channel.get('id')
+
 def get(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     data = urllib.request.urlopen(req, timeout=90).read()
@@ -47,13 +70,19 @@ def main():
     path = ROOT / 'epg.xml'
     guide = ET.parse(path).getroot()
     now = dt.datetime.now(dt.timezone.utc)
+    done = set()
     for url, wanted in SOURCES.items():
         try:
             source = ET.fromstring(get(url))
         except Exception as error:
             print(f'Skipped {url}: {error}')
             continue
-        for name, source_id in wanted.items():
+        pairs = dict(wanted)
+        for name, names in BY_NAME.items():
+            source_id = find(source, names)
+            if name not in done and source_id:
+                pairs[name] = source_id
+        for name, source_id in pairs.items():
             target = ids.get(name)
             if not target:
                 continue
@@ -68,11 +97,13 @@ def main():
                 guide.remove(old)
             channel = ET.Element('channel', id=target)
             ET.SubElement(channel, 'display-name').text = name
+            done.add(name)
             guide.insert(len(guide.findall('channel')), channel)
             for show in shows:
                 show.set('channel', target)
                 guide.append(show)
             print(f'{name}: {len(shows)} programmes')
+    print('No guide found for:', ', '.join(n for n in BY_NAME if n not in done))
     ET.ElementTree(guide).write(path, encoding='UTF-8', xml_declaration=True)
 
 if __name__ == '__main__':
