@@ -62,6 +62,8 @@ https://live.msnetworks.net/channal-5/master.m3u8
 https://live.msnetworks.net/city-42/master.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cnn-international-int.png" group-title="News",CNN
 https://live.msnetworks.net/cnn-news/master.m3u8
+#EXTINF:-1 tvg-id="CNNInternational.us" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cnn-international-int.png" group-title="News",CNN
+https://s4.ideationtec.live/cnn/cnn.m3u8
 #EXTINF:-1 tvg-id="dawnnews.pk" tvg-logo="https://i.imgur.com/BMmlLwS.png" group-title="News",Dawn News
 https://s5.ideationtec.live/Dawn/Dawn.m3u8
 #EXTINF:-1 tvg-id="DiscoverPakistan.pk" tvg-logo="https://i.imgur.com/IJH47fJ.png" group-title="Lifestyle",Discover Pakistan
@@ -186,5 +188,7 @@ https://live.msnetworks.net/suno-news/master.m3u8
 http://103.86.135.164:25461/mispltest/m247/34
 #EXTINF:-1 tvg-id="TenSportsPakistan.pk" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="Sports",Ten Sports
 http://iptv.ldnpk.com:8081/unit-sports/index.m3u8
+#EXTINF:-1 tvg-id="TenSportsPakistan.pk" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="Sports",Ten Sports
+https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-id="TravelChannel.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/travel-channel-uk.png" group-title="Documentary",Travel Channel
 https://s4.ideationtec.live/B_Travel_Channel/B_Travel_Channel.m3u8
