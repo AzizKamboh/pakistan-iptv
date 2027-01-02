@@ -20,7 +20,7 @@ SOURCES = {
         'Eurosport': 'Eurosport.in',
     },
     SINGAPORE: {'HBO': 'HBO.sg'},
-    ASTRO: {'CNN': 'CNN', 'BBC News': 'BBCNews'},
+    ASTRO: {'AXN': 'AXN', 'CNN': 'CNN', 'BBC News': 'BBCNews'},
 }
 
 def get(url):
