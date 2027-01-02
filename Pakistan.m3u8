@@ -32,6 +32,8 @@ https://live.msnetworks.net/ary-news/master.m3u8
 https://s3.ideationtec.live/Aur_Life/Aur_Life.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FqkABWT.png" tvg-id="AVTKhyber.pk" group-title="Regional",AVT Khyber
 https://live.msnetworks.net/avy-khyber/master.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png" group-title="News",BBC News
+https://s4.ideationtec.live/B_BBC_World_News/B_BBC_World_News.m3u8
 #EXTINF:-1 tvg-id="BolEntertainment.pk" tvg-logo="https://i.imgur.com/eajSRFo.png" group-title="Entertainment",BOL Entertainment
 https://s2.ideationtec.live/BOL_Entertainment_HD/BOL_Entertainment_HD.m3u8
 #EXTINF:-1 tvg-id="BolNews.pk" tvg-logo="https://i.imgur.com/chHLi5u.png" group-title="News",BOL News
@@ -42,6 +44,8 @@ https://vodzong.mjunoon.tv:8087/streamtest/111M/chunks.m3u8
 https://live.msnetworks.net/channal-5/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vcSFetk.png" group-title="News",City 42
 https://live.msnetworks.net/city-42/master.m3u8
+#EXTINF:-1 tvg-id="CNNInternational.us" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cnn-international-int.png" group-title="News",CNN
+https://live.msnetworks.net/cnn-news/master.m3u8
 #EXTINF:-1 tvg-id="dawnnews.pk" tvg-logo="https://i.imgur.com/BMmlLwS.png" group-title="News",Dawn News
 https://s5.ideationtec.live/Dawn/Dawn.m3u8
 #EXTINF:-1 tvg-id="DiscoverPakistan.pk" tvg-logo="https://i.imgur.com/IJH47fJ.png" group-title="Lifestyle",Discover Pakistan

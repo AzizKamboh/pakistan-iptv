@@ -5,6 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 INDIA = 'https://www.free-epg.de/api/epg/in.xml.gz'
 SINGAPORE = 'https://iptv-epg.org/files/epg-sg.xml.gz'
+ASTRO = 'https://raw.githubusercontent.com/AqFad2811/epg/main/astro.xml'
 
 # source -> {channel name in Pakistan.m3u8: channel id in that source}
 SOURCES = {
@@ -19,6 +20,7 @@ SOURCES = {
         'Eurosport': 'Eurosport.in',
     },
     SINGAPORE: {'HBO': 'HBO.sg'},
+    ASTRO: {'CNN': 'CNN', 'BBC News': 'BBCNews'},
 }
 
 def get(url):
