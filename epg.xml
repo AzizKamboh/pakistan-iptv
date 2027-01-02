@@ -4492,6 +4492,11 @@
     <desc>Zak Bagans, Aaron Goodwin, Billy Tolley and Jay Wasley investigate the most haunted places.</desc>
     <category>Reality</category>
   </programme>
+  <programme start="20270104170400 +0530" stop="20270104173000 +0530" channel="DiscoveryScience.uk">
+    <title>How Do They Do It?</title>
+    <desc>How do they make the world's most famous electric guitar, the Fender Stratocaster, and how do they make Swedish fermented cod roe 'Kalles Caviar'?</desc>
+    <category>Documentary</category>
+  </programme>
   <programme start="20270102101500 +0530" stop="20270102110600 +0530" channel="DiscoveryTurbo.uk">
     <title>Unique Rides</title>
     <desc>Automotive designer Will Castro and his Team Unique crew create one-of-a-kind custom vehicles.</desc>
@@ -6517,11 +6522,6 @@
     <title lang="en">Anton and Giovanni's Adventures in Sicily (S1)</title>
     <desc lang="en">For the final part of their trip around Sicily, Anton and Giovanni make their way to Gio's hometown of Palermo, stopping along the way to meet some beer-brewing monks.</desc>
     <category lang="en">Education</category>
-  </programme>
-  <programme start="20270102052500 +0000" stop="20270102053200 +0000" channel="CBeebies.uk">
-    <title lang="en">Bluey (S3)</title>
-    <desc lang="en">Bingo and Lila are excited to play on their new waterslide.</desc>
-    <category lang="en">Kids-Family</category>
   </programme>
   <programme start="20270102053200 +0000" stop="20270102053900 +0000" channel="CBeebies.uk">
     <title lang="en">Bluey (S3)</title>
@@ -10206,13 +10206,6 @@
     <category lang="en">Current Affairs / General</category>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000370X682880.jpg" />
   </programme>
-  <programme start="20270102050200 +0000" stop="20270102053200 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <category lang="en">News</category>
-    <category lang="en">Current Affairs / General</category>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/BBC_World_News_IVP_LAND_1280x720.jpg" />
-  </programme>
   <programme start="20270102053200 +0000" stop="20270102060200 +0000" channel="BBCNews.uk">
     <title lang="en">The Climate Question: Does Clean Tech Harm the Planet?</title>
     <desc lang="en">The clean technology transition is driving huge demand for lithium and copper. The author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.</desc>
@@ -10919,5 +10912,12 @@
     <category lang="en">News</category>
     <category lang="en">Current Affairs / General</category>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/BBC_World_News_IVP_LAND_1280x720.jpg" />
+  </programme>
+  <programme start="20270104113200 +0000" stop="20270104114700 +0000" channel="BBCNews.uk">
+    <title lang="en">Business Today</title>
+    <desc lang="en">Business Today. Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
+    <category lang="en">News</category>
+    <category lang="en">Current Affairs / General</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000386X810156.jpg" />
   </programme>
   </tv>
