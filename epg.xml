@@ -13,7 +13,7 @@
   <channel id="ARYNews.pk"><display-name>ARY News</display-name></channel>
   <channel id="ARYDigital.pk"><display-name>ARY Digital</display-name></channel>
   <channel id="GeoNews.pk"><display-name>Geo News</display-name></channel>
-  <channel id="StarSports1.in"><display-name>Star Sports 1</display-name></channel><channel id="StarSports2.in"><display-name>Star Sports 2</display-name></channel><channel id="StarSports1Hindi.in"><display-name>Star Sports 1 Hindi</display-name></channel><channel id="SonySportsTen1.in"><display-name>Sony Sports Ten 1</display-name></channel><channel id="SonySportsTen2.in"><display-name>Sony Sports Ten 2</display-name></channel><channel id="SonySportsTen3Hindi.in"><display-name>Sony Sports Ten 3</display-name></channel><channel id="SonySportsTen5.in"><display-name>Sony Sports Ten 5</display-name></channel><channel id="Eurosport.in"><display-name>Eurosport</display-name></channel><channel id="HBO.sg"><display-name>HBO</display-name></channel><channel id="CNNInternational.us"><display-name>CNN</display-name></channel><channel id="BBCNews.uk"><display-name>BBC News</display-name></channel><programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="PTVHome.pk"><title>PIYAR KA TARKA (Repeat)</title></programme>
+  <channel id="StarSports1.in"><display-name>Star Sports 1</display-name></channel><channel id="StarSports2.in"><display-name>Star Sports 2</display-name></channel><channel id="StarSports1Hindi.in"><display-name>Star Sports 1 Hindi</display-name></channel><channel id="SonySportsTen1.in"><display-name>Sony Sports Ten 1</display-name></channel><channel id="SonySportsTen2.in"><display-name>Sony Sports Ten 2</display-name></channel><channel id="SonySportsTen3Hindi.in"><display-name>Sony Sports Ten 3</display-name></channel><channel id="SonySportsTen5.in"><display-name>Sony Sports Ten 5</display-name></channel><channel id="Eurosport.in"><display-name>Eurosport</display-name></channel><channel id="HBO.sg"><display-name>HBO</display-name></channel><channel id="AXNAsia.sg"><display-name>AXN</display-name></channel><channel id="CNNInternational.us"><display-name>CNN</display-name></channel><channel id="BBCNews.uk"><display-name>BBC News</display-name></channel><programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="PTVHome.pk"><title>PIYAR KA TARKA (Repeat)</title></programme>
   <programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="PTVHome.pk"><title>MORNING @ HOME (Repeat)</title></programme>
   <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="PTVHome.pk"><title>DAR AND DARLLING (Repeat)</title></programme>
   <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="PTVHome.pk"><title>ASLAM KA GAON (Repeat)</title></programme>
@@ -3683,6 +3683,356 @@
     <title lang="en">HOW TO TRAIN YOUR DRAGON 2</title>
     <desc lang="en">It's been five years since Hiccup and Toothless successfully united dragons and vikings on the island of Berk.</desc>
     <category lang="en">Action</category>
+  </programme>
+  <programme start="20270102020500 +0000" stop="20270102030500 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI: MOST WANTED S6</title>
+    <desc lang="en">The Fugitive Task Force is called in to hunt down a missing teen from New Jersey who has a connection to a classmate's recent suicide.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X891841.jpg" />
+  </programme>
+  <programme start="20270102030500 +0000" stop="20270102040500 +0000" channel="AXNAsia.sg">
+    <title lang="en">HUDSON &amp; REX S8</title>
+    <desc lang="en">When Sarah and Rex are kidnapped, the rest of the team tracks a criminal mastermind from their past before he uses Rex to take his revenge.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X994080.jpg" />
+  </programme>
+  <programme start="20270102040500 +0000" stop="20270102050500 +0000" channel="AXNAsia.sg">
+    <title lang="en">HUDSON &amp; REX S8</title>
+    <desc lang="en">Rex turns bird-dog to investigate a group of birdwatchers after one of their own is murdered during a tour.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X994080.jpg" />
+  </programme>
+  <programme start="20270102050500 +0000" stop="20270102060500 +0000" channel="AXNAsia.sg">
+    <title lang="en">PRIVATE EYES S2</title>
+    <desc lang="en">Becca is back, and concerned that a relentless stalker from her past has returned.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X1007027.jpg" />
+  </programme>
+  <programme start="20270102060500 +0000" stop="20270102063100 +0000" channel="AXNAsia.sg">
+    <title lang="en">CYRIL: SIMPLY MAGIC</title>
+    <desc lang="en">Join Cyril on a journey of self-discovery in various locations across Asia as he shares the marvels of his magic.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X183.jpg" />
+  </programme>
+  <programme start="20270102063100 +0000" stop="20270102090500 +0000" channel="AXNAsia.sg">
+    <title lang="en">(L) TAIWAN PROFESSIONAL BASKETBALL LEAGUE 2026-27 : KINGS VS AQUAS</title>
+    <desc lang="en">LIVE: TAIWAN PROFESSIONAL BASKETBALL LEAGUE 2026-27 : KINGS VS AQUAS</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Other Sports / General</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/ivp_default_10000033_IVP_LAND_1280x720.jpg" />
+  </programme>
+  <programme start="20270102090500 +0000" stop="20270102093500 +0000" channel="AXNAsia.sg">
+    <title lang="en">CYRIL: SIMPLY MAGIC</title>
+    <desc lang="en">Join Cyril on a journey of self-discovery in various locations across Asia as he shares the marvels of his magic.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X183.jpg" />
+  </programme>
+  <programme start="20270102093500 +0000" stop="20270102100500 +0000" channel="AXNAsia.sg">
+    <title lang="en">Cyril: Simply Magic</title>
+    <desc lang="en">Join Cyril on a journey of self-discovery in various locations across Asia as he shares the marvels of his magic.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X183.jpg" />
+  </programme>
+  <programme start="20270102100500 +0000" stop="20270102113500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE TRAITORS USA S3</title>
+    <desc lang="en">One faithful faces a big decision, and the mission offers the chance to win a great power.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X902977.jpg" />
+  </programme>
+  <programme start="20270102113500 +0000" stop="20270102130500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE TRAITORS USA S3</title>
+    <desc lang="en">It's the Final Day. Will the Faithful claim the final prize pot or will the Traitors steal it all?</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X902977.jpg" />
+  </programme>
+  <programme start="20270102130500 +0000" stop="20270102140500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE RAINMAKER S2</title>
+    <desc lang="en">A suspicious charter trip leaves one witness unable to testify. As Victor's troubles threaten the class action, an intruder enters Bruiser's home.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X1007039.jpg" />
+  </programme>
+  <programme start="20270102140500 +0000" stop="20270102164000 +0000" channel="AXNAsia.sg">
+    <title lang="en">FAST &amp; FURIOUS: HOBBS &amp; SHAW</title>
+    <desc lang="en">Hobbs (Dwayne Johnson) and Shaw (Jason Statham) join forces to take down a dangerous anarchist (Idris Elba) in this action-packed entry into the Fast and Furious franchise.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X908029.jpg" />
+  </programme>
+  <programme start="20270102164000 +0000" stop="20270102173500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE RAINMAKER S2</title>
+    <desc lang="en">A suspicious charter trip leaves one witness unable to testify. As Victor's troubles threaten the class action, an intruder enters Bruiser's home.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X1007039.jpg" />
+  </programme>
+  <programme start="20270102173500 +0000" stop="20270102185500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE TRAITORS USA S3</title>
+    <desc lang="en">It's the Final Day. Will the Faithful claim the final prize pot or will the Traitors steal it all?</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X902977.jpg" />
+  </programme>
+  <programme start="20270102185500 +0000" stop="20270102192500 +0000" channel="AXNAsia.sg">
+    <title lang="en">CYRIL: SIMPLY MAGIC</title>
+    <desc lang="en">Join Cyril on a journey of self-discovery in various locations across Asia as he shares the marvels of his magic.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X183.jpg" />
+  </programme>
+  <programme start="20270102192500 +0000" stop="20270102201000 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI: INTERNATIONAL S4</title>
+    <desc lang="en">When an American student and commercial services worker is murdered in Budapest, similarities to a recent case in Japan lead the Fly Team to partner with detectives from Tokyo.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X891838.jpg" />
+  </programme>
+  <programme start="20270102201000 +0000" stop="20270102211000 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI: INTERNATIONAL S4</title>
+    <desc lang="en">The Fly Team discovers they're on the trail of a serial killer, taking the investigation, and Mitchell, to Japan to put an end to the international killing spree.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X891838.jpg" />
+  </programme>
+  <programme start="20270102211000 +0000" stop="20270102220500 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI: MOST WANTED S6</title>
+    <desc lang="en">The Fugitive Task Force is called in to hunt down a missing teen from New Jersey who has a connection to a classmate's recent suicide.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X891841.jpg" />
+  </programme>
+  <programme start="20270102220500 +0000" stop="20270102230500 +0000" channel="AXNAsia.sg">
+    <title lang="en">DOC S1</title>
+    <desc lang="en">Amy, finally allowed to practice medicine again without supervision, struggles to diagnosed her most complicated patient yet.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X864221.jpg" />
+  </programme>
+  <programme start="20270102230500 +0000" stop="20270103000500 +0000" channel="AXNAsia.sg">
+    <title lang="en">DOC S1</title>
+    <desc lang="en">A mass casualty event requires all hands-on deck at Westside Hospital. Amidst the chaos, Gina deals with a devastating revelation and Amy's forced to confront her demons.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X864221.jpg" />
+  </programme>
+  <programme start="20270103000500 +0000" stop="20270103010500 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI S8</title>
+    <desc lang="en">A double homicide in Brooklyn sets the team after a corrupt longshoreman but they soon discover something sinister has been smuggled into NY.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X960766.jpg" />
+  </programme>
+  <programme start="20270103010500 +0000" stop="20270103020500 +0000" channel="AXNAsia.sg">
+    <title lang="en">BOSTON BLUE S1</title>
+    <desc lang="en">NYPD detective Danny Reagan teams up with Boston detective Lena Silver to investigate a deadly fire at a tech company. They uncover a web of secrets involving family ties and a search for justice.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X921800.jpg" />
+  </programme>
+  <programme start="20270103020500 +0000" stop="20270103030500 +0000" channel="AXNAsia.sg">
+    <title lang="en">NCIS: SYDNEY S2</title>
+    <desc lang="en">When a young girl finds the body of a former U.S. Navy officer floating in the harbor, the team is led to an 18th-century sailing ship hosting a pirate-themed wedding.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X897577.jpg" />
+  </programme>
+  <programme start="20270103030500 +0000" stop="20270103040500 +0000" channel="AXNAsia.sg">
+    <title lang="en">NCIS: SYDNEY S2</title>
+    <desc lang="en">The suspicious death of a US Navy chorister draws NCIS: Sydney into the world of obsessive fans, pop stars, and earworms, as they learn how deadly the music business can be.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X897577.jpg" />
+  </programme>
+  <programme start="20270103040500 +0000" stop="20270103050500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE RAINMAKER S2</title>
+    <desc lang="en">A suspicious charter trip leaves one witness unable to testify. As Victor's troubles threaten the class action, an intruder enters Bruiser's home.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X1007039.jpg" />
+  </programme>
+  <programme start="20270103050500 +0000" stop="20270103060500 +0000" channel="AXNAsia.sg">
+    <title lang="en">PRIVATE EYES S3</title>
+    <desc lang="en">In the aftermath of Angie's incarceration, Shade and Angie must risk everything to recover the stolen hard drive and clear Angie's name.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X1016005.jpg" />
+  </programme>
+  <programme start="20270103060500 +0000" stop="20270103063100 +0000" channel="AXNAsia.sg">
+    <title lang="en">CYRIL: SIMPLY MAGIC</title>
+    <desc lang="en">Join Cyril on a journey of self-discovery in various locations across Asia as he shares the marvels of his magic.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X183.jpg" />
+  </programme>
+  <programme start="20270103063100 +0000" stop="20270103090500 +0000" channel="AXNAsia.sg">
+    <title lang="en">(L) TAIWAN PROFESSIONAL BASKETBALL LEAGUE 2026-27 : MARS VS AQUAS</title>
+    <desc lang="en">LIVE: TAIWAN PROFESSIONAL BASKETBALL LEAGUE 2026-27 : MARS VS AQUAS</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Other Sports / General</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/ivp_default_10000033_IVP_LAND_1280x720.jpg" />
+  </programme>
+  <programme start="20270103090500 +0000" stop="20270103093500 +0000" channel="AXNAsia.sg">
+    <title lang="en">CYRIL: SIMPLY MAGIC</title>
+    <desc lang="en">Join Cyril on a journey of self-discovery in various locations across Asia as he shares the marvels of his magic.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X183.jpg" />
+  </programme>
+  <programme start="20270103093500 +0000" stop="20270103100500 +0000" channel="AXNAsia.sg">
+    <title lang="en">CYRIL: SIMPLY MAGIC</title>
+    <desc lang="en">Join Cyril on a journey of self-discovery in various locations across Asia as he shares the marvels of his magic.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X183.jpg" />
+  </programme>
+  <programme start="20270103100500 +0000" stop="20270103113500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE TRAITORS USA S3</title>
+    <desc lang="en">The cast of 'The Traitors' air their grievances regarding murders, banishments, and treachery.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X902977.jpg" />
+  </programme>
+  <programme start="20270103113500 +0000" stop="20270103130500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE TRAITORS UK S3</title>
+    <desc lang="en">Claudia Winkleman hosts a tense game in a Scottish castle, where Faithfuls must expose the secret Traitors before they are eliminated and lose the £120,000 prize.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X908058.jpg" />
+  </programme>
+  <programme start="20270103130500 +0000" stop="20270103140500 +0000" channel="AXNAsia.sg">
+    <title lang="en">DOC S1</title>
+    <desc lang="en">A mass casualty event requires all hands-on deck at Westside Hospital. Amidst the chaos, Gina deals with a devastating revelation and Amy's forced to confront her demons.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X864221.jpg" />
+  </programme>
+  <programme start="20270103140500 +0000" stop="20270103164000 +0000" channel="AXNAsia.sg">
+    <title lang="en">FAST X</title>
+    <desc lang="en">A terrifying threat (Jason Momoa) surfaces from the past and is determined to destroy everything and everyone Dom (Vin Diesel) loves in the family's deadliest mission ever.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X950327.jpg" />
+  </programme>
+  <programme start="20270103164000 +0000" stop="20270103174000 +0000" channel="AXNAsia.sg">
+    <title lang="en">PRIVATE EYES S3</title>
+    <desc lang="en">In the aftermath of Angie's incarceration, Shade and Angie must risk everything to recover the stolen hard drive and clear Angie's name.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X1016005.jpg" />
+  </programme>
+  <programme start="20270103174000 +0000" stop="20270103190500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE TRAITORS UK S3</title>
+    <desc lang="en">Claudia Winkleman hosts a tense game in a Scottish castle, where Faithfuls must expose the secret Traitors before they are eliminated and lose the £120,000 prize.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X908058.jpg" />
+  </programme>
+  <programme start="20270103190500 +0000" stop="20270103200500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE RAINMAKER S2</title>
+    <desc lang="en">A suspicious charter trip leaves one witness unable to testify. As Victor's troubles threaten the class action, an intruder enters Bruiser's home.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X1007039.jpg" />
+  </programme>
+  <programme start="20270103200500 +0000" stop="20270103210500 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI S8</title>
+    <desc lang="en">A double homicide in Brooklyn sets the team after a corrupt longshoreman but they soon discover something sinister has been smuggled into NY.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X960766.jpg" />
+  </programme>
+  <programme start="20270103210500 +0000" stop="20270103220500 +0000" channel="AXNAsia.sg">
+    <title lang="en">BOSTON BLUE S1</title>
+    <desc lang="en">NYPD detective Danny Reagan teams up with Boston detective Lena Silver to investigate a deadly fire at a tech company. They uncover a web of secrets involving family ties and a search for justice.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X921800.jpg" />
+  </programme>
+  <programme start="20270103220500 +0000" stop="20270103225500 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI S7</title>
+    <desc lang="en">The assassination of a seemingly ordinary Brooklyn plumber starts a globe-spanning investigation.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X891836.jpg" />
+  </programme>
+  <programme start="20270103225500 +0000" stop="20270104001500 +0000" channel="AXNAsia.sg">
+    <title lang="en">THE TRAITORS UK S3</title>
+    <desc lang="en">Claudia Winkleman hosts a tense game in a Scottish castle, where Faithfuls must expose the secret Traitors before they are eliminated and lose the £120,000 prize.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Reality Show</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X908058.jpg" />
+  </programme>
+  <programme start="20270104001500 +0000" stop="20270104011000 +0000" channel="AXNAsia.sg">
+    <title lang="en">PRIVATE EYES S3</title>
+    <desc lang="en">In the aftermath of Angie's incarceration, Shade and Angie must risk everything to recover the stolen hard drive and clear Angie's name.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X1016005.jpg" />
+  </programme>
+  <programme start="20270104011000 +0000" stop="20270104020500 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI: MOST WANTED S6</title>
+    <desc lang="en">The Fugitive Task Force is called in to hunt down a missing teen from New Jersey who has a connection to a classmate's recent suicide.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X891841.jpg" />
+  </programme>
+  <programme start="20270104020500 +0000" stop="20270104030500 +0000" channel="AXNAsia.sg">
+    <title lang="en">ELSBETH S2</title>
+    <desc lang="en">When a finance executive is found stabbed to death after a night at the opera, Elsbeth suspects an obsessed opera lover (Nathan Lane) was driven to murder because of a ringing cell phone.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X885171.jpg" />
+  </programme>
+  <programme start="20270104030500 +0000" stop="20270104040500 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI S7</title>
+    <desc lang="en">The assassination of a seemingly ordinary Brooklyn plumber starts a globe-spanning investigation.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X891836.jpg" />
+  </programme>
+  <programme start="20270104040500 +0000" stop="20270104050500 +0000" channel="AXNAsia.sg">
+    <title lang="en">PRIVATE EYES S3</title>
+    <desc lang="en">In the aftermath of Angie's incarceration, Shade and Angie must risk everything to recover the stolen hard drive and clear Angie's name.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X1016005.jpg" />
+  </programme>
+  <programme start="20270104050500 +0000" stop="20270104060500 +0000" channel="AXNAsia.sg">
+    <title lang="en">BOSTON BLUE S1</title>
+    <desc lang="en">NYPD detective Danny Reagan teams up with Boston detective Lena Silver to investigate a deadly fire at a tech company. They uncover a web of secrets involving family ties and a search for justice.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X921800.jpg" />
+  </programme>
+  <programme start="20270104060500 +0000" stop="20270104070500 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI: MOST WANTED S6</title>
+    <desc lang="en">The Fugitive Task Force is called in to hunt down a missing teen from New Jersey who has a connection to a classmate's recent suicide.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X891841.jpg" />
+  </programme>
+  <programme start="20270104070500 +0000" stop="20270104080500 +0000" channel="AXNAsia.sg">
+    <title lang="en">FBI S7</title>
+    <desc lang="en">The assassination of a seemingly ordinary Brooklyn plumber starts a globe-spanning investigation.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X891836.jpg" />
+  </programme>
+  <programme start="20270104080500 +0000" stop="20270104085500 +0000" channel="AXNAsia.sg">
+    <title lang="en">ELSBETH S2</title>
+    <desc lang="en">When a finance executive is found stabbed to death after a night at the opera, Elsbeth suspects an obsessed opera lover (Nathan Lane) was driven to murder because of a ringing cell phone.</desc>
+    <category lang="en">TV Show</category>
+    <category lang="en">Drama</category>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000033X885171.jpg" />
   </programme>
   <programme start="20270102020200 +0000" stop="20270102030200 +0000" channel="CNNInternational.us">
     <title lang="en">Dr. Sanjay Gupta Reports: Animal Pharm</title>
